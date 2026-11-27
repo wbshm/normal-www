@@ -1,0 +1,119 @@
+---
+import { screenshotSource, screenshotSrcset, showcaseScreenshots, type App } from '../lib/apps';
+import type { ProductLocale } from '../data/site';
+import { withBase } from '../lib/urls';
+
+interface Props { app: App; locale: ProductLocale; }
+const { app, locale } = Astro.props;
+const selected = showcaseScreenshots(app);
+const layout = app.previewLayout;
+const screenshots = layout === 'prints'
+  ? [...selected, ...app.screenshots.filter((shot) => !selected.includes(shot))].slice(0, 2)
+  : selected.slice(0, 2);
+const caption = screenshots.map((shot) => shot[locale] ?? shot.en).join(' · ');
+---
+<figure class="product-showcase" data-layout={layout}>
+  <div class="showcase-images">
+    {screenshots.map((shot, index) => {
+      const image = shot.excerpt ?? shot;
+      return <img
+        class="showcase-image"
+        data-format={shot.excerpt ? 'excerpt' : app.screenshotStyle}
+        src={withBase(screenshotSource(image, locale))}
+        srcset={shot.excerpt ? undefined : screenshotSrcset(shot, locale)}
+        sizes={shot.excerpt ? undefined : '(max-width: 767px) 32vw, 154px'}
+        width={image.width}
+        height={image.height}
+        alt=""
+        decoding="async"
+        fetchpriority={index === 0 ? 'high' : undefined}
+      />;
+    })}
+  </div>
+  <figcaption>{caption}</figcaption>
+</figure>
+
+<style>
+  .product-showcase {
+    display: grid;
+    align-content: center;
+    gap: 12px;
+    min-width: 0;
+    min-height: clamp(304px, 27vw, 386px);
+    margin: 0;
+    padding: clamp(18px, 2vw, 28px);
+    border-radius: 16px;
+    background: color-mix(in srgb, var(--app-accent) 87%, var(--paper));
+  }
+  .showcase-images {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: clamp(12px, 2vw, 28px);
+    min-width: 0;
+  }
+  .showcase-image {
+    flex: 0 1 auto;
+    min-width: 0;
+    height: auto;
+  }
+  [data-format='screen'] {
+    width: min(38%, 146px);
+    border: 2px solid #453d34;
+    border-radius: 11% / 5%;
+  }
+  [data-format='excerpt'] {
+    width: min(59%, 335px);
+    border: 1px solid #332c242a;
+    border-radius: 10px;
+  }
+  [data-layout='analysis'] [data-format='excerpt'] {
+    width: min(100%, 524px);
+  }
+  [data-layout='calendar'] [data-format='excerpt'] {
+    width: min(100%, 340px);
+  }
+  [data-format='poster'] {
+    width: min(45%, 140px);
+    border: 1px solid #332c242a;
+    border-radius: 4px;
+  }
+  [data-layout='prints'] [data-format='poster']:first-child {
+    width: min(48%, 154px);
+  }
+  [data-layout='prints'] [data-format='poster']:nth-child(2) {
+    align-self: end;
+  }
+  figcaption {
+    color: var(--ink-soft);
+    font-size: 0.8125rem;
+    line-height: 1.45;
+    text-align: center;
+  }
+  @media (max-width: 767px) {
+    .product-showcase {
+      gap: 10px;
+      min-height: 0;
+      padding: 14px 14px 11px;
+      border-radius: 12px;
+    }
+    .showcase-images {
+      gap: 11px;
+    }
+    [data-format='screen'] {
+      width: min(35%, 105px);
+    }
+    [data-layout='calendar'] [data-format='excerpt'] {
+      width: min(75%, 260px);
+    }
+    [data-format='poster'] {
+      width: min(43%, 114px);
+    }
+    [data-layout='prints'] [data-format='poster']:first-child {
+      width: min(47%, 128px);
+    }
+    figcaption {
+      font-size: 0.75rem;
+    }
+  }
+</style>

@@ -13,7 +13,7 @@ const bridgeLocale = locale === 'de' ? 'de' : locale === 'en' ? 'en' : undefined
 ---
 <nav class="app-page-nav" aria-label={t.appPages}>
   {kinds.map((kind) => <a href={pageUrl(kind === 'privacy' ? locale : productLocaleFor(locale), slug, kind)} aria-current={kind === current ? 'page' : undefined}>{labels[kind]}</a>)}
-  {slug === 'dayweave' && bridgeLocale && SUPPORTED_YEARS.map((year) => (
+  {slug === 'dayweave' && current !== 'overview' && bridgeLocale && SUPPORTED_YEARS.map((year) => (
     <a href={withBase(brueckentageOverviewPath(bridgeLocale, year))}>{uiCopy[bridgeLocale].appNavLabel(year)}</a>
   ))}
 </nav>

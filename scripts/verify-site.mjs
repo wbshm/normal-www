@@ -162,6 +162,20 @@ for (const app of apps) {
     const productFile = `${prefix}apps/${app.slug}/index.html`;
     const product = await readFile(new URL(productFile, root), 'utf8');
     const home = locale === 'en' || locale === 'zh' ? await readFile(new URL(`${prefix}index.html`, root), 'utf8') : undefined;
+    if (app.slug === 'dayweave') {
+      const plannerNav = product.match(/<nav\b[^>]*aria-labelledby="product-planner-label"[^>]*>([\s\S]*?)<\/nav>/)?.[1];
+      assert(plannerNav, `${productFile}: missing web planner navigation.`);
+      const plannerLinks = [...plannerNav.matchAll(/<a\b[^>]*>/g)].map(([tag]) => {
+        const { href, hreflang } = attributes(tag);
+        return { href, hreflang };
+      });
+      const plannerLocale = locale === 'de' ? 'de' : 'en';
+      const plannerPath = plannerLocale === 'de' ? '/de/apps/dayweave/brueckentage-' : '/apps/dayweave/bridge-days-';
+      assert.deepEqual(plannerLinks, bridgeYears.map((year) => ({
+        href: `${base}${plannerPath}${year}/`,
+        hreflang: plannerLocale,
+      })), `${productFile}: incorrect web planner links.`);
+    }
     if (app.status === 'available') {
       const url = translation.storefront?.url ?? app.appStoreUrl;
       const id = storeAppId(app.appStoreUrl);

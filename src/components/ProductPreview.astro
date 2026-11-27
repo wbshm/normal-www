@@ -3,8 +3,8 @@ import { screenshotSource, screenshotSrcset, showcaseScreenshots, type App } fro
 import type { ProductLocale } from '../data/site';
 import { withBase } from '../lib/urls';
 
-interface Props { app: App; locale: ProductLocale; eager?: boolean; }
-const { app, locale, eager = false } = Astro.props;
+interface Props { app: App; locale: ProductLocale; }
+const { app, locale } = Astro.props;
 ---
 <div class="product-preview" data-arrangement={app.previewLayout} aria-hidden="true">
   {showcaseScreenshots(app).map((shot) => {
@@ -18,7 +18,7 @@ const { app, locale, eager = false } = Astro.props;
       width={image.width}
       height={image.height}
       alt=""
-      loading={eager ? 'eager' : 'lazy'}
+      loading="lazy"
       decoding="async"
     />;
   })}

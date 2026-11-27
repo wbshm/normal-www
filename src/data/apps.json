@@ -80,7 +80,7 @@
       "en": {
         "name": "CheckInDuck",
         "categoryLabel": "Habit tracking",
-        "tagline": "Automatic check-ins for app usage",
+        "tagline": "Check in automatically",
         "cardPitch": "Choose an app and a daily time goal. CheckInDuck logs your check-in when you reach it.",
         "description": "Set a daily usage goal for an app. CheckInDuck checks it off when you reach it, with deadline reminders and a calendar of your records.",
         "highlights": [
@@ -100,7 +100,8 @@
           "使用达标，自动打卡",
           "日历记录与备注",
           "桌面小组件"
-        ]
+        ],
+        "screenshotNote": "截图展示英文界面。"
       }
     }
   },
@@ -129,13 +130,14 @@
         "tagline": "Mahjong lessons and hand analysis",
         "cardPitch": "Compare the tiles each discard leaves open. Then work through 34 lessons on how to read a hand.",
         "description": "Study tile efficiency, defense and discard choices with 34 lessons, practice questions and a hand analyzer.",
-        "highlights": ["7 units, 34 lessons", "Daily practice & review", "Hand analyzer"]
+        "highlights": ["7 units, 34 lessons", "Daily practice & review", "Hand analyzer"],
+        "screenshotNote": "Screenshots show the Simplified Chinese interface."
       },
       "zh": {
         "name": "牌感",
         "categoryLabel": "麻将学习",
         "storefront": { "url": "https://apps.apple.com/us/app/tilesense-learn-mahjong/id6830058870", "label": "在美区 App Store 下载", "shortLabel": "美区下载" },
-        "tagline": "麻将入门、牌效训练与手牌分析",
+        "tagline": "麻将入门与手牌分析",
         "cardPitch": "摆出一手牌，比较每种弃牌的进张。跟着 34 节课，练习判断下一步。",
         "description": "34 节课程，配合图解、练习题和手牌分析器，学习牌效、防守和弃牌判断。",
         "highlights": ["7 个单元，34 节课", "每日练习与错题复习", "手牌分析器"]
@@ -283,7 +285,7 @@
       "en": {
         "name": "Dayweave",
         "categoryLabel": "Leave planning",
-        "tagline": "Annual leave planning for Germany",
+        "tagline": "Plan time off in Germany",
         "cardPitch": "Join German public holidays to weekends and see how far your leave can stretch.",
         "description": "Find longer breaks around Germany’s public holidays, check school holiday dates and keep track of your remaining leave.",
         "highlights": ["All 16 German states", "Bridge-day suggestions", "Offline leave tracking"]
