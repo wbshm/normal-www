@@ -1,0 +1,282 @@
+---
+import type { Locale } from '../data/site';
+import type { App } from '../lib/apps';
+import { copy } from '../lib/i18n';
+import { pageUrl, withBase } from '../lib/urls';
+import AppAction from './AppAction.astro';
+import AppStatus from './AppStatus.astro';
+import ProductPreview from './ProductPreview.astro';
+
+interface Props {
+  app: App;
+  locale: Locale;
+  layout: 'featured' | 'lead' | 'side' | 'wide';
+}
+const { app, locale, layout } = Astro.props;
+const featured = layout === 'featured';
+const t = copy[locale];
+const info = app.locales[locale];
+const href = pageUrl(locale, app.slug);
+---
+<article
+  class:list={['product-card', { 'featured-card': featured }]}
+  data-app={app.slug}
+  data-layout={layout}
+  style={`--app-accent: ${app.accent}`}
+>
+  <div class="card-copy">
+    <div class="card-identity">
+      <img class="card-icon" src={withBase(app.smallIcon ?? app.icon)} alt="" width="56" height="56" loading={featured ? 'eager' : 'lazy'} />
+      <div>
+        <p class="card-category">
+          {featured && <><span>{t.featured}</span><span aria-hidden="true"> · </span></>}
+          {info.categoryLabel ?? t[app.category]}
+        </p>
+        <h3><a href={href}>{info.name}</a></h3>
+      </div>
+    </div>
+    <p class="card-pitch">{info.cardPitch ?? info.tagline}</p>
+    <div class="card-actions">
+      {app.status !== 'available' && <AppStatus status={app.status} {locale}/>}
+      <AppAction {app} {locale} compact={!featured}/>
+      <a class="card-detail" href={href} aria-label={`${t.details} · ${info.name}`}>{t.details}</a>
+    </div>
+  </div>
+  {app.screenshots.length > 0 && <div class="card-art"><ProductPreview {app} {locale}/></div>}
+</article>
+
+<style>
+  .product-card {
+    position: relative;
+    isolation: isolate;
+    display: grid;
+    grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+    min-width: 0;
+    overflow: hidden;
+    border-radius: 20px;
+    background: var(--app-accent);
+  }
+  .card-copy {
+    align-self: center;
+    min-width: 0;
+    padding: clamp(22px, 2.5vw, 36px);
+  }
+  .card-identity {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+  }
+  .card-icon {
+    flex: none;
+    width: 46px;
+    height: 46px;
+    border-radius: 23%;
+  }
+  .card-category {
+    color: var(--ink-soft);
+    font-size: 0.8125rem;
+    line-height: 1.4;
+  }
+  .card-identity h3 {
+    margin-top: 3px;
+    font-size: clamp(1.6rem, 2.1vw, 2rem);
+    line-height: 1.12;
+    letter-spacing: -0.035em;
+    overflow-wrap: anywhere;
+  }
+  .card-identity h3 a::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    z-index: 2;
+    border-radius: 20px;
+  }
+  .card-identity h3 a:focus-visible::after {
+    outline: 3px solid var(--brand-ink);
+    outline-offset: -4px;
+  }
+  .card-pitch {
+    margin-block: 13px 10px;
+    max-width: 46ch;
+    font-size: 1rem;
+    color: var(--ink-soft);
+    line-height: 1.55;
+    text-wrap: pretty;
+  }
+  .card-actions {
+    position: relative;
+    z-index: 3;
+    display: flex;
+    width: fit-content;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 0 17px;
+  }
+  .card-detail {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    font-size: 0.875rem;
+    text-decoration: underline;
+    text-underline-offset: 0.26em;
+    text-decoration-color: color-mix(in srgb, currentColor 45%, transparent);
+  }
+  .card-art {
+    position: relative;
+    min-width: 0;
+  }
+  [data-layout='featured'],
+  [data-layout='wide'] {
+    grid-column: 1 / -1;
+    grid-template-columns: minmax(0, 0.91fr) minmax(0, 1.09fr);
+    min-height: 300px;
+  }
+  [data-layout='featured'] .card-copy,
+  [data-layout='wide'] .card-copy {
+    padding: clamp(28px, 3.35vw, 46px);
+  }
+  [data-layout='featured'] .card-icon {
+    width: 59px;
+    height: 59px;
+  }
+  [data-layout='featured'] h3 {
+    font-size: clamp(2.1rem, 3.1vw, 2.8rem);
+  }
+  [data-layout='featured'] .card-pitch {
+    margin-block: 17px 18px;
+  }
+  [data-layout='lead'] {
+    grid-column: span 6;
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: auto minmax(170px, 1fr);
+  }
+  [data-layout='lead'] .card-copy {
+    padding-bottom: 0;
+  }
+  [data-layout='lead'] .card-art {
+    min-height: 205px;
+  }
+  [data-layout='side'] {
+    grid-column: span 6;
+    grid-template-columns: minmax(0, 1.3fr) minmax(0, 0.85fr);
+    min-height: 208px;
+  }
+  [data-layout='side'] .card-copy {
+    padding-right: 4px;
+  }
+  [data-layout='side'] .card-art {
+    margin-right: clamp(12px, 1.6vw, 23px);
+  }
+  [data-layout='side'] .card-icon {
+    width: 39px;
+    height: 39px;
+  }
+  [data-layout='side'] .card-actions {
+    gap: 0 12px;
+  }
+  .product-card:not(:has(.card-art)) {
+    grid-template: auto / 1fr;
+  }
+  .product-card:not(:has(.card-art)) .card-copy {
+    padding-bottom: clamp(22px, 2.5vw, 36px);
+  }
+  @media (min-width: 1024px) {
+    :global(.catalog-group[data-count='3']) > [data-layout='lead'] {
+      grid-row: span 2;
+    }
+  }
+  @media (min-width: 1280px) {
+    :global(.catalog-group[data-count='3']) > [data-layout='lead'] {
+      grid-column: span 7;
+    }
+    [data-layout='side'] {
+      grid-column: span 5;
+    }
+  }
+  @media (min-width: 768px) and (max-width: 1023px) {
+    :global(.catalog-group[data-count='3']) > [data-layout='lead'] {
+      grid-column: 1 / -1;
+      grid-template: auto / minmax(0, 1fr) minmax(0, 1.1fr);
+    }
+    :global(.catalog-group[data-count='3']) > [data-layout='lead'] .card-copy {
+      padding-block: 26px;
+    }
+    [data-layout='side'] {
+      grid-template: auto minmax(160px, 1fr) / minmax(0, 1fr);
+    }
+    [data-layout='side'] .card-copy {
+      padding: 24px 24px 0;
+    }
+    [data-layout='side'] .card-art {
+      margin: 0 12px 9px;
+    }
+  }
+  @media (max-width: 767px) {
+    .product-card,
+    [data-layout='lead'],
+    [data-layout='side'] {
+      grid-column: 1 / -1;
+      border-radius: 17px;
+    }
+    [data-layout='featured'],
+    [data-layout='wide'],
+    [data-layout='lead'] {
+      grid-template: auto auto / minmax(0, 1fr);
+      min-height: auto;
+    }
+    .card-copy,
+    [data-layout='featured'] .card-copy,
+    [data-layout='wide'] .card-copy {
+      padding: 23px 23px 0;
+    }
+    [data-layout='featured'] .card-icon {
+      width: 48px;
+      height: 48px;
+    }
+    [data-layout='featured'] .card-copy {
+      padding-top: 19px;
+    }
+    [data-layout='featured'] .card-pitch {
+      margin-block: 8px;
+    }
+    [data-layout='featured'] .card-actions {
+      column-gap: 12px;
+    }
+    [data-layout='featured'] .card-actions :global(.primary) {
+      padding-inline: 12px;
+    }
+    [data-layout='featured'] .card-art,
+    [data-layout='wide'] .card-art {
+      height: clamp(173px, 44vw, 235px);
+    }
+    [data-layout='lead'] .card-art {
+      height: clamp(155px, 48vw, 238px);
+      min-height: 0;
+    }
+    [data-layout='side'] {
+      grid-template-columns: minmax(0, 1.35fr) minmax(0, 0.8fr);
+      min-height: 208px;
+    }
+    [data-layout='side'] .card-copy {
+      padding: 20px 0 15px 19px;
+    }
+    [data-layout='side'] .card-icon {
+      width: 33px;
+      height: 33px;
+    }
+    [data-layout='side'] .card-identity {
+      gap: 9px;
+    }
+    [data-layout='side'] h3 {
+      font-size: 1.4rem;
+    }
+    [data-layout='side'] .card-pitch {
+      font-size: 0.9375rem;
+      line-height: 1.55;
+      margin-block: 10px 5px;
+    }
+    [data-layout='side'] .card-art {
+      margin-right: 7px;
+    }
+  }
+</style>

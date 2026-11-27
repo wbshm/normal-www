@@ -6,6 +6,8 @@ import { pageUrl, withBase } from '../lib/urls';
 import AppAction from './AppAction.astro';
 import AppPageNav from './AppPageNav.astro';
 import ScreenshotGallery from './ScreenshotGallery.astro';
+import ProductPreview from './ProductPreview.astro';
+import AppStatus from './AppStatus.astro';
 interface Props { app: App; locale: ProductLocale; }
 const { app, locale } = Astro.props;
 const t = copy[locale];
@@ -15,22 +17,28 @@ const translation = app.locales[locale] ?? app.locales.en;
   <a class="breadcrumb" href={`${pageUrl(homeLocaleFor(locale))}#apps`}><span aria-hidden="true">←</span>{t.back}</a>
   <section class="product-hero">
     <div class="product-hero-copy">
+      <p class="product-meta">{translation.categoryLabel ?? t[app.category]} · {app.platform} · {app.requirement}</p>
       <div class="product-identity">
-        <img class="app-icon" src={withBase(app.icon)} alt="" width="88" height="88" />
-        <div>
-          <div class="product-meta"><span>{t[app.category]} · {app.platform} · {app.requirement}</span></div>
-          <h1>{translation.name}</h1>
-          <p class="product-tagline">{translation.tagline}</p>
-        </div>
+        <img class="app-icon" src={withBase(app.smallIcon ?? app.icon)} alt="" width="72" height="72" />
+        <h1>{translation.name}</h1>
       </div>
+      <p class="product-tagline">{translation.tagline}</p>
       <p class="product-description">{translation.description}</p>
-      <div class="highlight-tags">{translation.highlights.map((item) => <span>{item}</span>)}</div>
+      <div class="product-hero-actions">
+        <AppAction {app} {locale} />
+        {app.status !== 'available' && <AppStatus status={app.status} {locale} />}
+      </div>
     </div>
-    <div class="product-hero-actions">
-      <AppAction app={app} locale={locale} />
-    </div>
+    {app.status !== 'archived' && app.screenshots.length > 0 && <div class="product-hero-art"><ProductPreview {app} {locale} eager/></div>}
   </section>
   <AppPageNav slug={app.slug} locale={locale} current="overview" />
   {app.screenshots.length > 0 && <ScreenshotGallery app={app} locale={locale} />}
-  <section class="product-story prose"><slot /></section>
+  <section class="product-story prose">
+    <ul class="product-highlights">{translation.highlights.map((item) => <li>{item}</li>)}</ul>
+    <slot />
+    <nav class="story-resources" aria-label={t.appPages}>
+      <a href={pageUrl(locale, app.slug, 'support')}>{t.support}</a>
+      <a href={pageUrl(locale, app.slug, 'privacy')}>{t.privacy}</a>
+    </nav>
+  </section>
 </div>

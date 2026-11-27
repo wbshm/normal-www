@@ -1,0 +1,15 @@
+---
+import { languageInfo, type ContentLocale } from '../data/site';
+import { copy } from '../lib/i18n';
+
+interface Props { locale: ContentLocale; alternates: readonly { locale: ContentLocale; href: string }[]; }
+const { locale, alternates } = Astro.props;
+---
+<nav class="language-links" aria-label={copy[locale].language}>
+  <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+    <circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18"/>
+  </svg>
+  {alternates.filter((item) => item.locale !== locale).map((item) =>
+    <a href={item.href} lang={languageInfo[item.locale].tag} hreflang={languageInfo[item.locale].tag} aria-label={`${languageInfo[item.locale].label} · ${languageInfo[item.locale].read}`}>{languageInfo[item.locale].label}</a>
+  )}
+</nav>

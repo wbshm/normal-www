@@ -794,6 +794,22 @@
 }
 
 @media (max-width: 640px) {
+  .bt-budget {
+    display: grid;
+    grid-template-columns: auto auto;
+    justify-content: start;
+    gap: 6px 10px;
+  }
+
+  .bt-budget label {
+    grid-column: 1 / -1;
+  }
+
+  .bt-step-btn {
+    width: 44px;
+    height: 44px;
+  }
+
   .bt-hero,
   .bt-panel,
   .bt-cta {

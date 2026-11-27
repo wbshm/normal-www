@@ -1,6 +1,10 @@
+const studioIconRevision = '774e7680';
+
 export const site = {
   name: '啵啵的猫粮计划',
-  icon: '/favicon.png',
+  icon: `/favicon.png?v=${studioIconRevision}`,
+  tabIcon: `/favicon.svg?v=${studioIconRevision}`,
+  mark: `/images/studio/bobo.svg?v=${studioIconRevision}`,
   developer: '啵啵的猫粮计划',
   email: 'wrq142857@gmail.com',
   icpFilingNumber: '闽ICP备2025110219号-2',

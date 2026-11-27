@@ -1,5 +1,5 @@
 ---
-import { screenshotSource, type App } from '../lib/apps';
+import { screenshotSource, screenshotSrcset, type App } from '../lib/apps';
 import type { ProductLocale } from '../data/site';
 import { copy } from '../lib/i18n';
 import { withBase } from '../lib/urls';
@@ -11,20 +11,26 @@ const translation = app.locales[locale] ?? app.locales.en;
 const screenshots = app.screenshots.map((shot) => ({
   caption: shot[locale] ?? shot.en,
   url: withBase(screenshotSource(shot, locale)),
+  srcset: screenshotSrcset(shot, locale),
   width: shot.width,
   height: shot.height,
 }));
 const firstShot = screenshots[0];
 const lightboxId = `${app.slug}-lightbox`;
+const carouselId = `${app.slug}-screenshots`;
 ---
 <section data-screenshot-gallery class:list={['screenshot-section', { 'poster-gallery': app.screenshotStyle === 'poster' }]}>
   <div class="section-heading">
     <h2 id="screenshots-heading">{t.screenshots}</h2>
+    {screenshots.length > 1 && <div class="carousel-controls" data-carousel-controls hidden>
+      <button type="button" data-carousel-prev aria-controls={carouselId} aria-label={t.previousScreenshot}>←</button>
+      <button type="button" data-carousel-next aria-controls={carouselId} aria-label={t.nextScreenshot}>→</button>
+    </div>}
   </div>
-  <div class="screenshot-carousel" role="region" aria-labelledby="screenshots-heading" tabindex="0">
+  <div id={carouselId} class="screenshot-carousel" role="region" aria-labelledby="screenshots-heading" tabindex="0">
     {screenshots.map((shot) => <figure>
       <a class="screenshot-frame" data-screenshot-trigger data-caption={shot.caption} href={shot.url} aria-label={`${t.fullScreenshot}: ${shot.caption}`}>
-        <img src={shot.url} alt={`${translation.name} — ${shot.caption}`} width={shot.width} height={shot.height} loading="lazy" />
+        <img src={shot.url} srcset={shot.srcset} sizes="(max-width: 767px) clamp(185px, 60vw, 255px), clamp(175px, 18vw, 216px)" alt={`${translation.name} — ${shot.caption}`} width={shot.width} height={shot.height} loading="lazy" />
       </a>
       <figcaption>{shot.caption}</figcaption>
     </figure>)}

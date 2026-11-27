@@ -1,6 +1,6 @@
 # 啵啵的猫粮计划
 
-独立开发者的中英双语产品官网。收录 Anglepop、打卡鸭（CheckInDuck）、牌感（TileSense）、枫誓（MapleOath）和 Dayweave。每款 App 提供介绍、独立隐私政策和用户支持页面。牌感另有日文隐私政策，Dayweave 另有德语介绍、隐私政策和支持页面。Astro 生成静态 HTML，所有内容和导航均无需客户端 JavaScript；截图弹窗使用一个本地脚本增强交互。
+独立 App 工作室的中英双语官网。首页展示打卡鸭（CheckInDuck）、牌感（TileSense）、枫誓（MapleOath）和 Dayweave。打卡鸭是当前精选工具，枫誓显示为即将上线。Anglepop 已归档，原有介绍、隐私政策和支持网址仍可直接访问。牌感另有日文隐私政策，Dayweave 另有德语产品页面和英德双语的德国假期规划器。Astro 生成静态 HTML，导航和产品信息无需客户端 JavaScript。
 
 ## 本地开发
 
@@ -20,7 +20,7 @@ npm run verify
 npm run preview
 ```
 
-`verify` 检查静态页面、站内链接与资源、目录锚点、部署前缀、语言 alternate、canonical、政策日期、联系方式和 sitemap，并检查所有 App 的首页卡片、截图语言与大图入口、牌感三语政策以及枫誓政策的日期和完整性。仅截图区允许加载本地 `screenshot-lightbox.js` 模块，不允许其他客户端脚本、内联脚本或占位内容。
+`verify` 检查站内链接与资源、部署前缀、语言 alternate、canonical、政策日期、联系方式、sitemap 和假期规划页。首页验证覆盖工具清单、精选卡、发布状态、商店链接及页脚的支持与隐私入口。产品页另外检查本地化截图和大图链接。客户端交互脚本限于截图浏览和假期规划器。
 
 ## 发布地址
 
@@ -68,12 +68,16 @@ ASTRO_SITE=https://wangrq.cn ASTRO_BASE=/ SITE_ORIGIN=https://wangrq.cn npm run 
 
 ## 新增一款 App
 
-1. 在 `src/data/apps.json` 添加配置，可复制 Anglepop 条目：
+1. 在 `src/data/apps.json` 添加配置，可参考打卡鸭条目。
    - `slug`：永久小写英文标识，只允许字母、数字、连字符，发布后不改。
    - `category`：`game` 或 `tool`。
+   - 首页只展示非归档的 `tool`。把 `featured: true` 移到希望主推的工具上，它会占据首张大卡。其余工具按配置顺序排列。
+   - 可选的 `smallIcon` 用于小尺寸展示，`locales.*.categoryLabel` 和 `cardPitch` 提供卡片上的分类和简介。`previewLayout` 支持 `fan`、`stepped`、`prints`、`analysis` 和 `calendar`。
+   - 在要上首页的截图上设置 `showcase: true`。缺省时使用前两张。可选的 `excerpt` 包含由原图裁出的本地图片路径、宽和高。详情页的截图栏及大图查看器使用完整原图。
+   - 截图可选填 `previewWidth`。例如填写 `480` 时，为每份语言原图在同目录提供 `原文件名-480.webp`，浏览器会按展示尺寸选图，大图查看器使用原图。
    - `status`：`coming-soon`、`available` 或 `archived`。
    - `icon`、`screenshots`：文件放在 `public/images/{slug}/`，配置用 `/images/...` 逻辑路径。截图的 `src` 可以是共用路径，或包含 `en` 和可选 `zh`、`de` 图片路径的对象。未指定本地化图片时使用 `en` 图片。`width`、`height` 可填写图片实际尺寸，默认 780 × 1688。已合成的宣传图设置 `screenshotStyle: "poster"`，会保留完整画面并使用适合阅读的移动端布局。
-   - `platform`、`requirement`、六位十六进制 `accent`。`appStoreUrl` 可省略；状态为 `available` 时必须填写已核实的 App Store 地址。
+   - `platform`、`requirement`、六位十六进制 `accent`。已上架应用填写经核实的 `appStoreUrl`。语言条目可用 `storefront.url` 指定同一 App ID 的地区商品页，用 `label` 和 `shortLabel` 标明商店地区。
    - `locales.en` 和 `locales.zh`：名称、标语、简介、亮点。可选 `locales.de`，并提供对应的截图说明。
 2. 添加 `src/content/apps/{slug}/{en,zh}/{overview,privacy,support}.md`。启用德语时，在 `de/` 下再添加对应的三份 Markdown。
 3. frontmatter 填 `app`、`locale`、`kind`、`title`、`description`。各语言的隐私政策另填相同的 `updated: "YYYY-MM-DD"` 生效日期。
@@ -118,7 +122,9 @@ App Store Connect 填英文政策与支持 URL；Marketing URL 可填英文介�
 
 ## 素材来源
 
-图标来自 Anglepop 现行 `AppIcon.png`；截图来自实际运行的首页、游戏中和选关界面。网站仅压缩截图为 WebP，未改 App 工程。使用系统字体，不加载远程字体、广告或分析脚本。
+工作室的猫脸标志、猫碗图和首页插画位于 `public/images/studio/`。首屏按屏幕尺寸加载透明 WebP。插画取材于两只猫的真实照片，虎斑啵啵在电脑旁打盹，体格更大的黑白猫嘿嘿卧在右侧。[插画原图](src/assets/studio/bobo-and-heihei-at-desk.png) · [2.0 改版验证记录](docs/VERIFICATION.md)
+
+归档产品 Anglepop 的图标来自该 App 的 `AppIcon.png`，截图来自实际运行的首页、游戏中和选关界面。正文使用系统字体。中文首页的两处宋体标题使用自托管的 Noto Serif SC 字集，覆盖这两行文字，字体文件为 3,808 字节。[字体许可](public/licenses/noto-serif-sc.txt)
 
 牌感图标来自 `Ma/TileSense/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png`；五张截图来自 `Ma/docs/appstore/screenshots/raw/zh-Hans/`，按比例压缩为 WebP，展示课程路径、答题图解、入门讲解、手牌分析和练习。中英文介绍依据 `Ma/docs/appstore/metadata.json`，支持内容依据 `Ma/docs/appstore/site/support.html`，免费范围与购买方式同时核对 `TileSense/Store/Access.swift` 和 `PaywallView.swift`。未修改 Ma 工程或已有隐私政策正文。
 

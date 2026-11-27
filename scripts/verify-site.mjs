@@ -16,6 +16,7 @@ const htmlFiles = files.filter((file) => file.endsWith('.html'));
 const sitemap = await readFile(new URL('sitemap.xml', root), 'utf8');
 const languageTags = { en: 'en', zh: 'zh-CN', de: 'de', ja: 'ja' };
 const prefixFor = (locale) => locale === 'en' ? '' : `${locale}/`;
+const storeAppId = (url) => new URL(url).pathname.match(/\/id(\d+)\/?$/)?.[1];
 const appPageKinds = ['overview', 'privacy', 'support'];
 const policyRoutes = [
   { prefix: '', locale: 'en' },
@@ -38,9 +39,9 @@ function verifyScripts(html, label) {
   for (const script of scripts) {
     const attrs = attributes(script[1]);
     if (attrs.type === 'application/ld+json') {
-      assert(hasPlanner, `${label}: JSON-LD scripts are only expected on bridge-day pages.`);
       assert(!attrs.src, `${label}: JSON-LD script must not load an external src.`);
-      assert.doesNotThrow(() => JSON.parse(script[2]), `${label}: invalid JSON-LD payload.`);
+      const schema = JSON.parse(script[2]);
+      assert(hasPlanner || (html.includes('class="product-hero"') && schema['@type'] === 'SoftwareApplication'), `${label}: unexpected structured data.`);
       continue;
     }
     executable.push({ attrs, body: script[2] });
@@ -90,8 +91,12 @@ for (const file of htmlFiles) {
       assert(html.includes(`hreflang="${lang}"`), `${file}: missing ${lang} alternate.`);
     }
   }
-  for (const match of html.matchAll(/<(?:a|link|img|script)\b[^>]*?\b(?:href|src)="([^"]+)"/g)) {
-    const href = decode(match[1]);
+  const references = [...html.matchAll(/<(?:a|link|img|script)\b[^>]*?\b(?:href|src)="([^"]+)"/g)].map((match) => match[1]);
+  for (const match of html.matchAll(/<(?:img|source)\b[^>]*?\bsrcset="([^"]+)"/g)) {
+    references.push(...match[1].split(',').map((candidate) => candidate.trim().split(/\s+/)[0]));
+  }
+  for (const reference of references) {
+    const href = decode(reference);
     const target = new URL(href, url);
     if (target.origin !== new URL(origin).origin) continue;
     assert(target.pathname.startsWith(`${base}/`), `${file}: link escapes deployment base: ${href}`);
@@ -108,6 +113,7 @@ for (const file of htmlFiles) {
 }
 
 const apps = JSON.parse(await readFile(new URL('../src/data/apps.json', import.meta.url), 'utf8'));
+const catalogApps = apps.filter((app) => app.category === 'tool' && app.status !== 'archived');
 const bridgeYears = [2027, 2028];
 const bridgeStates = [
   { de: 'baden-wuerttemberg', en: 'baden-wuerttemberg' },
@@ -156,15 +162,20 @@ for (const app of apps) {
     const productFile = `${prefix}apps/${app.slug}/index.html`;
     const product = await readFile(new URL(productFile, root), 'utf8');
     const home = locale === 'en' || locale === 'zh' ? await readFile(new URL(`${prefix}index.html`, root), 'utf8') : undefined;
+    if (app.status === 'available') {
+      const url = translation.storefront?.url ?? app.appStoreUrl;
+      const id = storeAppId(app.appStoreUrl);
+      assert(id && storeAppId(url) === id, `${productFile}: localized store must point to the same App ID.`);
+      assert(product.includes(`href="${url}"`) && product.includes(`"downloadUrl":"${url}"`), `${productFile}: incorrect product or metadata download link.`);
+    }
     assert.equal((product.match(/<figure>/g) ?? []).length, app.screenshots.length, `${app.slug}: screenshot count mismatch.`);
     assert(!product.includes('screenshots-hint'), `${app.slug}/${locale}: redundant screenshot instructions must not be rendered.`);
     assert.equal((product.match(/class="screenshot-note"/g) ?? []).length, translation.screenshotNote ? 1 : 0, `${app.slug}/${locale}: only app-specific screenshot notices should be rendered.`);
     assert(!home?.includes('class="preview-note"'), `${locale}: homepage screenshots must not repeat the app tagline.`);
-    for (const [index, shot] of app.screenshots.entries()) {
+    for (const shot of app.screenshots) {
       const source = typeof shot.src === 'string' ? shot.src : shot.src[locale] ?? shot.src.en;
       assert(product.includes(`src="${base}${source}"`), `${app.slug}/${locale}: localized screenshot missing: ${source}`);
       assert(product.includes(`href="${base}${source}"`), `${app.slug}/${locale}: full-size screenshot link missing: ${source}`);
-      if (home && index < 2 && app.status !== 'archived') assert(home.includes(`src="${base}${source}"`), `${app.slug}/${locale}: homepage screenshot missing.`);
       if (typeof shot.src !== 'string') {
         for (const otherSource of Object.values(shot.src)) {
           if (otherSource !== source) assert(!product.includes(`src="${base}${otherSource}"`), `${app.slug}/${locale}: screenshot from the wrong language.`);
@@ -208,15 +219,42 @@ for (const route of policyRoutes) {
 assert.deepEqual([...policyDates], ['2026-11-03'], 'TileSense policies must share the agreed effective date.');
 for (const prefix of ['', 'zh/']) {
   const home = await readFile(new URL(`${prefix}index.html`, root), 'utf8');
-  assert(!home.includes(publicEmail) && !home.includes('mailto:'), `${prefix || 'en/'} homepage: omit direct contact information.`);
   const footer = home.match(/<footer\b[^>]*>([\s\S]*?)<\/footer>/)?.[1];
+  assert(footer?.includes(`href="mailto:${publicEmail}`), `${prefix || 'en/'} homepage: footer support email missing.`);
+  assert(home.includes('id="about"') && home.includes('id="apps"'), 'Both studio navigation destinations must exist.');
+  assert(!/\b(?:games?|puzzles?)\b|游戏|弹球/i.test(home), 'Homepage copy and metadata must describe the tool catalog.');
   assert(footer?.includes('href="https://beian.miit.gov.cn/"') && footer.includes('闽ICP备2025110219号-2'), `${prefix || 'en/'} homepage: required ICP filing link missing.`);
   assert(home.includes(`href="${base}/${prefix}apps/tilesense/privacy/"`), `${prefix || 'en/'} homepage: TileSense policy entry missing.`);
   const standaloneCards = [...home.matchAll(/<article class="policy-card">([\s\S]*?)<\/article>/g)];
   assert(!standaloneCards.some((match) => match[1].includes('/apps/tilesense/')), `${prefix || 'en/'} homepage: TileSense must use the shared app card instead of a standalone policy card.`);
-  for (const app of apps.filter((app) => app.status !== 'archived')) {
-    assert.equal([...home.matchAll(/<article\b[^>]*\bdata-app="([^"]+)"/g)].filter((match) => match[1] === app.slug).length, 1, `${prefix || 'en/'} homepage: ${app.slug} needs exactly one shared app card.`);
-    assert(home.includes(`href="${base}/${prefix}apps/${app.slug}/"`), `${app.slug}: homepage product link missing.`);
+  const cards = [...home.matchAll(/<article\b([^>]*)>([\s\S]*?)<\/article>/g)].map((m) => ({ attrs: attributes(m[1]), body: m[2] })).filter((c) => c.attrs['data-app']);
+  assert.deepEqual(cards.map((c) => c.attrs['data-app']).sort(), catalogApps.map((app) => app.slug).sort(), 'Only catalog products should have cards.');
+  const featured = catalogApps.find((app) => app.featured);
+  assert.deepEqual(cards.filter((c) => c.attrs.class.split(' ').includes('featured-card')).map((c) => c.attrs['data-app']), featured ? [featured.slug] : []);
+  for (const app of apps) {
+    const href = `${base}/${prefix}apps/${app.slug}/`;
+    if (!catalogApps.includes(app)) {
+      assert(!home.includes(href) && !home.includes(`/images/${app.slug}/`), `${app.slug}: hidden product promoted on homepage.`);
+      continue;
+    }
+    const card = cards.find((c) => c.attrs['data-app'] === app.slug);
+    assert(card.body.includes(`href="${href}"`) && card.body.includes(`data-status="${app.status}"`), `${app.slug}: missing details or release status.`);
+    const locale = prefix ? 'zh' : 'en';
+    const selectedShots = app.screenshots.filter((shot) => shot.showcase);
+    const showcase = selectedShots.length ? selectedShots : app.screenshots.slice(0, 2);
+    const expectedImages = showcase.map((shot) => {
+      const source = (shot.excerpt ?? shot).src;
+      return base + (typeof source === 'string' ? source : source[locale] ?? source.en);
+    });
+    const previewImages = [...card.body.matchAll(/<img\b[^>]*>/g)]
+      .map(([tag]) => attributes(tag))
+      .filter((img) => img.class === 'preview-piece')
+      .map((img) => img.src);
+    assert.deepEqual(previewImages, expectedImages, `${app.slug}/${locale}: incorrect showcase images or order.`);
+    const storeLinks = [...card.body.matchAll(/href="(https:\/\/apps\.apple\.com\/[^"]+)"/g)].map((m) => m[1]);
+    const storeUrl = app.locales[locale].storefront?.url ?? app.appStoreUrl;
+    assert.deepEqual(storeLinks, app.status === 'available' ? [storeUrl] : [], `${app.slug}: incorrect download action.`);
+    for (const kind of ['privacy', 'support']) assert(footer.includes(`href="${href}${kind}/"`), `${app.slug}: footer ${kind} link missing.`);
   }
   const product = await readFile(new URL(`${prefix}apps/tilesense/index.html`, root), 'utf8');
   assert(product.includes('class="product-hero"') && product.includes('class="product-story prose"'), 'TileSense must use the shared product introduction layout.');

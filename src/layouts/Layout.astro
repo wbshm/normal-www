@@ -1,8 +1,11 @@
 ---
 import '../styles/global.css';
-import { site, locales, languageInfo, homeLocaleFor, type ContentLocale, type PageKind } from '../data/site';
+import { site, locales, languageInfo, homeLocaleFor, productLocaleFor, type ContentLocale, type PageKind } from '../data/site';
 import { copy } from '../lib/i18n';
 import { withBase, pageUrl } from '../lib/urls';
+import { apps } from '../lib/apps';
+import LanguageLinks from '../components/LanguageLinks.astro';
+import SiteFooter from '../components/SiteFooter.astro';
 interface Props {
   locale: ContentLocale;
   availableLocales?: readonly ContentLocale[];
@@ -12,7 +15,6 @@ interface Props {
   kind?: PageKind;
   image?: string;
   noindex?: boolean;
-  homepage?: boolean;
   appBrand?: { name: string; href: string; icon?: string };
   canonicalPath?: string;
   alternateLinks?: readonly { locale: ContentLocale; href: string }[];
@@ -27,7 +29,6 @@ const {
   kind = 'overview',
   image = site.icon,
   noindex = false,
-  homepage = false,
   availableLocales = locales,
   appBrand,
   canonicalPath,
@@ -37,7 +38,11 @@ const {
 } = Astro.props;
 const t = copy[locale];
 const homeLocale = homeLocaleFor(locale);
-const brand = appBrand ?? { name: site.name, href: pageUrl(homeLocale), icon: site.icon };
+const brand = appBrand ?? { name: site.name, href: pageUrl(homeLocale), icon: site.mark };
+const app = apps.find((entry) => entry.slug === slug);
+const brandMark = app?.smallIcon ?? brand.icon;
+const home = pageUrl(homeLocale);
+const support = app ? pageUrl(productLocaleFor(locale), app.slug, 'support') : '#studio-support';
 const canonical = new URL(canonicalPath ? withBase(canonicalPath) : pageUrl(locale, slug, kind), site.url).href;
 const resolvedAlternates = alternateLinks
   ? alternateLinks.map((item) => ({ locale: item.locale, href: withBase(item.href) }))
@@ -53,7 +58,7 @@ const resolvedAppStoreId = appStoreId ?? (slug === 'dayweave' ? '6836203431' : u
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="theme-color" content="#fbfbf8" />
+    <meta name="theme-color" content="#F8F6F0" />
     <meta name="color-scheme" content="light" />
     <meta name="description" content={description} />
     {resolvedAppStoreId && <meta name="apple-itunes-app" content={`app-id=${resolvedAppStoreId}`} />}
@@ -64,7 +69,8 @@ const resolvedAppStoreId = appStoreId ?? (slug === 'dayweave' ? '6836203431' : u
       {resolvedAlternates.map((item) => <link rel="alternate" hreflang={languageInfo[item.locale].tag} href={new URL(item.href, site.url).href} />)}
       {defaultAlternate && <link rel="alternate" hreflang="x-default" href={new URL(defaultAlternate.href, site.url).href} />}
     </>}
-    <link rel="icon" href={withBase(brand.icon ?? site.icon)} />
+    <link rel="icon" href={withBase(appBrand?.icon ?? site.icon)} />
+    {!appBrand?.icon && <link rel="icon" type="image/svg+xml" sizes="any" href={withBase(site.tabIcon)} />}
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content={brand.name} />
     <meta property="og:title" content={title} />
@@ -81,24 +87,21 @@ const resolvedAppStoreId = appStoreId ?? (slug === 'dayweave' ? '6836203431' : u
   </head>
   <body>
     <a class="skip-link" href="#main">{t.skip}</a>
-    <header class="site-header container">
-      <a class="brand" href={brand.href} aria-label={brand.name}>
-        {brand.icon && <img src={withBase(brand.icon)} alt="" width="35" height="35" />}
-        <span>{brand.name}</span>
-      </a>
-      <nav class:list={['main-nav', { 'multilingual-nav': resolvedAlternates.length > 2 }]} aria-label={t.mainNav}>
-        <a href={`${pageUrl(homeLocale)}#apps`}>{t.apps}</a>
-        {!homepage && <a class="nav-contact" href={email}>{t.contact}</a>}
-        <div class="language-options">{resolvedAlternates.filter((item) => item.locale !== locale).map((item) => <a class="language-switch" href={item.href} lang={languageInfo[item.locale].tag} hreflang={languageInfo[item.locale].tag} aria-label={languageInfo[item.locale].read}>{languageInfo[item.locale].label}</a>)}</div>
-      </nav>
+    <header class="site-header">
+      <div class:list={['masthead', 'container', { 'compact-masthead': resolvedAlternates.length <= 2 }]}>
+        <a class="brand" href={brand.href} aria-label={brand.name}>
+          {brandMark && <img class:list={[{ 'brand-app': appBrand }]} src={withBase(brandMark)} alt="" width="40" height="40" />}
+          <span lang={appBrand ? undefined : 'zh-CN'}>{brand.name}</span>
+        </a>
+        <nav class="main-nav" aria-label={t.mainNav}>
+          <a href={`${home}#apps`}>{t.apps}</a>
+          <a href={`${home}#about`}>{t.studioNav}</a>
+          <a href={support}>{locale === 'zh' ? '支持' : t.support}</a>
+        </nav>
+        <LanguageLinks locale={locale} alternates={resolvedAlternates}/>
+      </div>
     </header>
     <main id="main"><slot /></main>
-    <footer class="site-footer container">
-      {!homepage && <a class="footer-contact" href={email}>{site.email}</a>}
-      <div class="footer-icp">
-        <span>{copyright}</span>
-        <a href="https://beian.miit.gov.cn/" target="_blank" rel="noopener" lang="zh-CN">{site.icpFilingNumber}</a>
-      </div>
-    </footer>
+    <SiteFooter locale={locale} alternates={resolvedAlternates} {copyright} {email}/>
   </body>
 </html>

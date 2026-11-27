@@ -1,4 +1,27 @@
 for (const gallery of document.querySelectorAll('[data-screenshot-gallery]')) {
+  const carousel = gallery.querySelector('.screenshot-carousel');
+  const controls = gallery.querySelector('[data-carousel-controls]');
+  if (carousel && controls) {
+    const previous = controls.querySelector('[data-carousel-prev]');
+    const next = controls.querySelector('[data-carousel-next]');
+    function updateControls() {
+      const remaining = carousel.scrollWidth - carousel.clientWidth;
+      controls.hidden = remaining <= 1;
+      previous.disabled = carousel.scrollLeft <= 1;
+      next.disabled = carousel.scrollLeft >= remaining - 1;
+    }
+    function scrollOne(direction) {
+      const [first, second] = carousel.children;
+      const step = second.getBoundingClientRect().left - first.getBoundingClientRect().left;
+      const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      carousel.scrollBy({ left: direction * step, behavior: reduced ? 'instant' : 'smooth' });
+    }
+    previous.addEventListener('click', () => scrollOne(-1));
+    next.addEventListener('click', () => scrollOne(1));
+    carousel.addEventListener('scroll', updateControls, { passive: true });
+    new ResizeObserver(updateControls).observe(carousel);
+    updateControls();
+  }
   const dialog = gallery.querySelector('dialog');
   const links = [...gallery.querySelectorAll('[data-screenshot-trigger]')];
   const image = gallery.querySelector('[data-lightbox-image]');

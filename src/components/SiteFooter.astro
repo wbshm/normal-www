@@ -1,0 +1,54 @@
+---
+import { site, homeLocaleFor, productLocaleFor, type ContentLocale } from '../data/site';
+import { policyApps } from '../data/policies';
+import { catalogApps } from '../lib/apps';
+import { copy } from '../lib/i18n';
+import { pageUrl, withBase } from '../lib/urls';
+import LanguageLinks from './LanguageLinks.astro';
+
+interface Props {
+  locale: ContentLocale;
+  alternates: readonly { locale: ContentLocale; href: string }[];
+  copyright: string;
+  email: string;
+}
+const { locale, alternates, copyright, email } = Astro.props;
+const t = copy[locale];
+const home = pageUrl(homeLocaleFor(locale));
+const productLocale = productLocaleFor(locale);
+const products = catalogApps.map((app) => {
+  const lang = app.locales[productLocale] ? productLocale : homeLocaleFor(locale);
+  const policy = policyApps.find((policy) => policy.slug === app.slug);
+  return {
+    name: (app.locales[lang] ?? app.locales.en).name,
+    href: pageUrl(lang, app.slug),
+    support: pageUrl(lang, app.slug, 'support'),
+    privacy: pageUrl(policy?.names[locale] ? locale : lang, app.slug, 'privacy'),
+  };
+});
+---
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-columns">
+      <div class="footer-studio">
+        <a class="brand" href={home}><img src={withBase(site.mark)} alt="" width="40" height="40" /><span lang="zh-CN">{site.name}</span></a>
+        <p>{t.studioLine}</p>
+        <a class="footer-about" href={`${home}#about`}>{t.studioNav}</a>
+      </div>
+      <div class="footer-products">
+        <p class="footer-heading">{t.apps}</p>
+        <ul>{products.map((product) => <li><a href={product.href}>{product.name}</a></li>)}</ul>
+      </div>
+      <div id="studio-support" class="footer-resources">
+        <p class="footer-heading">{t.support}</p>
+        <a class="footer-contact" href={email}>{site.email}</a>
+        <details><summary>{t.helpLinks}</summary><ul>{products.map((product) => <li><a href={product.support}>{product.name}</a></li>)}</ul></details>
+        <details><summary>{t.policyLinks}</summary><ul>{products.map((product) => <li><a href={product.privacy}>{product.name}</a></li>)}</ul></details>
+      </div>
+    </div>
+    <div class="footer-base">
+      <div class="footer-icp"><span>{copyright}</span><a href="https://beian.miit.gov.cn/" target="_blank" rel="noopener" lang="zh-CN">{site.icpFilingNumber}</a></div>
+      <LanguageLinks locale={locale} alternates={alternates}/>
+    </div>
+  </div>
+</footer>

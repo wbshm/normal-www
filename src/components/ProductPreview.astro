@@ -1,0 +1,83 @@
+---
+import { screenshotSource, screenshotSrcset, showcaseScreenshots, type App } from '../lib/apps';
+import type { ProductLocale } from '../data/site';
+import { withBase } from '../lib/urls';
+
+interface Props { app: App; locale: ProductLocale; eager?: boolean; }
+const { app, locale, eager = false } = Astro.props;
+---
+<div class="product-preview" data-arrangement={app.previewLayout} aria-hidden="true">
+  {showcaseScreenshots(app).map((shot) => {
+    const image = shot.excerpt ?? shot;
+    return <img
+      class="preview-piece"
+      data-piece={shot.excerpt ? 'excerpt' : app.screenshotStyle}
+      src={withBase(screenshotSource(image, locale))}
+      srcset={shot.excerpt ? undefined : screenshotSrcset(shot, locale)}
+      sizes={shot.excerpt ? undefined : '(max-width: 767px) 32vw, 190px'}
+      width={image.width}
+      height={image.height}
+      alt=""
+      loading={eager ? 'eager' : 'lazy'}
+      decoding="async"
+    />;
+  })}
+</div>
+
+<style>
+  .product-preview {
+    position: absolute;
+    inset: 0;
+    container-type: size;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    isolation: isolate;
+    overflow: hidden;
+  }
+  .preview-piece {
+    position: relative;
+    flex: none;
+    width: auto;
+    max-width: 90%;
+    max-height: 92%;
+    object-fit: contain;
+  }
+  [data-piece='screen'] {
+    width: min(39cqh, 41cqw, 185px);
+    border: 3px solid #443f38;
+    border-radius: 14% / 6.5%;
+    box-shadow: 0 3px 9px #42351f13;
+    transform: rotate(-3deg);
+  }
+  [data-piece='screen'] + [data-piece='screen'] {
+    margin-inline-start: 3%;
+    transform: translateY(4%) rotate(2deg);
+  }
+  [data-piece='excerpt'] {
+    border-radius: 8px;
+    box-shadow:
+      0 0 0 1px #453b2c16,
+      0 3px 9px #42351f0c;
+  }
+  [data-arrangement='fan'] [data-piece='excerpt'] {
+    width: min(50cqw, 272px);
+    margin-inline-start: -3%;
+    transform: translateY(11%);
+  }
+  [data-arrangement='analysis'] [data-piece='excerpt'] {
+    width: min(90cqw, 162cqh, 600px);
+  }
+  [data-piece='poster'] {
+    width: min(76cqw, 41cqh, 190px);
+    border-radius: 3px;
+    box-shadow: 2px 4px 8px #4d302622;
+  }
+  [data-arrangement='prints'] [data-piece='poster'] {
+    transform: rotate(2.5deg);
+  }
+  [data-arrangement='calendar'] [data-piece='excerpt'] {
+    width: min(90cqw, 95cqh, 292px);
+    border-radius: 9px;
+  }
+</style>

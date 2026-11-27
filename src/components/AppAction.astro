@@ -1,10 +1,15 @@
 ---
-import type { App } from '../lib/apps';
+import { storeUrlFor, type App } from '../lib/apps';
 import type { ProductLocale } from '../data/site';
 import { copy } from '../lib/i18n';
 import Arrow from './Arrow.astro';
-interface Props { app: App; locale: ProductLocale; }
-const { app, locale } = Astro.props;
+interface Props { app: App; locale: ProductLocale; compact?: boolean; }
+const { app, locale, compact = false } = Astro.props;
 const t = copy[locale];
+const { name, storefront } = app.locales[locale] ?? app.locales.en;
+const href = storeUrlFor(app, locale);
+const label = compact ? storefront?.shortLabel ?? t.downloadShort : storefront?.label ?? t.download;
 ---
-{app.status === 'available' && app.appStoreUrl ? <a class="button primary" href={app.appStoreUrl}>{t.download}<Arrow diagonal /></a> : <span class="release-status"><span class="status-dot" aria-hidden="true"></span>{app.status === 'archived' ? t.archived : t.comingSoon}</span>}
+{app.status === 'available' && href && <a class:list={['button', 'store-link', {primary: !compact}]} data-status={app.status} {href} aria-label={`${label} · ${name}`}>
+  {label}<Arrow diagonal />
+</a>}

@@ -1,0 +1,13 @@
+---
+import type { App } from '../lib/apps';
+import type { ProductLocale } from '../data/site';
+import { copy } from '../lib/i18n';
+
+interface Props { status: App['status']; locale: ProductLocale; }
+const { status, locale } = Astro.props;
+const t = copy[locale];
+---
+<span class="release-status" data-status={status}>
+  <span class="status-dot" aria-hidden="true"></span>
+  {status === 'available' ? t.available : status === 'coming-soon' ? t.soon : t.archived}
+</span>

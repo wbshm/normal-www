@@ -1,0 +1,37 @@
+啵啵和嘿嘿 · 首页插画
+
+使用内置 ImageGen。参考 1 为原版桌面插画，参考 2 为主人提供的两只猫的照片。照片左侧是啵啵，右侧是嘿嘿。
+
+生成提示词
+
+为独立软件工作室绘制一张横向的透明首页 Hero 插画。参考 1 是构图、姿势、画风的原型；参考 2 是两只真实猫的身份照片，左边是啵啵（Bobo），右边是嘿嘿（Heihei）。请以参考 1 为底稿，把橘猫替换为啵啵，并在啵啵的右边加上嘿嘿。务必画出两只成年猫的体形差异，啵啵明确比嘿嘿小一圈。
+沿用参考 1 的视角与安静的工作桌小景：最左下是摞起来的两本小书和咖啡杯，左边是简约、无标识、灰鼠尾草色的半开笔记本电脑，后面有一盆疏朗的绿叶。保留电脑与猫的亲密关系和原图的温和留白。群组的中间，啵啵贴着电脑右侧，像原图那样闭眼打盹，下巴枕在两只白色前爪上，后背自然隆起，蓬松尾巴沿身侧收拢。最右侧，块头更大的嘿嘿也以低低收爪的自然卧姿挨在旁边，平静地微睁琥珀色眼睛，往啵啵的方向看。两只都在同一平面、同一景深，完整身体能看出来；嘿嘿的肩背更高更宽，前爪和头略大，躯干体量约为啵啵的 1.3 倍。让它们的两块轮廓靠近但区分清晰，不要靠远近或直立姿势假造大小差。不把啵啵画成幼猫。
+依照照片保留身份：啵啵是灰褐与暖沙棕的长毛虎斑，有深色 M 形额纹和脸颊条纹，宽而蓬松的颊毛、三角耳和耳饰毛，粉棕鼻、乳白下巴、明显的白色胸鬃和白脚尖、深色环纹尾巴。嘿嘿是大体格的乌黑长毛燕尾服猫，黑鼻黑脸，嘴下独立的一小点白毛、大块向下收尖的白胸和白脚尖、长白胡须。黑黑的身体保持煤黑而非浅灰，眼睛比例真实。两猫神情放松。
+画法严格贴近参考 1 的成熟日系杂志小插画：温润细棕墨线，疏密有度的手绘轮廓，大片克制的平涂与局部彩铅纸感，只用几笔概括毛束与虎斑。像从同一张原画顺手画出的第二只猫。奶油、蘑菇褐、焦糖、鼠尾草绿配色。轻微的纸纹只出现在色块内部。禁止照片感、逐根描毛、儿童绘本式大头大眼或 3D。
+完整群组为低矮横幅，宽约为高的 1.9 至 2.1 倍，适合网页插画位。电脑与书杯盆栽约占左三分之一，两只猫占中间和右部。所有耳尖、尾巴、胡须、杯柄、书角均完整，四周留下小圈透明呼吸空间。交付高分辨率、真正带 alpha 的透明底插画，白色毛发为实色。不要画矩形桌面、奶油色底板、截图底边横线、阴影光晕、猫粮碗、新物品、文字、签名、Logo、水印或外框。
+
+定稿局部修画 · 啵啵的嘴唇
+
+这是为最终横幅原画准备的正方形面部局部修图。图1是需要原位修正的啵啵脸部裁切，输出尺寸比例和取景要与图1完全相同。图2是主人拍的真实啵啵，只作口部形态参考。主人的准确反馈：鼻子下方的嘴唇没有那么突出，想要扁平一点。修的是嘴唇与吻部，而非换一个鼻头。
+在图1鼻尖正下方，现有的左右两团圆鼓的浅色胡须垫、像胖 W 一样凸出的两条唇部暗弧和底下向前鼓的白色下唇/下巴，都需要明显收回。把这个部位画成自然的、浅而平的一小片短毛。鼻尖到闭合嘴线的距离缩短，嘴线靠近鼻尖，是两小笔很淡、几乎水平的短细线，外端融入毛里。两侧吻垫收回并贴在面颊平面，鼻下与白胸之间顺着毛流平顺过渡。白下唇在脸上只显出极薄的一线，不能有一坨凸在嘴下面的白色小团、垂唇或双下巴。去掉嘴角周围那圈强调体积的深边和投影。请务必从结构和轮廓上画平这块，而非把原来两团圆唇仅仅调淡。也不画人嘴、微笑或噘嘴。
+保留小巧粉棕三角鼻和猫鼻孔的形状与位置、闭眼、虎斑、胡须、脸宽、白爪、姿势、纸感和暖棕线条。眼睛、上下边缘、前爪、原图裁切的角度和大小都严格对齐，避免全脸缩放或平移。输出同一张正方形局部插画，保留原来的透明部分。这块画面将对回桌面插画中的原位置。不要输出整只猫、拓展视野、文字或对比排版。
+
+缩小鼻尖与唇线
+
+Edit the supplied square detail in place, at the exact same magnification, alignment, angle and crop. This is an image patch for an existing warm pencil-and-gouache illustration of Bobo, a sleeping brown tabby. Image 1 is the actual artwork patch. Image 2 is the owner's original photo of this specific cat. The owner keeps saying the nose AND the mouth/upper lip directly under it are too big, too conspicuous and stick out too much. Make a decisive structural reduction. The result must look different at a glance, and very understated when set back in the whole face.
+Paint away the entire current big terracotta nose, its heavy dark rim, the raised wedge of the bridge and the ink lips. Fill the old area with the continuous, softly mottled, short buff fur of the surrounding face. At the same center point put back a TINY, shallow, dusty fawn-pink cat nose, delicate nostril hints near the sides. Target the new visible nose at just 11–12 percent of the entire square's width, and 3–4 percent of its height. In the input the nose is ~27 percent of the square's width. The new nose must be well under half that width and height. Its edges dissolve softly into fur, with NO dark perimeter rule, NO colored lump or button immediately around the tiny nose. The nasal bridge should be short, gently tapering, nestled between the eyes, with no border or protruding shelf.
+Draw the sleeping closed mouth a breath beneath the small nose as a tiny, almost lost, soft taupe hairline only four to five percent of the crop's width. Leave only the faintest suggestion of the central philtrum. Integrate the upper lips, whisker pads and chin into a flat, continuous field of fine cream and buff fur. No W-shape, jowls, smile, lip ledge or separate outlined chin. Preserve whisker roots farther out. The dark closed eyelids stay where they are and have more visual contrast than the entire nose-and-mouth area. Use the real photo for the cat's small, flattened little nose set in long coats, surrounding colors and natural anatomy, but retain the sleeping pose of image 1.
+Same quiet pencil/colored-paper illustration as image 1. Keep the cheeks, outer fur, direction of strokes, whiskers, eyelids and overall proportions aligned with the four edges. Square opaque fur detail only: the crop is inside the face. No additions, text, annotations, framing, enlargement, or comparative layout.
+
+正面照片校对 · 最终修画
+
+局部修画。图1是现有的插画裁切，是唯一的取景和姿势基准。图2是主人新补的真实正脸照，是真实猫啵啵额头、鼻梁、尖鼻及胡须根图案的身份依据。输出与图1严格配准的同一幅方形插画局部，不扩图、不缩放、不挪动眼、鼻、爪的位置。
+请仔细临摹图2这只猫的独特面部花纹，并转译为图1日系杂志式彩铅与暖棕色线条：从额头中间到两眼之间有窄而细碎的冷灰褐色虎斑，鼻梁末端覆盖炭灰褐的短毛，有方向细腻的毛笔触，边缘逐渐散进两侧米褐皮毛。那块较深的灰是毛皮，不是鼻头皮肤。两侧面颊外宽，额头和眉心长毛向外梳。左右浅米色的胡须根处各有几颗深褐小毛孔，沿两三条短行生长，再出细白胡须。鼻头下方有一小片白色尖下巴，与白色胸毛自然连着。让猫保有图2的灰褐原色和图1温暖的色调。不要把两侧胡须垫勾成圆鼓的两个球。
+啵啵的实际鼻头和嘴都非常小、非常平。把图1那对已经缩小的鼻孔大小作为上限，在短毛鼻梁底边，只露出一小截自然的灰粉棕色倒 V 小鼻尖和两个很短、较深的鼻孔笔触。鼻尖的宽度约占整张方形图的 5–6%，纵向厚度约 2%，不能扩大，也不要黑色环形勾边。局部中心约在画布从左 49%，从上 56%。唇与胡须垫收在毛里，嘴只在鼻尖下方挨近白毛处留下极淡的一小笔，避免 W 嘴、鼓起的白唇、长人中、凸出的下巴或脸上的笑线。鼻梁色块有细毛纹，鼻尖面积跟它明显区分开。效果应是「第一眼看到闭眼的眉眼和额纹，再看到小小的鼻头」。
+维持图1闭眼打盹、枕着白爪的神态。图2睁眼仅用于识别眼距、鼻梁与花纹，不画睁眼或瞳孔。保留原始边缘、书桌和爪的位置、脸型，保持裁切和笔触风格；禁止附加文字、水印、示意线或照片质感。这是一方局部色稿，保留图1采样的奶油色底。
+
+背部花纹校对 · 四张实拍参考
+
+这是对一幅已经定稿的工作室吉祥物插画做局部毛色校对。图 1 是画稿裁切，也是取景、比例、姿势、位置、外轮廓和笔法的底稿。其余四张都是这同一只猫啵啵的背部与身体侧面的真实照片：图 2 看肩至臀的整体花色，图 3 看远距离的深浅分布，图 4 看背脊与侧面的大块纹路，图 5 看侧后方肩部浅带、臀侧回弯和黑色脊背。请逐块把真实背花映射到图 1 较小的虎斑长毛猫身上，交付与图 1 对得上的同一张插画裁切。
+编辑区仅为图 1 啵啵头和双耳后方隆起的后背，以及右耳外侧和卷尾上方露出的体侧。原画这里偏金黄，只有几道均匀细长的虎纹；真实啵啵的长毛背部由大块近炭黑的经典大理石虎斑主导，层次、颜色和纹路走向需要明显改准。脊线上是一宽带深木炭色，顺着圆弧的背峰延续到后腰。肩后大块深墨色斜下来，与一束宽而略弯的浅灰褐、浅麦色披毛相间。后半边侧腹留出一个深黑色不规则椭圆块，由开放的银灰褐回钩/半月浅带绕过一侧，局部从厚黑毛中露出窄的浅底。贴合猫趴卧后背的透视，把回纹压缩成沿着背和后腿体面转折的自然弧形。总体过半可见背部为深炭黑，银灰、灰褐和少量暖麦色分布在中间。准确呈现背花的不对称、连片和不等宽，边界让几簇不同长度的长毛自然交错。避免整齐的细条、豹点、同心圆靶心、斑马纹。深块仍有少许灰棕色铅笔笔触和毛尖，缩小也能看出背弓和肩胛的体积。
+严格匹配原作的暖棕铅笔线、克制的手绘平涂和微微纸感；在同一幅插画内部调准这个真实花纹。不要变成照片。不要扩图、缩放、改变原猫卧姿或体型，不要让后背更高或更长，不从照片照搬坐姿。原有脸部、已经修准的小粉棕鼻尖与短唇、闭眼、白胸、白前爪、浅色耳廓和耳毛、前方卷起的尾巴全部保持原画；右侧边缘出现的另一只黑白猫以及电脑、书和画外物保持原样。所有现有轮廓坐标和裁切边缘像定位标记一样对齐。只输出与图 1 同样的完整横向局部图（宽高约 1.30:1），真正透明背景。无图解、对比版、标注、文字、水印、边框或新物品。

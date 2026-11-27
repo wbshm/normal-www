@@ -34,14 +34,21 @@
     "status": "available",
     "appStoreUrl": "https://apps.apple.com/app/id6760517368",
     "icon": "/images/checkinduck/icon.png",
+    "smallIcon": "/images/checkinduck/icon-160.webp",
+    "featured": true,
     "screenshots": [
       {
         "src": "/images/checkinduck/dashboard.webp",
+        "showcase": true,
+        "previewWidth": 480,
         "en": "Today's tasks",
         "zh": "今日任务"
       },
       {
         "src": "/images/checkinduck/calendar.webp",
+        "showcase": true,
+        "excerpt": { "src": "/images/checkinduck/calendar-entry.webp", "width": 710, "height": 456 },
+        "previewWidth": 480,
         "en": "Check-in calendar",
         "zh": "打卡日历"
       },
@@ -68,11 +75,13 @@
     ],
     "platform": "iPhone",
     "requirement": "iOS 16+",
-    "accent": "#fff0bf",
+    "accent": "#FAEDBF",
     "locales": {
       "en": {
         "name": "CheckInDuck",
+        "categoryLabel": "Habit tracking",
         "tagline": "Automatic check-ins for app usage",
+        "cardPitch": "Choose an app and a daily time goal. CheckInDuck logs your check-in when you reach it.",
         "description": "Set a daily usage goal for an app. CheckInDuck checks it off when you reach it, with deadline reminders and a calendar of your records.",
         "highlights": [
           "Automatic check-ins",
@@ -82,7 +91,10 @@
       },
       "zh": {
         "name": "打卡鸭",
+        "categoryLabel": "习惯养成",
+        "storefront": { "url": "https://apps.apple.com/cn/app/id6760517368" },
         "tagline": "按 App 使用时长自动打卡",
+        "cardPitch": "选好常用的 App，设下时长目标。达标自动打卡，记录随时翻看。",
         "description": "设定每天的 App 使用目标，时长达标后自动打卡。支持截止提醒、日历记录和桌面小组件。",
         "highlights": [
           "使用达标，自动打卡",
@@ -98,26 +110,33 @@
     "status": "available",
     "appStoreUrl": "https://apps.apple.com/us/app/tilesense-mahjong-trainer/id6830058870",
     "icon": "/images/tilesense/icon.png",
+    "smallIcon": "/images/tilesense/icon-160.webp",
+    "previewLayout": "analysis",
     "screenshots": [
-      { "src": "/images/tilesense/learn.webp", "en": "Courses", "zh": "课程" },
-      { "src": "/images/tilesense/why.webp", "en": "Answer explanations", "zh": "答案图解" },
-      { "src": "/images/tilesense/guide.webp", "en": "Mahjong basics", "zh": "麻将入门" },
-      { "src": "/images/tilesense/analyze.webp", "en": "Hand analyzer", "zh": "手牌分析" },
-      { "src": "/images/tilesense/practice.webp", "en": "Daily practice", "zh": "每日练习" }
+      { "src": "/images/tilesense/learn.webp", "en": "Courses", "zh": "课程", "height": 1695, "previewWidth": 480 },
+      { "src": "/images/tilesense/why.webp", "en": "Answer explanations", "zh": "答案图解", "height": 1695, "previewWidth": 480 },
+      { "src": "/images/tilesense/guide.webp", "en": "Mahjong basics", "zh": "麻将入门", "height": 1695 },
+      { "src": "/images/tilesense/analyze.webp", "en": "Hand analyzer", "zh": "手牌分析", "height": 1695, "showcase": true, "excerpt": { "src": "/images/tilesense/analyze-hand.webp", "width": 736, "height": 410 } },
+      { "src": "/images/tilesense/practice.webp", "en": "Daily practice", "zh": "每日练习", "height": 1695 }
     ],
     "platform": "iPhone",
     "requirement": "iOS 17+",
-    "accent": "#dff2df",
+    "accent": "#DFEBDD",
     "locales": {
       "en": {
         "name": "TileSense",
+        "categoryLabel": "Mahjong study",
         "tagline": "Mahjong lessons and hand analysis",
+        "cardPitch": "Compare the tiles each discard leaves open. Then work through 34 lessons on how to read a hand.",
         "description": "Study tile efficiency, defense and discard choices with 34 lessons, practice questions and a hand analyzer.",
         "highlights": ["7 units, 34 lessons", "Daily practice & review", "Hand analyzer"]
       },
       "zh": {
         "name": "牌感",
+        "categoryLabel": "麻将学习",
+        "storefront": { "url": "https://apps.apple.com/us/app/tilesense-learn-mahjong/id6830058870", "label": "在美区 App Store 下载", "shortLabel": "美区下载" },
         "tagline": "麻将入门、牌效训练与手牌分析",
+        "cardPitch": "摆出一手牌，比较每种弃牌的进张。跟着 34 节课，练习判断下一步。",
         "description": "34 节课程，配合图解、练习题和手牌分析器，学习牌效、防守和弃牌判断。",
         "highlights": ["7 个单元，34 节课", "每日练习与错题复习", "手牌分析器"]
       }
@@ -128,10 +147,14 @@
     "category": "tool",
     "status": "coming-soon",
     "icon": "/images/mapleoath/icon.png",
+    "smallIcon": "/images/mapleoath/icon-160.webp",
+    "previewLayout": "prints",
     "screenshotStyle": "poster",
     "screenshots": [
       {
         "src": { "en": "/images/mapleoath/en/1.webp", "zh": "/images/mapleoath/zh/1.webp" },
+        "showcase": true,
+        "previewWidth": 480,
         "en": "Question sources",
         "zh": "题目来源",
         "width": 880,
@@ -139,6 +162,7 @@
       },
       {
         "src": { "en": "/images/mapleoath/en/2.webp", "zh": "/images/mapleoath/zh/2.webp" },
+        "previewWidth": 480,
         "en": "Learning paths",
         "zh": "学习主线",
         "width": 880,
@@ -175,18 +199,22 @@
     ],
     "platform": "iPhone",
     "requirement": "iOS 17+",
-    "accent": "#f6e6d8",
+    "accent": "#F3DEDA",
     "locales": {
       "en": {
         "name": "MapleOath",
+        "categoryLabel": "Citizenship study",
         "tagline": "Canadian citizenship test prep",
+        "cardPitch": "Study for the Canadian citizenship test with 538 sourced questions and bilingual explanations.",
         "description": "538 questions based on Discover Canada, with English–Chinese explanations, chapter practice and mock tests.",
         "highlights": ["538 sourced questions", "5 guided paths", "One-time purchase"],
         "screenshotNote": "Officials shown were checked on November 15, 2026. Refer to official sources for updates."
       },
       "zh": {
         "name": "枫誓",
+        "categoryLabel": "入籍备考",
         "tagline": "加拿大入籍考试备考",
+        "cardPitch": "用 538 道有出处的题和中英双语解析，准备加拿大入籍考试。",
         "description": "538 道基于《Discover Canada》的题目，提供中英对照、章节练习和模拟考试。",
         "highlights": ["538 题，每题有出处", "5 条学习主线", "一次买断，不订阅"],
         "screenshotNote": "截图中的官员信息核实于 2026-11-15，以官方来源为准。"
@@ -199,10 +227,13 @@
     "status": "available",
     "appStoreUrl": "https://apps.apple.com/app/id6836203431",
     "icon": "/images/dayweave/icon.png",
+    "previewLayout": "calendar",
+    "smallIcon": "/images/dayweave/icon-160.webp",
     "screenshotStyle": "poster",
     "screenshots": [
       {
         "src": { "en": "/images/dayweave/en/planner.webp", "de": "/images/dayweave/de/planner.webp" },
+        "previewWidth": 480,
         "en": "Bridge-day planner",
         "zh": "桥接日规划",
         "de": "Brückentage planen",
@@ -211,6 +242,9 @@
       },
       {
         "src": { "en": "/images/dayweave/en/calendar.webp", "de": "/images/dayweave/de/calendar.webp" },
+        "showcase": true,
+        "excerpt": { "src": { "en": "/images/dayweave/en/calendar-month.webp", "de": "/images/dayweave/de/calendar-month.webp" }, "width": 714, "height": 638 },
+        "previewWidth": 480,
         "en": "Public and school holiday calendar",
         "zh": "公共假日与学校假期日历",
         "de": "Feiertage und Schulferien im Kalender",
@@ -244,23 +278,29 @@
     ],
     "platform": "iPhone",
     "requirement": "iOS 17+",
-    "accent": "#dbe9ec",
+    "accent": "#E0EAF3",
     "locales": {
       "en": {
         "name": "Dayweave",
+        "categoryLabel": "Leave planning",
         "tagline": "Annual leave planning for Germany",
+        "cardPitch": "Join German public holidays to weekends and see how far your leave can stretch.",
         "description": "Find longer breaks around Germany’s public holidays, check school holiday dates and keep track of your remaining leave.",
         "highlights": ["All 16 German states", "Bridge-day suggestions", "Offline leave tracking"]
       },
       "zh": {
         "name": "Dayweave",
+        "categoryLabel": "假期规划",
+        "storefront": { "url": "https://apps.apple.com/de/app/dayweave-urlaubsplaner/id6836203431", "label": "在德区 App Store 下载", "shortLabel": "德区下载" },
         "tagline": "德国年假规划与假期日历",
+        "cardPitch": "把德国的公共假日接上周末，算算几天年假能换来多长的假期。",
         "description": "结合德国各州的公共假日和周末，用更少年假拼出长假，同时查看学校假期和自己的年假余额。",
         "highlights": ["覆盖德国 16 个联邦州", "桥接日建议", "离线记录年假"],
         "screenshotNote": "App 提供德语和英语界面，截图展示英语版。"
       },
       "de": {
         "name": "Dayweave",
+        "categoryLabel": "Urlaubsplanung",
         "tagline": "Dein Urlaubsplaner für Deutschland",
         "description": "Finde längere Auszeiten rund um Feiertage, sieh die Schulferien deines Bundeslands und behalte deinen Resturlaub im Blick.",
         "highlights": ["Alle 16 Bundesländer", "Brückentage auf einen Blick", "Urlaubskonto offline"]
