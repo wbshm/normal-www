@@ -52,6 +52,7 @@ const imageUrl = new URL(withBase(image), site.url).href;
 const email = `mailto:${site.email}?subject=${encodeURIComponent(slug ? `${slug} support` : `Hello ${site.name}`)}`;
 const copyright = `© ${new Date().getUTCFullYear()} ${appBrand?.name ?? t.rights}`;
 const resolvedAppStoreId = appStoreId ?? (slug === 'dayweave' ? '6836203431' : undefined);
+const trackPageView = import.meta.env.PROD && new URL(site.url).hostname === 'wangrq.cn' && !noindex;
 ---
 <!doctype html>
 <html lang={languageInfo[locale].tag}>
@@ -83,6 +84,17 @@ const resolvedAppStoreId = appStoreId ?? (slug === 'dayweave' ? '6836203431' : u
     <meta name="twitter:description" content={description} />
     <meta name="twitter:image" content={imageUrl} />
     <link rel="sitemap" href={withBase('/sitemap.xml')} />
+    {trackPageView && (
+      <script
+        is:inline
+        defer
+        src="https://cloud.umami.is/script.js"
+        data-website-id="45f48bcf-a2a8-446d-ad03-4f42b1d0edc0"
+        data-domains="wangrq.cn"
+        data-exclude-search="true"
+        data-exclude-hash="true"
+      ></script>
+    )}
     {structuredData.map((schema) => <script type="application/ld+json" set:html={JSON.stringify(schema)} />)}
   </head>
   <body>

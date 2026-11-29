@@ -14,6 +14,8 @@ assert(siteName, 'Verification requires the public site name.');
 const files = await readdir(root, { recursive: true });
 const htmlFiles = files.filter((file) => file.endsWith('.html'));
 const sitemap = await readFile(new URL('sitemap.xml', root), 'utf8');
+const isMainSite = new URL(origin).hostname === 'wangrq.cn';
+const umamiSource = 'https://cloud.umami.is/script.js';
 const languageTags = { en: 'en', zh: 'zh-CN', de: 'de', ja: 'ja' };
 const prefixFor = (locale) => locale === 'en' ? '' : `${locale}/`;
 const storeAppId = (url) => new URL(url).pathname.match(/\/id(\d+)\/?$/)?.[1];
@@ -35,7 +37,9 @@ function verifyScripts(html, label) {
   const scripts = [...html.matchAll(/<script\b([^>]*)>([\s\S]*?)<\/script>/gi)];
   const hasGallery = html.includes('data-screenshot-gallery');
   const hasPlanner = html.includes('data-bridge-planner');
+  const expectsUmami = isMainSite && label !== '404.html';
   const executable = [];
+  let umamiCount = 0;
   for (const script of scripts) {
     const attrs = attributes(script[1]);
     if (attrs.type === 'application/ld+json') {
@@ -44,8 +48,19 @@ function verifyScripts(html, label) {
       assert(hasPlanner || (html.includes('class="product-hero"') && schema['@type'] === 'SoftwareApplication'), `${label}: unexpected structured data.`);
       continue;
     }
+    if (attrs.src === umamiSource) {
+      umamiCount++;
+      assert(/\sdefer(?:\s|=|$)/.test(script[1]), `${label}: Umami must load with defer.`);
+      assert.match(attrs['data-website-id'] ?? '', /^[\da-f]{8}(?:-[\da-f]{4}){3}-[\da-f]{12}$/i, `${label}: invalid Umami website ID.`);
+      assert.equal(attrs['data-domains'], 'wangrq.cn', `${label}: Umami must be limited to the main domain.`);
+      assert.equal(attrs['data-exclude-search'], 'true', `${label}: Umami must exclude query strings.`);
+      assert.equal(attrs['data-exclude-hash'], 'true', `${label}: Umami must exclude URL fragments.`);
+      assert.equal(script[2].trim(), '', `${label}: unexpected Umami inline script.`);
+      continue;
+    }
     executable.push({ attrs, body: script[2] });
   }
+  assert.equal(umamiCount, expectsUmami ? 1 : 0, `${label}: unexpected number of Umami scripts.`);
   const expectedCount = (hasGallery ? 1 : 0) + (hasPlanner ? 1 : 0);
   assert.equal(executable.length, expectedCount, `${label}: unexpected number of client scripts.`);
   const allowedSources = new Set([

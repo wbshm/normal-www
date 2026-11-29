@@ -4,7 +4,7 @@ locale: zh
 kind: privacy
 title: Anglepop 隐私政策
 description: Anglepop 如何处理本机游戏数据、Apple 购买服务，以及你主动发送的支持信息。
-updated: "2026-11-04"
+updated: "2026-11-29"
 ---
 
 ## 关于本政策
@@ -54,7 +54,9 @@ Anglepop 不要求玩家在 App 内提交个人信息，我们不会明知是儿
 
 ## 访问本网站
 
-本网站主站 [wangrq.cn](https://wangrq.cn/) 由开发者管理的服务器提供，同时保留 [GitHub Pages 站点](https://wbshm.github.io/normal-www/)。我们没有加入统计分析、广告脚本或联系表单。网站服务器为提供网页和维护安全，会处理访问者 IP 地址等技术请求信息。访问 GitHub Pages 站点时，GitHub 对相关信息的处理适用 [GitHub 隐私声明](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement)。网站托管数据与 Anglepop 的本机游戏数据相互独立。
+本网站主站 [wangrq.cn](https://wangrq.cn/) 由开发者管理的服务器提供。网站服务器为提供网页和维护安全，会处理访问者 IP 地址等技术请求信息。我们也保留 [GitHub Pages 站点](https://wbshm.github.io/normal-www/)，GitHub 对请求信息的处理适用其[隐私声明](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement)。
+
+主站使用 Umami Cloud 统计页面浏览量和访问来源。统计脚本会向 Umami 发送页面路径、来源、浏览器及设备类型等信息，页面地址中的查询参数和锚点会被排除。统计脚本不使用 Cookie。Umami 会处理 IP 地址以提供统计功能（包括估算地区），也可能在运维或安全日志中保留 IP 地址。网站统计与 Anglepop 的本机游戏数据相互独立。详情见 [Umami 隐私政策](https://umami.is/privacy)。
 
 ## 政策更新与联系
 

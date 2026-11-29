@@ -4,7 +4,7 @@ locale: en
 kind: privacy
 title: Anglepop Privacy Policy
 description: How Anglepop handles local game data, Apple purchases, and information you choose to send for support.
-updated: "2026-11-04"
+updated: "2026-11-29"
 ---
 
 ## About this policy
@@ -54,7 +54,9 @@ Anglepop does not ask players to submit personal information inside the app. We 
 
 ## Visiting this website
 
-The main site at [wangrq.cn](https://wangrq.cn/) is served from a server managed by the developer. A copy remains available on [GitHub Pages](https://wbshm.github.io/normal-www/). We have not added analytics, advertising scripts, or a contact form. Website servers process technical request information, including visitors' IP addresses, to deliver pages and maintain security. When you visit the GitHub Pages site, GitHub's handling of this information is governed by [GitHub's Privacy Statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement). Website hosting data is separate from Anglepop's local game data.
+The main site at [wangrq.cn](https://wangrq.cn/) is served from a server managed by the developer. Website servers process technical request information, including visitors' IP addresses, to deliver pages and maintain security. A copy remains available on [GitHub Pages](https://wbshm.github.io/normal-www/), where GitHub handles request information under its [Privacy Statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
+
+The main site uses Umami Cloud to measure page views and understand how people find the site. The tracker sends information such as the page path, referrer, browser, and device type to Umami. It excludes query strings and fragments from the page URL. The tracker uses no cookies. Umami processes IP addresses to provide analytics, including approximate location, and may keep them in operational or security logs. Website analytics are separate from Anglepop's local game data. See [Umami's privacy policy](https://umami.is/privacy).
 
 ## Changes and contact
 
