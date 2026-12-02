@@ -46,6 +46,8 @@ Learning progress and settings stay on the current device, without cross-device 
 
 Open **Me → Tile style** to choose classic artwork or large numbers, with three tile-back colors.
 
+Mahjong tile artwork by 蔡蜜, licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0).
+
 ## What does the analyzer support?
 
 The analyzer supports 13-tile and Taiwanese 16-tile hands, comparing shanten and effective tiles for each discard. You can mark tiles already seen on the table to account for the draws that remain.
