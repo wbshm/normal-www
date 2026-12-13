@@ -1,0 +1,81 @@
+{
+  "id": "advanced.tradeoff",
+  "slug": "tradeoff",
+  "diagram": "34m 68s 1z",
+  "updated": "2026-12-13",
+  "related": [
+    "shape",
+    "safe",
+    "factors"
+  ],
+  "copy": {
+    "zh": {
+      "title": "进张多就一定要留吗？",
+      "lead": "比较速度时也要看下一步听口和需要承担的风险。",
+      "walkthrough": "三四万有两端，六八条只接七条。若东对主要威胁比较安全，打东换速度也会消耗下一巡的退路。",
+      "pitfall": "未见张数只是一个指标。不能把多一张进张直接换算为固定分数。",
+      "question": "当七条全见而二、五万都未见，只比较两个搭子保留谁？",
+      "answer": "留三四万。两端都能进，六八条原来的直接进张已用尽。随后再看舍牌危险度。",
+      "principles": [
+        "进张最多的打法，不一定最好。",
+        "多出来的进张如果只能听愚形，就不太划算。",
+        "对手快胡时，还可以留 1 张安全牌，少一点进张也值得。"
+      ],
+      "notes": {
+        "mcr": "东若是自风或场风，还有形成刻子得番的机会。",
+        "taiwan": "副露越多，十六张里能自由调动的牌越少。先数固定面子。"
+      }
+    },
+    "ja": {
+      "title": "受け入れ最大なら必ず残す？",
+      "lead": "速さに加え、次の待ちと押すリスクを比べます。",
+      "walkthrough": "三四萬は両面、六八索は七索のみ。東が相手に比較的通しやすければ、先に切ると次の巡の逃げ道が減ります。",
+      "pitfall": "有効牌1枚を一定の点数に換算することはできません。",
+      "question": "七索4枚が見え、二・五萬は見えていません。どちらを残す？",
+      "answer": "三四萬です。両側が残り六八索の直接の受けは尽きています。次に切る牌の危険度も調べます。",
+      "principles": [
+        "有効牌が一番多い打牌が、いつも最善とは限りません。",
+        "増えた有効牌が愚形にしかならないなら、あまり得ではありません。",
+        "相手が和了りそうなら、有効牌を少し減らしても安全牌を1枚残す価値があります。"
+      ],
+      "notes": {
+        "mcr": "東が自風や場風なら刻子の点もあります。",
+        "taiwan": "16枚でも鳴くほど自由な牌が減ります。先に固定面子を数えます。"
+      }
+    },
+    "en": {
+      "title": "Should you always maximize effective draws?",
+      "lead": "Compare speed with the next wait and the price of taking a risk.",
+      "walkthrough": "3–4 characters has two ends while 6–8 bamboo needs a 7. If East is relatively safe, discarding it for speed uses up a possible escape next turn.",
+      "pitfall": "An extra effective tile does not have a fixed point value.",
+      "question": "All 7 bamboo are out. Neither 2 nor 5 characters is visible. Which block would you keep?",
+      "answer": "Keep 3–4 characters. Both ends remain while the gap has no direct completion. Then check the danger of your discard.",
+      "principles": [
+        "The discard with the most effective tiles isn't always the best.",
+        "If the extra effective tiles only lead to poor shapes, they're not worth much.",
+        "When an opponent is close, keeping one safe tile is worth a few effective tiles."
+      ],
+      "notes": {
+        "mcr": "East can form a scoring pung as seat or round wind.",
+        "taiwan": "Count fixed sets first. Each call reduces the flexible part of a 16-tile hand."
+      }
+    },
+    "zh-tw": {
+      "title": "進張多就一定要留嗎？",
+      "lead": "比較速度時也要看下一步聽牌張和需要承擔的風險。",
+      "walkthrough": "三四萬有兩端，六八條只接七條。若東對主要威脅比較安全，打東換速度也會消耗下一巡的退路。",
+      "pitfall": "未見張數只是一個指標。不能把多一張進張直接換算為固定分數。",
+      "question": "當七條全見而二、五萬都未見，只比較兩個搭子保留誰？",
+      "answer": "留三四萬。兩端都能進，六八條原來的直接進張已用盡。隨後再看捨牌危險度。",
+      "principles": [
+        "進張最多的打法，不一定最好。",
+        "多出來的進張如果只能聽愚形，就不太划算。",
+        "對手快胡時，還可以留 1 張安全牌，少一點進張也值得。"
+      ],
+      "notes": {
+        "mcr": "東若是自風或場風，還有形成刻子得番的機會。",
+        "taiwan": "副露越多，十六張裡能自由調動的牌越少。先數固定面子。"
+      }
+    }
+  }
+}

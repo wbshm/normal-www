@@ -1,0 +1,81 @@
+{
+  "id": "efficiency.partials",
+  "slug": "partials",
+  "diagram": "123m 789m 12p 67p 34s 55z",
+  "updated": "2026-12-13",
+  "related": [
+    "shanten",
+    "ukeire",
+    "isolated"
+  ],
+  "copy": {
+    "zh": {
+      "title": "同样是一向听，为什么多出 4 张有效牌？",
+      "lead": "比较打一筒和打六筒。两种舍牌都留一向听，但保留两个两面搭子可以多接一种牌。",
+      "walkthrough": "先固定两组万子顺子和白板对子。拆一二筒，六七筒与三四条各等两种牌。拆六七筒，一二筒只能等三筒。假设没有额外已见牌，每种有四张。",
+      "pitfall": "打二筒在这一步的向听数和进张数上也并列最优。单步牌效没有考虑对手、役和打点，不能直接推断整局胜率。",
+      "question": "如果五筒已有三张可见，且其他条件不变，打一筒的优势还有几张？",
+      "answer": "原来的 16 张中扣掉三张五筒，还剩 13 张。打六筒的 12 张不含五筒，所以只差 1 张。比较前先更新已见牌。",
+      "principles": [
+        "连着的两张、又不靠边，叫两面：两头都能接，等 2 种牌。",
+        "中间空一张，叫坎张：只等中间那 1 种。",
+        "1-2 或 8-9 靠在边上，叫边张：也只等 1 种。"
+      ],
+      "notes": {
+        "mcr": "若追求三色三同顺等番种，还要检查拆掉的搭子是否破坏目标。这里仅比较向听与有效张数。",
+        "riichi": "白板对子本身不是役。若碰白取得役牌，须重新比较副露后的舍牌。"
+      }
+    },
+    "ja": {
+      "title": "同じ1シャンテンなのに、受け入れが4枚も違うのはなぜ？",
+      "lead": "一筒切りと六筒切りはどちらも1シャンテン。両面を二つ残すと、受け入れが1種類増えます。",
+      "walkthrough": "萬子の順子二つと白の対子を固定します。一二筒を外すと六七筒と三四索が残り、それぞれ両面です。六七筒を外すと一二筒は三筒だけ。ほかに見えている牌はないとします。",
+      "pitfall": "二筒切りもシャンテン数と受け入れ枚数は同じです。ここでは相手の動きや役、打点を考えていないため、局の勝率まではわかりません。",
+      "question": "五筒がすでに3枚見えていたら、一筒切りの優位は何枚になりますか？",
+      "answer": "16枚から五筒3枚を引いて13枚。六筒切りの12枚には五筒が含まれないので差は1枚です。場に見えている牌を引いて比べましょう。",
+      "principles": [
+        "端ではない連続した2枚を 両面 といいます。両側がくっつくので2種類待ちです。",
+        "真ん中が1枚空いた形を 嵌張 といいます。真ん中の1種類だけを待ちます。",
+        "端の1-2や8-9を 辺張 といいます。これも1種類待ちです。"
+      ],
+      "notes": {
+        "mcr": "三色三同順を狙うときは、外すターツが必要な順子の一部かも確認します。表は速度だけの比較です。",
+        "riichi": "白の対子だけでは役になりません。白をポンして役を得たら残りの手で打牌を比べます。"
+      }
+    },
+    "en": {
+      "title": "Which discard gains four effective tiles?",
+      "lead": "Discarding the 1 or the 6 of dots leaves one shanten. Keeping two open-ended shapes adds one more kind of improving tile.",
+      "walkthrough": "Set aside the two character runs and the white dragon pair. Breaking 1–2 dots keeps 6–7 dots and 3–4 bamboo, each open at both ends. Break 6–7 instead and only a 3 completes 1–2. Assume no extra tiles are visible.",
+      "pitfall": "Discarding 2 dots ties for best on these two measures. One-step efficiency leaves out opponents, scoring patterns and hand value, so it cannot predict your win rate.",
+      "question": "Three copies of 5 dots are now visible. How much of the advantage remains?",
+      "answer": "The first choice drops from 16 to 13. The other set of 12 contains no 5 dots, so the gap shrinks to just one. Update the visible count before comparing.",
+      "principles": [
+        "Two tiles in a row, away from the edge, make a two-sided wait: it takes a tile on either end, so 2 kinds.",
+        "A gap in the middle is a closed wait: it only takes the middle tile, 1 kind.",
+        "1-2 or 8-9 against the edge is an edge wait: also just 1 kind."
+      ],
+      "notes": {
+        "mcr": "For a target such as Mixed Triple Chow, check whether a discard breaks a required run. The table compares speed only.",
+        "riichi": "A white pair alone gives no yaku. Calling a third white secures a yaku but changes your discard choices."
+      }
+    },
+    "zh-tw": {
+      "title": "同樣是一向聽，為什麼多出 4 張有效牌？",
+      "lead": "比較打一筒和打六筒。兩種捨牌都留一向聽，但保留兩個兩面搭子可以多接一種牌。",
+      "walkthrough": "先固定兩組萬子順子和白板對子。拆一二筒，六七筒與三四條各等兩種牌。拆六七筒，一二筒只能等三筒。假設沒有額外已見牌，每種有四張。",
+      "pitfall": "打二筒在這一步的向聽數和進張數上也並列最優。單步牌效沒有考慮對手、役和打點，不能直接推斷整局勝率。",
+      "question": "如果五筒已有三張可見，且其他條件不變，打一筒的優勢還有幾張？",
+      "answer": "原來的 16 張中扣掉三張五筒，還剩 13 張。打六筒的 12 張不含五筒，所以只差 1 張。比較前先更新已見牌。",
+      "principles": [
+        "連著的兩張、又不靠邊，叫兩面：兩頭都能接，等 2 種牌。",
+        "中間空一張，叫坎張：只等中間那 1 種。",
+        "1-2 或 8-9 靠在邊上，叫邊張：也只等 1 種。"
+      ],
+      "notes": {
+        "mcr": "若追求三色三同順等番種，還要檢查拆掉的搭子是否破壞目標。這裡僅比較向聽與有效張數。",
+        "riichi": "白板對子本身不是役。若碰白取得役牌，須重新比較副露後的捨牌。"
+      }
+    }
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "id": "calls.after",
+  "slug": "after",
+  "diagram": "777z 123m 789p 34s 55z 1z",
+  "updated": "2026-12-13",
+  "related": [
+    "when",
+    "call-review",
+    "partials"
+  ],
+  "copy": {
+    "zh": {
+      "title": "碰完红中，接下来打哪张？",
+      "lead": "把碰好的面子移到一边，只比较还能打出的牌。",
+      "walkthrough": "第一组红中已碰，保留两组顺子、白板对子和三四条，打孤立的东就能听牌。",
+      "pitfall": "三张红中已不在可选范围内。不要把已经亮出的牌重新放回手里重排。",
+      "question": "若改打三条，四条和东能否直接搭成顺子？",
+      "answer": "不能。字牌不连顺，四条也失去邻张。若只比较形状，打东保留二五条两面更好。",
+      "principles": [
+        "亮出的面子已经固定，只看手里剩下的牌。",
+        "鸣牌后手牌少，更要留两面、先打孤张。"
+      ],
+      "notes": {
+        "mcr": "红中刻子和两面只能说明部分番种及牌形。另查能否用其他组合达到八番。",
+        "taiwan": "把六万刻子也圈起来。现在是红中一组、两组顺子、一组万子刻子和眼，最后只差第五组。"
+      }
+    },
+    "ja": {
+      "title": "中をポンした後に何を切る？",
+      "lead": "鳴いた面子を脇に置き、手の中で動かせる牌だけを比べます。",
+      "walkthrough": "中はポン済み。順子二つと白の対子、三四索を残し、孤立した東を切ればテンパイです。",
+      "pitfall": "公開した中3枚は打牌候補に戻せません。",
+      "question": "三索を切ると四索と東で順子を作れますか？",
+      "answer": "作れません。字牌は順子にならず、四索は孤立します。東を切れば二・五索の両面です。",
+      "principles": [
+        "さらした面子は固定。手に残った牌だけを見ます。",
+        "鳴いたあとは手牌が少ないので、両面を残し孤立牌から切ることがより大切です。"
+      ],
+      "notes": {
+        "mcr": "中の刻子と両面だけでは8点の保証はありません。他の組み合わせを調べます。",
+        "taiwan": "六萬の刻子も数えます。中、順子二つ、六萬と雀頭があり、あと五組目だけです。"
+      }
+    },
+    "en": {
+      "title": "What should you discard after a pung?",
+      "lead": "Set aside the called triplet and compare only movable tiles.",
+      "walkthrough": "The red dragons are exposed. Keep the runs, the white pair and 3–4 bamboo. Cutting East reaches tenpai.",
+      "pitfall": "Do not return the exposed red dragons to the candidates.",
+      "question": "If you cut 3 bamboo, can the remaining 4 bamboo and East form a run?",
+      "answer": "No. Honors cannot form runs. The 4 becomes isolated. Cutting East instead keeps the two-sided wait for 2 or 5.",
+      "principles": [
+        "The shown meld is fixed. Only look at the tiles left in your hand.",
+        "After a call your hand is small, so keep two-sided waits and cut isolated tiles first."
+      ],
+      "notes": {
+        "mcr": "A red pung and a wide wait do not establish eight fan. Inspect the rest of the scoring patterns.",
+        "taiwan": "Include the 6-character triplet. Red, two runs, that triplet and the eyes leave only the fifth set unfinished."
+      }
+    },
+    "zh-tw": {
+      "title": "碰完紅中，接下來打哪張？",
+      "lead": "把碰好的面子移到一邊，只比較還能打出的牌。",
+      "walkthrough": "第一組紅中已碰，保留兩組順子、白板對子和三四條，打孤立的東就能聽牌。",
+      "pitfall": "三張紅中已不在可選範圍內。不要把已經亮出的牌重新放回手裡重排。",
+      "question": "若改打三條，四條和東能否直接搭成順子？",
+      "answer": "不能。字牌不連順，四條也失去鄰張。若只比較形狀，打東保留二五條兩面更好。",
+      "principles": [
+        "亮出的面子已經固定，只看手裡剩下的牌。",
+        "鳴牌後手牌少，更要留兩面、先打孤張。"
+      ],
+      "notes": {
+        "mcr": "紅中刻子和兩面只能說明部分番種及牌形。另查能否用其他組合達到八番。",
+        "taiwan": "把六萬刻子也圈起來。現在是紅中一組、兩組順子、一組萬子刻子和眼，最後只差第五組。"
+      }
+    }
+  },
+  "taiwanDiagram": "777z 123m 789p 666m 34s 55z 1z"
+}

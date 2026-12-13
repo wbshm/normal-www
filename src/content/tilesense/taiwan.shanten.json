@@ -1,0 +1,77 @@
+{
+  "id": "taiwan.shanten",
+  "slug": "shanten",
+  "diagram": "123m 789m 666z 45p 23s 55z 4z",
+  "updated": "2026-12-13",
+  "related": [
+    "ukeire",
+    "blocks",
+    "iishanten"
+  ],
+  "copy": {
+    "zh": {
+      "title": "十六张怎么算向听？",
+      "lead": "先锁定五组面子和一对眼的目标。差一次有效摸打就能听牌，叫一向听。",
+      "walkthrough": "已有三组面子，白板是眼，四五筒和二三条分别差一张。摸六筒打北，留下二三条。",
+      "pitfall": "用十三张的四组标准去数，会把第三组后面的缺口漏掉。",
+      "question": "若改成摸一条打北，听口如何变化？",
+      "answer": "一二三条完成，改听三、六筒。两条路线都由一向听进到听牌。",
+      "principles": [
+        "台湾 16 张标准胡牌是 5 组面子 + 1 对眼（17 张）。",
+        "面子是 3 张一组：连着的叫顺子，一样的叫刻子。",
+        "2 张一样的牌叫对子，胡牌时作眼（也称雀头）。",
+        "向听数：离听牌还差几张。数字越小，离胡越近。",
+        "后续牌效课术语对照：眼=雀头，中洞=坎张，边洞=边张。"
+      ],
+      "notes": {}
+    },
+    "ja": {
+      "title": "台湾16枚のシャンテン数は？",
+      "lead": "5面子と1雀頭を目標に数えます。あと1回の有効なツモと打牌でテンパイなら1シャンテンです。",
+      "walkthrough": "3面子に白の雀頭、四五筒と二三索が残ります。六筒を引き北を切れば二三索が残ります。",
+      "pitfall": "13枚の4面子で数えると必要な組を一つ見落とします。",
+      "question": "代わりに一索を引いて北を切ると？",
+      "answer": "一二三索ができ、三・六筒待ちです。どちらも1シャンテンからテンパイします。",
+      "principles": [
+        "台湾16枚の基本アガリ形は 5面子＋1雀頭（計17枚）です。",
+        "面子は3枚1組。連続する 順子 と同じ牌3枚の 刻子 があります。",
+        "同じ牌2枚の 対子 がアガリ時の 雀頭（台湾では「眼」）になります。",
+        "シャンテン数 はテンパイまでの距離。小さいほどアガリに近いです。",
+        "台湾用語の対応：眼＝雀頭、中洞＝嵌張、辺洞＝辺張。"
+      ],
+      "notes": {}
+    },
+    "en": {
+      "title": "How do you count shanten with 16 tiles?",
+      "lead": "Aim for five sets and a pair. One useful draw and discard from ready means one shanten.",
+      "walkthrough": "Three sets are complete with whites as eyes. Both 4–5 dots and 2–3 bamboo need one. Draw 6 dots and discard North for a bamboo wait.",
+      "pitfall": "A four-set target misses a whole slot.",
+      "question": "Instead draw 1 bamboo and discard North. What changes?",
+      "answer": "You finish 1–2–3 bamboo and wait on 3 or 6 dots. Either route advances from one shanten to ready.",
+      "principles": [
+        "A standard 16-tile Taiwan win is 5 melds + 1 pair (17 tiles).",
+        "A meld is 3 tiles: consecutive tiles make a chow, 3 alike make a pung.",
+        "Two identical tiles form a pair, called the eyes in Taiwan.",
+        "Shanten is how many steps away from tenpai. Lower is closer.",
+        "Quick glossary for upcoming lessons: Eye = Pair head, Inside = Closed wait."
+      ],
+      "notes": {}
+    },
+    "zh-tw": {
+      "title": "十六張怎麼算向聽？",
+      "lead": "先鎖定五組面子和一對眼的目標。差一次有效摸打就能聽牌，叫一向聽。",
+      "walkthrough": "已有三組面子，白板是眼，四五筒和二三條分別差一張。摸六筒打北，留下二三條。",
+      "pitfall": "用十三張的四組標準去數，會把第三組後面的缺口漏掉。",
+      "question": "若改成摸一條打北，聽牌張如何變化？",
+      "answer": "一二三條完成，改聽三、六筒。兩條路線都由一向聽進到聽牌。",
+      "principles": [
+        "台灣 16 張標準胡牌是 5 組面子 + 1 對眼（17 張）。",
+        "面子是 3 張一組：連著的叫順子，一樣的叫刻子。",
+        "2 張一樣的牌叫對子，胡牌時作眼（也稱雀頭）。",
+        "向聽數：離聽牌還差幾張。數字越小，離胡越近。",
+        "後續牌效課術語對照：眼=雀頭，中洞=坎張，邊洞=邊張。"
+      ],
+      "notes": {}
+    }
+  }
+}

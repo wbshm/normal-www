@@ -1,0 +1,69 @@
+{
+  "id": "taiwan.blocks",
+  "slug": "blocks",
+  "diagram": "456m 222z 777z 23m 46s 89p 66z",
+  "updated": "2026-12-13",
+  "related": [
+    "melds",
+    "partials",
+    "pairs"
+  ],
+  "copy": {
+    "zh": {
+      "title": "十六张六搭理论，七块怎么减成六块？",
+      "lead": "给五组面子和一对眼各留一个位置，比较多出来的那块。",
+      "walkthrough": "图中三个完成面子、三个搭子和一对发。将发留作眼，二三万有两面，四六条和八九筒各接一种。",
+      "pitfall": "同为四张的理论进张，实际还要扣桌面牌。",
+      "question": "若七筒全见，五条未见，优先拆哪块？",
+      "answer": "先拆八九筒。七筒已没有剩余，四六条仍有四张五条能直接完成。",
+      "principles": [
+        "台湾 16 张胡牌要 5 面子 + 1 对眼，一共 6 搭。",
+        "六搭理论：把手牌拆成 6 块，每块是面子、搭子或对子。",
+        "超过 6 块时，就有一块多余，优先拆掉最弱的那块。"
+      ],
+      "notes": {}
+    },
+    "ja": {
+      "title": "台湾の六ブロック理論、七つから何を外す？",
+      "lead": "5面子と1雀頭の場所を確保し、余る一組を比較します。",
+      "walkthrough": "図は3面子、3ターツ、發の対子。發を雀頭にすると二三萬は両面、四六索と八九筒は各1種類です。",
+      "pitfall": "最大4枚同士でも場に見える牌を引きます。",
+      "question": "七筒が全て見え五索は見えていない場合は？",
+      "answer": "八九筒を外します。七筒は残っておらず、四六索には五索4枚があります。",
+      "principles": [
+        "台湾16枚は5面子＋1雀頭、合計 6ブロック でアガります。",
+        "6ブロック理論：手牌を6つの塊（面子・ターツ・対子）に分けます。",
+        "6ブロックより多いときは、一番弱いブロックから払います。"
+      ],
+      "notes": {}
+    },
+    "en": {
+      "title": "Seven blocks for six slots: what goes?",
+      "lead": "Reserve space for five sets and one pair, then identify the surplus block.",
+      "walkthrough": "Three sets, three incomplete runs and a green pair make seven. Keep the eyes. The 2–3 characters have two ends, while 4–6 bamboo and 8–9 dots each accept one type.",
+      "pitfall": "Two blocks with the same theoretical maximum can differ after exposure.",
+      "question": "All 7 dots are visible and no 5 bamboo are out. Which block would you break?",
+      "answer": "Break 8–9 dots. It has no direct completion left, while four 5 bamboo still fit 4–6.",
+      "principles": [
+        "A 16-tile Taiwan win needs 5 melds + 1 pair — 6 blocks total.",
+        "The six-block method: split your hand into 6 blocks (melds, partial melds, or pairs).",
+        "With more than 6 blocks, one block is extra — drop the weakest one first."
+      ],
+      "notes": {}
+    },
+    "zh-tw": {
+      "title": "十六張六搭理論，七塊怎麼減成六塊？",
+      "lead": "給五組面子和一對眼各留一個位置，比較多出來的那塊。",
+      "walkthrough": "圖中三個完成面子、三個搭子和一對發。將發留作眼，二三萬有兩面，四六條和八九筒各接一種。",
+      "pitfall": "同為四張的理論進張，實際還要扣桌面牌。",
+      "question": "若七筒全見，五條未見，優先拆哪塊？",
+      "answer": "先拆八九筒。七筒已沒有剩餘，四六條仍有四張五條能直接完成。",
+      "principles": [
+        "台灣 16 張胡牌要 5 面子 + 1 對眼，一共 6 搭。",
+        "六搭理論：把手牌拆成 6 塊，每塊是面子、搭子或對子。",
+        "超過 6 塊時，就有一塊多餘，優先拆掉最弱的那塊。"
+      ],
+      "notes": {}
+    }
+  }
+}

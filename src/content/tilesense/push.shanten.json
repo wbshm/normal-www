@@ -1,0 +1,77 @@
+{
+  "id": "push.shanten",
+  "slug": "distance",
+  "diagram": "23p 46s 55z 7m",
+  "updated": "2026-12-13",
+  "related": [
+    "shanten",
+    "factors",
+    "shape"
+  ],
+  "copy": {
+    "zh": {
+      "title": "听牌和一向听怎样改变攻守？",
+      "lead": "先比较下一次有效摸牌能完成和型，还是只能进听。",
+      "walkthrough": "若二三筒是最后缺口，摸一四筒就完成。若四六条也没完成，则同一次进张只补好一组，仍需等五条。",
+      "pitfall": "把一向听当成已经听牌，会高估自己下一巡结束的机会。",
+      "question": "只剩一次自己的摸牌，按普通型且无人鸣牌。一向听能靠这次自摸结束吗？",
+      "answer": "不能。一次有效摸牌最多进听。若本来已听牌，才可能直接自摸。",
+      "principles": [
+        "离胡的远近，最影响攻守。",
+        "听牌但只能胡很少的牌（愚形），要更小心。"
+      ],
+      "notes": {
+        "mcr": "离成型一步还要看是否能凑八番。若必须再换一组，不要照搬普通一向听的估计。",
+        "taiwan": "把眼与已经完成的三组圈起来，另两组都缺一张时，剩一次摸牌只能补其中一组。"
+      }
+    },
+    "ja": {
+      "title": "テンパイと1シャンテンで押し引きはどう違う？",
+      "lead": "次の有効牌でアガれるのか、テンパイまでなのかを確認します。",
+      "walkthrough": "最後が二三筒なら一・四筒で完成。四六索も未完成なら同じツモではまだ五索が必要です。",
+      "pitfall": "1シャンテンをテンパイと同じに扱うと次巡のチャンスを過大評価します。",
+      "question": "自分のツモはあと1回。一般形の1シャンテンから鳴きなしでツモアガリできますか？",
+      "answer": "できません。有効牌でテンパイまでです。既にテンパイなら直接ツモが可能です。",
+      "principles": [
+        "和了までの距離が、押し引きに一番影響します。",
+        "テンパイでも待ちが少ない（愚形）なら、もっと慎重に。"
+      ],
+      "notes": {
+        "mcr": "形が近くても8点を確認します。さらに一組替えるなら一般形の距離だけでは足りません。",
+        "taiwan": "雀頭と3面子を固定し、残る二つが未完成なら最後の1回で両方は埋まりません。"
+      }
+    },
+    "en": {
+      "title": "How does one shanten change a push?",
+      "lead": "Ask whether the next improving draw finishes the hand or merely gets it ready.",
+      "walkthrough": "If 2–3 dots is the last gap, 1 or 4 completes it. If 4–6 bamboo also needs work, that same draw still leaves you looking for 5 bamboo.",
+      "pitfall": "Treating one shanten as ready inflates your next-turn chances.",
+      "question": "You have one ordinary draw left, no calls and a standard hand one shanten away. Can you win by that draw?",
+      "answer": "No. One useful draw can get you ready. A hand already in tenpai could win immediately.",
+      "principles": [
+        "How close you are matters most for push or fold.",
+        "Tenpai with only a few winning tiles (a poor shape) calls for more care."
+      ],
+      "notes": {
+        "mcr": "If a set needs replacing to reach eight fan, the nominal distance to the shape understates the work.",
+        "taiwan": "With the eyes and three sets fixed, a last draw can fill only one of the two remaining gaps."
+      }
+    },
+    "zh-tw": {
+      "title": "聽牌和一向聽怎樣改變攻守？",
+      "lead": "先比較下一次有效摸牌能完成和型，還是只能進聽。",
+      "walkthrough": "若二三筒是最後缺口，摸一四筒就完成。若四六條也沒完成，則同一次進張只補好一組，仍需等五條。",
+      "pitfall": "把一向聽當成已經聽牌，會高估自己下一巡結束的機會。",
+      "question": "只剩一次自己的摸牌，按普通型且無人鳴牌。一向聽能靠這次自摸結束嗎？",
+      "answer": "不能。一次有效摸牌最多進聽。若本來已聽牌，才可能直接自摸。",
+      "principles": [
+        "離胡的遠近，最影響攻守。",
+        "聽牌但只能胡很少的牌（愚形），要更小心。"
+      ],
+      "notes": {
+        "mcr": "離成型一步還要看是否能湊八番。若必須再換一組，不要照搬普通一向聽的估計。",
+        "taiwan": "把眼與已經完成的三組圈起來，另兩組都缺一張時，剩一次摸牌只能補其中一組。"
+      }
+    }
+  }
+}

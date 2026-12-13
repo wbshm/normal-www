@@ -1,0 +1,46 @@
+---
+import { link, numbered, routes, units, words, type Game, type Language, type Lesson } from '../../lib/tilesense';
+import { ui } from '../../lib/tilesense-practice';
+import { withBase } from '../../lib/urls';
+interface Props { game: Game; lang: Language; current: Lesson }
+const { game, lang, current } = Astro.props;
+const t = words[lang], x = ui[lang], lessons = routes[game];
+---
+<aside class="ts-toc">
+  <details class="ts-shelf">
+    <summary>
+      <svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+        <path d="M2 4h2m3 0h11M2 10h2m3 0h11M2 16h2m3 0h11"/>
+      </svg>
+      {t.catalog} <span data-unit-name>{t[current.unit]}</span>
+      <span data-position>{numbered(current.number)} / {lessons.length}</span>
+    </summary>
+    <div class="ts-directory" data-directory={game}>
+      <div class="ts-outline">
+        <strong>{t.catalog}</strong>
+        <span>{lessons.length} {t.lessons}</span>
+        <button type="button" data-close-menu aria-label={x.closeMenu} hidden>×</button>
+      </div>
+      <nav class="ts-tree" aria-label={t.catalog}>
+        {units.map((unit,i)=>{
+          const group=lessons.filter(l=>l.unit===unit);
+          return <details class="ts-unit" id={unit} name="ts-units" open={current.unit===unit}>
+            <summary class="ts-row">
+              <span class="ts-num">{numbered(i+1)}</span>
+              <strong>{t[unit]}</strong>
+              <small>{group.length}</small>
+            </summary>
+            {group.map(l=>
+              <a class="ts-lesson-link" href={link(lang,game,l)} data-topic={l.id}
+                aria-current={l.id===current.id?'page':undefined} title={l.copy[lang].title}>
+                <span>{numbered(l.number)}</span>{l.names[lang]}
+              </a>)}
+          </details>;
+        })}
+      </nav>
+      <button type="button" data-expand data-open={x.expand} data-close={x.fold} hidden>{x.expand}</button>
+    </div>
+  </details>
+  <dialog class="ts-drawer" aria-label={t.catalog}></dialog>
+</aside>
+<script is:inline type="module" src={withBase('/scripts/tilesense-learn.js')}></script>

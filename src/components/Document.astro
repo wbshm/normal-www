@@ -30,6 +30,10 @@ const formattedDate = updated ? new Intl.DateTimeFormat(languageInfo[locale].dat
         </nav>
       </details>
     </aside>}
-    <article class="prose document-content"><slot /></article>
+    <article class="prose document-content">
+      {app?.slug === 'tilesense' && locale === 'zh' && <nav class="legacy-locales" aria-label={t.language}>
+        {(['zh', 'zh-tw', 'ja', 'en'] as const).map(lang =>
+          <a id={lang === 'zh-tw' ? 'zh-hant' : lang} href={pageUrl(lang, app.slug, kind)}>{lang === 'zh' ? '简中' : languageInfo[lang].label}</a>)}
+      </nav>}<slot /></article>
   </div>
 </div>

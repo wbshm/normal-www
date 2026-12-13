@@ -1,0 +1,69 @@
+{
+  "id": "taiwan.complex",
+  "slug": "complex",
+  "diagram": "123m 789m 456p 23456s 55z",
+  "updated": "2026-12-13",
+  "related": [
+    "waits",
+    "partials",
+    "ukeire"
+  ],
+  "copy": {
+    "zh": {
+      "title": "十六张如何认出三面听？",
+      "lead": "保留三组面子和眼，把五张连续条子试拆成一组顺子加一个两面。",
+      "walkthrough": "二三四加五六等四七条。二三加四五六等一四条。两种拆法合并为一四七条。",
+      "pitfall": "四条在两种拆法都出现，手中也有一张，不能重复计数。",
+      "question": "若桌面又有两张四条和一张七条，还有几张未见？",
+      "answer": "一条四张、四条一张、七条三张，一共八张。每个候选都能补齐第五组。",
+      "principles": [
+        "3、4 张挨在一起、能拆成好几种样子的组合，叫复合形。",
+        "2-3-4-5 条可以看成 2-3-4 + 5，也能看成 2 + 3-4-5。",
+        "拆法多，能接的牌就多。复合形的进张往往比单个搭子多得多。"
+      ],
+      "notes": {}
+    },
+    "ja": {
+      "title": "台湾16枚で三面待ちを見つけるには？",
+      "lead": "3面子と雀頭を固定し、索子の5連形を順子と両面に分けます。",
+      "walkthrough": "二三四と五六で四・七索。二三と四五六で一・四索。合わせて一・四・七索です。",
+      "pitfall": "四索は両方の分け方にあり、手にも1枚あります。",
+      "question": "さらに四索2枚と七索1枚が見えたら残りは？",
+      "answer": "一索4枚、四索1枚、七索3枚で計8枚。どれも五つ目の面子まで完成します。",
+      "principles": [
+        "3〜4枚がくっついて何通りにも見られる形を複合形といいます。",
+        "2-3-4-5索は「2-3-4＋5」にも「2＋3-4-5」にも見られます。",
+        "見方が多いほど受け入れが広く、単独のターツよりずっと強いです。"
+      ],
+      "notes": {}
+    },
+    "en": {
+      "title": "How do you spot a three-way Taiwanese wait?",
+      "lead": "Keep three sets and the eyes. Split the five bamboo into a run and an open-ended shape.",
+      "walkthrough": "234 plus 56 takes 4 or 7. Reading 23 plus 456 takes 1 or 4. Together that gives 1, 4 and 7 bamboo.",
+      "pitfall": "The 4 appears in both readings and once in your hand.",
+      "question": "Two more 4s and one 7 show on the table. How many copies remain?",
+      "answer": "Four 1s, one 4 and three 7s give eight. Each completes the fifth set.",
+      "principles": [
+        "3 or 4 tiles together that read several ways form a complex shape.",
+        "2-3-4-5 Bamboo reads as 2-3-4 + 5, or 2 + 3-4-5.",
+        "More readings mean more tiles that fit — far more than a single partial."
+      ],
+      "notes": {}
+    },
+    "zh-tw": {
+      "title": "十六張如何認出三面聽？",
+      "lead": "保留三組面子和眼，把五張連續條子試拆成一組順子加一個兩面。",
+      "walkthrough": "二三四加五六等四七條。二三加四五六等一四條。兩種拆法合併為一四七條。",
+      "pitfall": "四條在兩種拆法都出現，手中也有一張，不能重複計數。",
+      "question": "若桌面又有兩張四條和一張七條，還有幾張未見？",
+      "answer": "一條四張、四條一張、七條三張，一共八張。每個候選都能補齊第五組。",
+      "principles": [
+        "3、4 張挨在一起、能拆成好幾種樣子的組合，叫複合形。",
+        "2-3-4-5 條可以看成 2-3-4 + 5，也能看成 2 + 3-4-5。",
+        "拆法多，能接的牌就多。複合形的進張往往比單個搭子多得多。"
+      ],
+      "notes": {}
+    }
+  }
+}

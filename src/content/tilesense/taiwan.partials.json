@@ -1,0 +1,69 @@
+{
+  "id": "taiwan.partials",
+  "slug": "partials",
+  "diagram": "123m 789m 777z 12p 67p 34s 55z",
+  "updated": "2026-12-13",
+  "related": [
+    "ukeire",
+    "blocks",
+    "complex"
+  ],
+  "copy": {
+    "zh": {
+      "title": "十六张的两面、中洞与边张怎么选？",
+      "lead": "打掉多出的一搭时，优先比较两面和只能接一种牌的边张。",
+      "walkthrough": "三个面子与白板眼固定。打一筒保留六七筒、三四条，两边各两种。打六筒保留一二筒，只能接三筒。按无额外已见牌比较。",
+      "pitfall": "七块只能选六块。红中刻子已占一块，不能漏算。",
+      "question": "若八筒已全部出现，打一筒还有优势吗？",
+      "answer": "原来的 16 张去掉四张八筒剩 12 张，与打六筒持平。此时要继续看后续听口和安全性。",
+      "principles": [
+        "连着的两张、又不靠边，叫两面：两头都能接，等 2 种牌。",
+        "中间空一张，叫坎张（台湾称中洞）：只等中间那 1 种。",
+        "1-2 或 8-9 靠在边上，叫边张（台湾称边洞）：也只等 1 种。"
+      ],
+      "notes": {}
+    },
+    "ja": {
+      "title": "台湾の両面・中洞・辺張はどう選ぶ？",
+      "lead": "余ったターツを外すとき、両面と1種類しか受けられない辺張を比べます。",
+      "walkthrough": "3面子と白の雀頭を固定。一筒切りは六七筒と三四索が両面。六筒切りでは一二筒が三筒だけを受けます。他に見える牌はないとします。",
+      "pitfall": "七つのブロックから六つを選びます。中の刻子も一つです。",
+      "question": "八筒が4枚とも見えていれば一筒切りは有利？",
+      "answer": "16枚から4枚を引くと12枚で六筒切りと同じ。次は待ちと安全度を比較します。",
+      "principles": [
+        "端にかからない連続2枚が両面（リャンメン）：2種類待てます。",
+        "間が1つ空いた形が嵌張（カンチャン）：真ん中1種類だけ。",
+        "1-2や8-9の端寄りが辺張（ペンチャン）：これも1種類だけ。"
+      ],
+      "notes": {}
+    },
+    "en": {
+      "title": "How do Taiwanese open, gap and edge shapes compare?",
+      "lead": "When one block must go, compare a two-ended run with an edge that accepts one type.",
+      "walkthrough": "Fix three sets and the white pair. Cutting 1 dot keeps 6–7 dots and 3–4 bamboo, each with two ends. Cutting 6 dots keeps 1–2 dots needing a 3. Assume no other visible tiles.",
+      "pitfall": "Seven candidates compete for six slots. Include the red dragon triplet.",
+      "question": "If all 8 dots are showing, does cutting 1 dot still lead?",
+      "answer": "Subtract four from 16. That leaves 12, tied with cutting 6 dots. Compare future waits and safety next.",
+      "principles": [
+        "Two consecutive tiles away from the edge make a two-sided wait (2 kinds).",
+        "A gap in the middle is a closed wait (1 kind, middle tile only).",
+        "1-2 or 8-9 against the edge is an edge wait (also 1 kind)."
+      ],
+      "notes": {}
+    },
+    "zh-tw": {
+      "title": "十六張的兩面、中洞與邊張怎麼選？",
+      "lead": "打掉多出的一搭時，優先比較兩面和只能接一種牌的邊張。",
+      "walkthrough": "三個面子與白板眼固定。打一筒保留六七筒、三四條，兩邊各兩種。打六筒保留一二筒，只能接三筒。按無額外已見牌比較。",
+      "pitfall": "七塊只能選六塊。紅中刻子已佔一塊，不能漏算。",
+      "question": "若八筒已全部出現，打一筒還有優勢嗎？",
+      "answer": "原來的 16 張去掉四張八筒剩 12 張，與打六筒持平。此時要繼續看後續聽牌張和安全性。",
+      "principles": [
+        "連著的兩張、又不靠邊，叫兩面：兩頭都能接，等 2 種牌。",
+        "中間空一張，叫坎張（台灣稱中洞）：只等中間那 1 種。",
+        "1-2 或 8-9 靠在邊上，叫邊張（台灣稱邊洞）：也只等 1 種。"
+      ],
+      "notes": {}
+    }
+  }
+}

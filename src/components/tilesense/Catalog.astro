@@ -1,0 +1,8 @@
+---
+import { routes, type Game, type Language } from '../../lib/tilesense';
+import type { App } from '../../lib/apps';
+import Reader from './Reader.astro';
+interface Props {app:App;game:Game;lang:Language;home?:boolean}
+const {app,game,lang,home=false}=Astro.props;
+---
+<Reader {app} {game} {lang} lesson={routes[game][0]} mode={home?'home':'catalog'}/>

@@ -1,0 +1,73 @@
+{
+  "id": "rules.guobiao",
+  "slug": "minimum",
+  "diagram": "123m 456m 789m 777z 11z",
+  "updated": "2026-12-13",
+  "related": [
+    "combination",
+    "patterns",
+    "special-hands"
+  ],
+  "copy": {
+    "zh": {
+      "title": "国标八番起和，花牌能凑数吗？",
+      "lead": "先独立算出非花番数，达到八番再加花。",
+      "walkthrough": "图中万子的一二三、四五六、七八九组成清龙，单这一项就有 16 番。再检查其他可兼计的番种。",
+      "pitfall": "看到一门数牌配字牌就停在混一色六番，会漏掉顺子结构中的大番。",
+      "question": "另一手牌所有可兼计的非花番只有 7 番，另有两朵花，能报和吗？",
+      "answer": "不能。起和条件先看 7，不看 7 + 2。要让非花部分至少再增加一番。",
+      "principles": [
+        "国标至少 8 番才能胡，叫起和番。花牌的番不算在里面。",
+        "混一色：只有一种花色，加上字牌。6 番。",
+        "清一色：只有一种花色，没有字牌。24 番。",
+        "碰碰和：四组都是刻子。6 番。"
+      ],
+      "notes": {}
+    },
+    "ja": {
+      "title": "中国公式の8点縛りに花牌は入る？",
+      "lead": "花牌以外で8点を満たしてから花の点を足します。",
+      "walkthrough": "萬子の一二三・四五六・七八九で清龍。これだけで16点です。さらに複合できる役を調べます。",
+      "pitfall": "一色と字牌を見て混一色6点だけで止めると、順子の高い役を見逃します。",
+      "question": "別の手で花以外が合計7点、花が2枚ならアガれる？",
+      "answer": "いいえ。判定は7点で行い、7＋2にはしません。花以外であと1点以上必要です。",
+      "principles": [
+        "和了るには最低8番が必要です。花牌の番は含みません。",
+        "混一色：1種類の数牌と字牌だけ。6番。",
+        "清一色：1種類の数牌だけ、字牌なし。24番。",
+        "碰碰和：4組すべて刻子。6番。"
+      ],
+      "notes": {}
+    },
+    "en": {
+      "title": "Can flowers help reach the MCR minimum?",
+      "lead": "Reach eight fan without flowers before adding any flower points.",
+      "walkthrough": "The character runs 123, 456 and 789 make a Pure Straight. Its 16 fan alone clear the minimum. Check other compatible patterns afterward.",
+      "pitfall": "Stopping at six for Half Flush misses the higher straight in the same tiles.",
+      "question": "Another hand has seven compatible non-flower fan and two flowers. Can it win?",
+      "answer": "No. The qualifying total is seven, not nine. You need another non-flower fan.",
+      "principles": [
+        "You need at least 8 fan to win, the minimum. Flower tiles don't count toward it.",
+        "Half flush: one suit plus honors. 6 fan.",
+        "Full flush: one suit, no honors. 24 fan.",
+        "All pungs: all four sets are pungs. 6 fan."
+      ],
+      "notes": {}
+    },
+    "zh-tw": {
+      "title": "國標八番起和，花牌能湊數嗎？",
+      "lead": "先獨立算出非花番數，達到八番再加花。",
+      "walkthrough": "圖中萬子的一二三、四五六、七八九組成清龍，單這一項就有 16 番。再檢查其他可兼計的番種。",
+      "pitfall": "看到一門數牌配字牌就停在混一色六番，會漏掉順子結構中的大番。",
+      "question": "另一手牌所有可兼計的非花番只有 7 番，另有兩朵花，能報和嗎？",
+      "answer": "不能。起和條件先看 7，不看 7 + 2。要讓非花部分至少再增加一番。",
+      "principles": [
+        "國標至少 8 番才能胡，叫起和番。花牌的番不算在裡面。",
+        "混一色：只有一種花色，加上字牌。6 番。",
+        "清一色：只有一種花色，沒有字牌。24 番。",
+        "碰碰和：四組都是刻子。6 番。"
+      ],
+      "notes": {}
+    }
+  }
+}

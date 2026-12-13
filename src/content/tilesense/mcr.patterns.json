@@ -1,0 +1,69 @@
+{
+  "id": "mcr.patterns",
+  "slug": "patterns",
+  "diagram": "1111m 44m 66p 99p 22s 77z",
+  "updated": "2026-12-13",
+  "related": [
+    "special-hands",
+    "knitted",
+    "minimum"
+  ],
+  "copy": {
+    "zh": {
+      "title": "国标四张相同的牌能算两对吗？",
+      "lead": "在没有声明杠的国标七对里，四张相同的牌可以分作两对。",
+      "walkthrough": "一万四张分成两对，再加四万、六筒、九筒、二条和红中五对，正好七对。七对本身有 24 番。",
+      "pitfall": "亮出或声明杠后，这组就被固定，不能再按两对计算。",
+      "question": "如果移走一张一万，加一张三条，能否仍按七对报和？",
+      "answer": "不能。剩下一万三张，三条一张，两张落单，拆不出完整七对。",
+      "principles": [
+        "国标里 七对子（24 番）允许 4 张同牌直接算作两对！",
+        "两大高性价比 8 番 顺子役：花龙（三色123+456+789）与 三色三同顺。",
+        "清龙（同色 1–9）值 16 番，组合龙 值 12 番。"
+      ],
+      "notes": {}
+    },
+    "ja": {
+      "title": "同じ牌4枚で七対の2組になる？",
+      "lead": "中国公式の七対では、槓を宣言していない同一牌4枚を2対子にできます。",
+      "walkthrough": "一萬4枚で2対子。四萬・六筒・九筒・二索・中で5対子を足し七対です。七対だけで24点です。",
+      "pitfall": "槓を宣言した組は固定され、対子に戻せません。",
+      "question": "一萬1枚を三索に替えても七対ですか？",
+      "answer": "いいえ。一萬3枚と三索1枚が残り、2枚が余って7対子に分けられません。",
+      "principles": [
+        "国標の 七対子（24番）は 同じ牌4枚を2対子として数えられます！",
+        "狙いやすい 8番 役：花龍（3色123+456+789）と 三色三同順。",
+        "清龍（一気通貫） は 16番、組合龍 は 12番 です。"
+      ],
+      "notes": {}
+    },
+    "en": {
+      "title": "Can four identical tiles count as two pairs in MCR?",
+      "lead": "Four matching tiles can form two of the seven pairs if no kong has been declared.",
+      "walkthrough": "Four 1 characters make two pairs. Add pairs of 4 characters, 6 dots, 9 dots, 2 bamboo and Red for seven. Seven Pairs is worth 24 fan.",
+      "pitfall": "A declared kong is fixed and cannot be split into pairs.",
+      "question": "Replace one 1 character with a 3 bamboo. Is this still Seven Pairs?",
+      "answer": "No. Three 1 characters and one 3 bamboo leave two unpaired tiles.",
+      "principles": [
+        "In MCR Seven Pairs (24 fan), four identical tiles count as two pairs!",
+        "Two workhorse 8-fan targets: Mixed Straight and Mixed Triple Chow.",
+        "Pure Straight (1–9 in one suit) scores 16 fan; Knitted Straight scores 12."
+      ],
+      "notes": {}
+    },
+    "zh-tw": {
+      "title": "國標四張相同的牌能算兩對嗎？",
+      "lead": "在沒有聲明槓的國標七對裡，四張相同的牌可以分作兩對。",
+      "walkthrough": "一萬四張分成兩對，再加四萬、六筒、九筒、二條和紅中五對，正好七對。七對本身有 24 番。",
+      "pitfall": "亮出或聲明槓後，這組就被固定，不能再按兩對計算。",
+      "question": "如果移走一張一萬，加一張三條，能否仍按七對報和？",
+      "answer": "不能。剩下一萬三張，三條一張，兩張落單，拆不出完整七對。",
+      "principles": [
+        "國標裡 七對子（24 番）允許 4 張同牌直接算作兩對！",
+        "兩大高性價比 8 番 順子役：花龍（三色123+456+789）與 三色三同順。",
+        "清龍（同色 1–9）值 16 番，組合龍 值 12 番。"
+      ],
+      "notes": {}
+    }
+  }
+}

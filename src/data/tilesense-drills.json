@@ -1,0 +1,2713 @@
+{
+  "basics.tiles": [
+    {
+      "type": "tile",
+      "answer": [
+        "5z"
+      ],
+      "copy": {
+        "zh": {
+          "prompt": "找出白板。",
+          "reason": "白板是字牌，日式牌通常整面留白。"
+        },
+        "ja": {
+          "prompt": "白を探そう。",
+          "reason": "白は字牌。日本の牌ではふつう無地です。"
+        },
+        "en": {
+          "prompt": "Find the white dragon.",
+          "reason": "White is an honor. Japanese sets usually leave its face blank."
+        },
+        "zh-tw": {
+          "prompt": "找出白板。",
+          "reason": "白板是字牌，日式牌通常整面留白。"
+        }
+      }
+    },
+    {
+      "type": "tile",
+      "answer": [
+        "5z",
+        "6z",
+        "7z"
+      ],
+      "copy": {
+        "zh": {
+          "prompt": "点齐图中所有三元牌。",
+          "reason": "白、发、中是三元牌，另外四种字牌是风牌。"
+        },
+        "ja": {
+          "prompt": "図の三元牌をすべて選ぼう。",
+          "reason": "白・發・中が三元牌。残りの字牌は四風牌です。"
+        },
+        "en": {
+          "prompt": "Select every dragon in the display.",
+          "reason": "White, Green and Red are dragons. The other four honors are winds."
+        },
+        "zh-tw": {
+          "prompt": "點齊圖中所有三元牌。",
+          "reason": "白、發、中是三元牌，另外四種字牌是風牌。"
+        }
+      }
+    }
+  ],
+  "basics.flow": [
+    {
+      "type": "group",
+      "answer": [
+        "34s"
+      ],
+      "copy": {
+        "zh": {
+          "prompt": "找出再摸一张就能补成顺子的搭子。",
+          "reason": "三四条相连，两端都能补。"
+        },
+        "ja": {
+          "prompt": "あと1枚で順子になるターツは？",
+          "reason": "三四索は両端が伸びます。"
+        },
+        "en": {
+          "prompt": "Find the two tiles one draw short of a run.",
+          "reason": "The 3–4 bamboo can extend at either end."
+        },
+        "zh-tw": {
+          "prompt": "找出再摸一張就能補成順子的搭子。",
+          "reason": "三四條相連，兩端都能補。"
+        }
+      }
+    },
+    {
+      "type": "draw",
+      "answer": [
+        "2s",
+        "5s"
+      ],
+      "choices": [
+        "1s",
+        "2s",
+        "4s",
+        "5s"
+      ],
+      "copy": {
+        "zh": {
+          "prompt": "摸哪两种牌可以补齐它？",
+          "reason": "二条补成二三四，五条补成三四五。"
+        },
+        "ja": {
+          "prompt": "何を引けば完成？ 2種類選ぼう。",
+          "reason": "二索なら二三四、五索なら三四五です。"
+        },
+        "en": {
+          "prompt": "Pick both draws that finish the run.",
+          "reason": "2 makes 2–3–4. 5 makes 3–4–5."
+        },
+        "zh-tw": {
+          "prompt": "摸哪兩種牌可以補齊它？",
+          "reason": "二條補成二三四，五條補成三四五。"
+        }
+      }
+    }
+  ],
+  "basics.calls": [
+    {
+      "type": "group",
+      "answer": [
+        "34m"
+      ],
+      "copy": {
+        "zh": {
+          "prompt": "上家打二万。选出能吃的两张。",
+          "reason": "三四万加二万组成顺子。"
+        },
+        "ja": {
+          "prompt": "上家から二萬。チーに使う組は？",
+          "reason": "二萬を加えて二三四の順子です。"
+        },
+        "en": {
+          "prompt": "The player to your left discards 2 characters. Pick the tiles for chi.",
+          "reason": "With 2, the 3–4 forms a run."
+        },
+        "zh-tw": {
+          "prompt": "上家打二萬。選出能吃的兩張。",
+          "reason": "三四萬加二萬組成順子。"
+        }
+      }
+    },
+    {
+      "type": "group",
+      "answer": [
+        "77p"
+      ],
+      "copy": {
+        "zh": {
+          "prompt": "换成对家打七筒，选出能碰的对子。",
+          "reason": "碰牌可以来自任意一家。"
+        },
+        "ja": {
+          "prompt": "今度は対面から七筒。ポンできる対子は？",
+          "reason": "ポンはどの家の打牌でもできます。"
+        },
+        "en": {
+          "prompt": "Now the opposite player discards 7 dots. Pick the pair for pon.",
+          "reason": "You can call pon from any opponent."
+        },
+        "zh-tw": {
+          "prompt": "換成對家打七筒，選出能碰的對子。",
+          "reason": "碰牌可以來自任意一家。"
+        }
+      }
+    },
+    {
+      "type": "group",
+      "answer": [
+        "2222s"
+      ],
+      "copy": {
+        "zh": {
+          "prompt": "回到原图，哪一组张数够暗杠？",
+          "reason": "四张二条已经在手，实际能否杠还要看时机。"
+        },
+        "ja": {
+          "prompt": "元の図で暗槓に必要な枚数があるのは？",
+          "reason": "二索が4枚。実際に槓できるかは状況も確認します。"
+        },
+        "en": {
+          "prompt": "Which group has enough copies for a concealed kan?",
+          "reason": "You hold four 2 bamboo. Timing still matters for a kan."
+        },
+        "zh-tw": {
+          "prompt": "回到原圖，哪一組張數夠暗槓？",
+          "reason": "四張二條已經在手，實際能否槓還要看時機。"
+        }
+      }
+    }
+  ],
+  "riichi.yaku": [
+    {
+      "type": "group",
+      "answer": [
+        "555z"
+      ],
+      "copy": {
+        "zh": {
+          "prompt": "哪一组即使碰出，也能提供役牌这一役？",
+          "reason": "白板刻子单独提供 1 番。"
+        },
+        "ja": {
+          "prompt": "ポンしても役牌になるのは？",
+          "reason": "白の刻子で1飜です。"
+        },
+        "en": {
+          "prompt": "Which set gives a yaku even if called?",
+          "reason": "A triplet of White gives one han."
+        },
+        "zh-tw": {
+          "prompt": "哪一組即使碰出，也能提供役牌這一役？",
+          "reason": "白板刻子單獨提供 1 番。"
+        }
+      }
+    },
+    {
+      "type": "number",
+      "answer": [
+        "3"
+      ],
+      "choices": [
+        "1",
+        "2",
+        "3"
+      ],
+      "copy": {
+        "zh": {
+          "prompt": "只算这个役和两张宝牌，共几番？",
+          "reason": "1 + 2 = 3 番。先有役，宝牌才有用。"
+        },
+        "ja": {
+          "prompt": "この役とドラ2枚だけなら何飜？",
+          "reason": "1＋2＝3飜。ドラだけではアガれません。"
+        },
+        "en": {
+          "prompt": "Count just this yaku and two dora. How many han?",
+          "reason": "1 + 2 = 3 han. Dora alone cannot give you a yaku."
+        },
+        "zh-tw": {
+          "prompt": "只算這個役和兩張寶牌，共幾番？",
+          "reason": "1 + 2 = 3 番。先有役，寶牌才有用。"
+        }
+      }
+    }
+  ],
+  "riichi.furiten": [
+    {
+      "type": "group",
+      "answer": [
+        "45s"
+      ],
+      "copy": {
+        "zh": {
+          "prompt": "选出决定这手听口的两张牌。",
+          "reason": "四五条两头都能接。"
+        },
+        "ja": {
+          "prompt": "待ちを決めるターツを選ぼう。",
+          "reason": "四五索は両面です。"
+        },
+        "en": {
+          "prompt": "Pick the two tiles that determine your wait.",
+          "reason": "The 4–5 bamboo waits on both sides."
+        },
+        "zh-tw": {
+          "prompt": "選出決定這手聽牌張的兩張牌。",
+          "reason": "四五條兩頭都能接。"
+        }
+      }
+    },
+    {
+      "type": "draw",
+      "answer": [
+        "3s",
+        "6s"
+      ],
+      "choices": [
+        "2s",
+        "3s",
+        "5s",
+        "6s"
+      ],
+      "copy": {
+        "zh": {
+          "prompt": "选全能补齐牌形的牌，再检查振听。",
+          "reason": "三条和六条都在听口中。"
+        },
+        "ja": {
+          "prompt": "形が完成する牌をすべて選ぼう。",
+          "reason": "三索と六索の両面待ちです。"
+        },
+        "en": {
+          "prompt": "Select every tile that completes the shape before checking furiten.",
+          "reason": "Both 3 and 6 bamboo complete the hand."
+        },
+        "zh-tw": {
+          "prompt": "選全能補齊牌形的牌，再檢查振聽。",
+          "reason": "三條和六條都在聽牌張中。"
+        }
+      }
+    },
+    {
+      "type": "number",
+      "answer": [
+        "0"
+      ],
+      "choices": [
+        "0",
+        "1",
+        "2"
+      ],
+      "copy": {
+        "zh": {
+          "prompt": "自己的牌河有三条。还能荣和几种？",
+          "reason": "整手振听，连六条也不能荣和。门清自摸仍有机会。"
+        },
+        "ja": {
+          "prompt": "自分の河に三索。ロンできるのは何種類？",
+          "reason": "フリテンで六索もロン不可。門前ツモなら可能です。"
+        },
+        "en": {
+          "prompt": "You discarded 3 bamboo. How many of those types can you claim for ron?",
+          "reason": "Furiten blocks ron on both. A closed self-draw is still possible."
+        },
+        "zh-tw": {
+          "prompt": "自己的牌河有三條。還能榮和幾種？",
+          "reason": "整手振聽，連六條也不能榮和。門清自摸仍有機會。"
+        }
+      }
+    }
+  ],
+  "efficiency.shanten": [
+    {
+      "type": "group",
+      "answer": [
+        "45p",
+        "23s"
+      ],
+      "copy": {
+        "zh": {
+          "prompt": "图外另有一张北风。先点出还没完成的两组搭子。",
+          "reason": "四五筒、二三条都缺一张，补好一组就进听。"
+        },
+        "ja": {
+          "prompt": "図のほかに北が1枚あります。未完成のターツを二つ選ぼう。",
+          "reason": "四五筒と二三索。どちらかが埋まればテンパイです。"
+        },
+        "en": {
+          "prompt": "Add one North off the diagram. Find both unfinished runs.",
+          "reason": "Finish either 4–5 dots or 2–3 bamboo to reach tenpai."
+        },
+        "zh-tw": {
+          "prompt": "圖外另有一張北風。先點出還沒完成的兩組搭子。",
+          "reason": "四五筒、二三條都缺一張，補好一組就進聽。"
+        }
+      }
+    },
+    {
+      "type": "draw",
+      "answer": [
+        "1s",
+        "4s"
+      ],
+      "choices": [
+        "1s",
+        "3p",
+        "4s",
+        "6p"
+      ],
+      "copy": {
+        "zh": {
+          "prompt": "摸六筒打北后，听哪两种牌？",
+          "reason": "四五六筒已完成，只看二三条的两端。"
+        },
+        "ja": {
+          "prompt": "六筒を引いて北を切ったら何待ち？",
+          "reason": "四五六筒が完成し、二三索の両面が残ります。"
+        },
+        "en": {
+          "prompt": "Draw 6 dots and discard North. Pick both waits.",
+          "reason": "4–5–6 dots is complete. Both ends of 2–3 bamboo remain."
+        },
+        "zh-tw": {
+          "prompt": "摸六筒打北後，聽哪兩種牌？",
+          "reason": "四五六筒已完成，只看二三條的兩端。"
+        }
+      },
+      "replace": {
+        "45p": "456p"
+      }
+    }
+  ],
+  "taiwan.shanten": [
+    {
+      "type": "group",
+      "answer": [
+        "45p",
+        "23s"
+      ],
+      "copy": {
+        "zh": {
+          "prompt": "找出两组还没完成的搭子。",
+          "reason": "四五筒、二三条都缺一张，补好一组就进听。"
+        },
+        "ja": {
+          "prompt": "未完成のターツを二つ選ぼう。",
+          "reason": "四五筒と二三索。どちらかが埋まればテンパイです。"
+        },
+        "en": {
+          "prompt": "Select both unfinished runs.",
+          "reason": "Finish either 4–5 dots or 2–3 bamboo to reach tenpai."
+        },
+        "zh-tw": {
+          "prompt": "找出兩組還沒完成的搭子。",
+          "reason": "四五筒、二三條都缺一張，補好一組就進聽。"
+        }
+      }
+    },
+    {
+      "type": "draw",
+      "answer": [
+        "1s",
+        "4s"
+      ],
+      "choices": [
+        "1s",
+        "3p",
+        "4s",
+        "6p"
+      ],
+      "copy": {
+        "zh": {
+          "prompt": "摸六筒打北后，听哪两种牌？",
+          "reason": "四五六筒已完成，只看二三条的两端。"
+        },
+        "ja": {
+          "prompt": "六筒を引いて北を切ったら何待ち？",
+          "reason": "四五六筒が完成し、二三索の両面が残ります。"
+        },
+        "en": {
+          "prompt": "Draw 6 dots and discard North. Pick both waits.",
+          "reason": "4–5–6 dots is complete. Both ends of 2–3 bamboo remain."
+        },
+        "zh-tw": {
+          "prompt": "摸六筒打北後，聽哪兩種牌？",
+          "reason": "四五六筒已完成，只看二三條的兩端。"
+        }
+      },
+      "replace": {
+        "45p": "456p",
+        "4z": ""
+      }
+    }
+  ],
+  "efficiency.ukeire": [
+    {
+      "type": "group",
+      "answer": [
+        "23s"
+      ],
+      "copy": {
+        "zh": {
+          "prompt": "点出决定有效牌的那组搭子。",
+          "reason": "二三条可接一条、四条。"
+        },
+        "ja": {
+          "prompt": "受け入れを決めるターツを選ぼう。",
+          "reason": "二三索に一索と四索が入ります。"
+        },
+        "en": {
+          "prompt": "Pick the group that determines your effective draws.",
+          "reason": "2–3 bamboo takes 1 or 4 bamboo."
+        },
+        "zh-tw": {
+          "prompt": "點出決定有效牌的那組搭子。",
+          "reason": "二三條可接一條、四條。"
+        }
+      }
+    },
+    {
+      "type": "draw",
+      "answer": [
+        "1s",
+        "4s"
+      ],
+      "choices": [
+        "1s",
+        "2s",
+        "3s",
+        "4s"
+      ],
+      "copy": {
+        "zh": {
+          "prompt": "先选两种进张，再在下方调整已见张数。",
+          "reason": "每种最多四张。试着把其中一种调到四张已见。"
+        },
+        "ja": {
+          "prompt": "有効牌を2種類選んでから見えている枚数を変えよう。",
+          "reason": "各4枚です。一方が4枚見えた場合も試しましょう。"
+        },
+        "en": {
+          "prompt": "Select both draws, then vary the visible counts below.",
+          "reason": "Each type has four copies. Try exposing all four of one type."
+        },
+        "zh-tw": {
+          "prompt": "先選兩種進張，再在下方調整已見張數。",
+          "reason": "每種最多四張。試著把其中一種調到四張已見。"
+        }
+      }
+    }
+  ],
+  "taiwan.ukeire": [
+    {
+      "type": "group",
+      "answer": [
+        "23s"
+      ],
+      "copy": {
+        "zh": {
+          "prompt": "点出决定有效牌的那组搭子。",
+          "reason": "二三条可接一条、四条。"
+        },
+        "ja": {
+          "prompt": "受け入れを決めるターツを選ぼう。",
+          "reason": "二三索に一索と四索が入ります。"
+        },
+        "en": {
+          "prompt": "Pick the group that determines your effective draws.",
+          "reason": "2–3 bamboo takes 1 or 4 bamboo."
+        },
+        "zh-tw": {
+          "prompt": "點出決定有效牌的那組搭子。",
+          "reason": "二三條可接一條、四條。"
+        }
+      }
+    },
+    {
+      "type": "draw",
+      "answer": [
+        "1s",
+        "4s"
+      ],
+      "choices": [
+        "1s",
+        "2s",
+        "3s",
+        "4s"
+      ],
+      "copy": {
+        "zh": {
+          "prompt": "先选两种进张，再在下方调整已见张数。",
+          "reason": "每种最多四张。试着把其中一种调到四张已见。"
+        },
+        "ja": {
+          "prompt": "有効牌を2種類選んでから見えている枚数を変えよう。",
+          "reason": "各4枚です。一方が4枚見えた場合も試しましょう。"
+        },
+        "en": {
+          "prompt": "Select both draws, then vary the visible counts below.",
+          "reason": "Each type has four copies. Try exposing all four of one type."
+        },
+        "zh-tw": {
+          "prompt": "先選兩種進張，再在下方調整已見張數。",
+          "reason": "每種最多四張。試著把其中一種調到四張已見。"
+        }
+      }
+    }
+  ],
+  "efficiency.isolated": [
+    {
+      "type": "tile",
+      "answer": [
+        "4z"
+      ],
+      "copy": {
+        "zh": {
+          "prompt": "只考虑做顺子，最先舍哪张孤牌？",
+          "reason": "北风不能组顺子。若要防守，留下它的价值会改变。"
+        },
+        "ja": {
+          "prompt": "順子だけを狙うなら、どの孤立牌を切る？",
+          "reason": "北は順子になりません。守備を考えると価値は変わります。"
+        },
+        "en": {
+          "prompt": "To build runs, which isolated tile would you cut first?",
+          "reason": "North cannot make a run. Its defensive value is a separate question."
+        },
+        "zh-tw": {
+          "prompt": "只考慮做順子，最先捨哪張孤牌？",
+          "reason": "北風不能組順子。若要防守，留下它的價值會改變。"
+        }
+      }
+    },
+    {
+      "type": "draw",
+      "answer": [
+        "3p",
+        "4p",
+        "6p",
+        "7p"
+      ],
+      "choices": [
+        "2p",
+        "3p",
+        "4p",
+        "5p",
+        "6p",
+        "7p"
+      ],
+      "copy": {
+        "zh": {
+          "prompt": "哪些牌能和五筒搭成顺子的两张？排除对子。",
+          "reason": "相差一或二都可以。五筒再来一张只能先做对。"
+        },
+        "ja": {
+          "prompt": "五筒と順子のターツになる牌は？ 対子は除こう。",
+          "reason": "差が1か2ならターツ。五筒を重ねると対子です。"
+        },
+        "en": {
+          "prompt": "Select every tile that can form part of a run with 5 dots. Exclude pairs.",
+          "reason": "A gap of one or two works. Another 5 makes a pair."
+        },
+        "zh-tw": {
+          "prompt": "哪些牌能和五筒搭成順子的兩張？排除對子。",
+          "reason": "相差一或二都可以。五筒再來一張只能先做對。"
+        }
+      }
+    }
+  ],
+  "efficiency.complex": [
+    {
+      "type": "tile",
+      "answer": [
+        "2s",
+        "3s",
+        "4s"
+      ],
+      "copy": {
+        "zh": {
+          "prompt": "先在条子中点出最靠左的顺子。",
+          "reason": "二三四条成组，剩下五六条。换个拆法，四五六也能成组。"
+        },
+        "ja": {
+          "prompt": "索子で一番左の順子を3枚選ぼう。",
+          "reason": "二三四なら五六が残ります。四五六でも分けられます。"
+        },
+        "en": {
+          "prompt": "Pick the leftmost three-tile run in bamboo.",
+          "reason": "Taking 2–3–4 leaves 5–6. You can also take 4–5–6."
+        },
+        "zh-tw": {
+          "prompt": "先在條子中點出最靠左的順子。",
+          "reason": "二三四條成組，剩下五六條。換個拆法，四五六也能成組。"
+        }
+      }
+    },
+    {
+      "type": "draw",
+      "answer": [
+        "1s",
+        "4s",
+        "7s"
+      ],
+      "choices": [
+        "1s",
+        "3s",
+        "4s",
+        "5s",
+        "7s"
+      ],
+      "copy": {
+        "zh": {
+          "prompt": "合并两种拆法，点齐所有进张。",
+          "reason": "一、四、七条。两种拆法都能用四条，只计一次。"
+        },
+        "ja": {
+          "prompt": "二つの分け方の待ちをすべて選ぼう。",
+          "reason": "一・四・七索。四索は重複して数えません。"
+        },
+        "en": {
+          "prompt": "Combine both splits and pick every completing draw.",
+          "reason": "1, 4 and 7 bamboo. Count the shared 4 just once."
+        },
+        "zh-tw": {
+          "prompt": "合併兩種拆法，點齊所有進張。",
+          "reason": "一、四、七條。兩種拆法都能用四條，只計一次。"
+        }
+      }
+    }
+  ],
+  "taiwan.complex": [
+    {
+      "type": "tile",
+      "answer": [
+        "2s",
+        "3s",
+        "4s"
+      ],
+      "copy": {
+        "zh": {
+          "prompt": "先在条子中点出最靠左的顺子。",
+          "reason": "二三四条成组，剩下五六条。换个拆法，四五六也能成组。"
+        },
+        "ja": {
+          "prompt": "索子で一番左の順子を3枚選ぼう。",
+          "reason": "二三四なら五六が残ります。四五六でも分けられます。"
+        },
+        "en": {
+          "prompt": "Pick the leftmost three-tile run in bamboo.",
+          "reason": "Taking 2–3–4 leaves 5–6. You can also take 4–5–6."
+        },
+        "zh-tw": {
+          "prompt": "先在條子中點出最靠左的順子。",
+          "reason": "二三四條成組，剩下五六條。換個拆法，四五六也能成組。"
+        }
+      }
+    },
+    {
+      "type": "draw",
+      "answer": [
+        "1s",
+        "4s",
+        "7s"
+      ],
+      "choices": [
+        "1s",
+        "3s",
+        "4s",
+        "5s",
+        "7s"
+      ],
+      "copy": {
+        "zh": {
+          "prompt": "两种拆法合起来，能补成两组顺子的进张有哪些？",
+          "reason": "一、四、七条。两种拆法都能用四条，只计一次。"
+        },
+        "ja": {
+          "prompt": "二つの順子ができる牌をすべて選ぼう。",
+          "reason": "一・四・七索。四索は重複して数えません。"
+        },
+        "en": {
+          "prompt": "Select every draw that makes two runs.",
+          "reason": "1, 4 and 7 bamboo. Count the shared 4 just once."
+        },
+        "zh-tw": {
+          "prompt": "兩種拆法合起來，能補成兩組順子的進張有哪些？",
+          "reason": "一、四、七條。兩種拆法都能用四條，只計一次。"
+        }
+      }
+    }
+  ],
+  "efficiency.test": [
+    {
+      "type": "tile",
+      "answer": [
+        "4z"
+      ],
+      "copy": {
+        "zh": {
+          "prompt": "假设摸进三筒，打哪张孤牌可以进听？",
+          "reason": "三四五筒成组，打北后留下二三条。"
+        },
+        "ja": {
+          "prompt": "三筒を引いたら、どの孤立牌を切ってテンパイ？",
+          "reason": "三四五筒を作り北を切れば二三索が残ります。"
+        },
+        "en": {
+          "prompt": "Draw 3 dots. Which isolated tile do you discard for tenpai?",
+          "reason": "3–4–5 dots is complete. Cut North to keep 2–3 bamboo."
+        },
+        "zh-tw": {
+          "prompt": "假設摸進三筒，打哪張孤牌可以進聽？",
+          "reason": "三四五筒成組，打北後留下二三條。"
+        }
+      }
+    },
+    {
+      "type": "draw",
+      "answer": [
+        "3p",
+        "6p",
+        "1s",
+        "4s"
+      ],
+      "choices": [
+        "1s",
+        "2s",
+        "3p",
+        "4s",
+        "5p",
+        "6p"
+      ],
+      "copy": {
+        "zh": {
+          "prompt": "回到原图，选全能进听的摸牌。",
+          "reason": "三六筒和一四条都能补好一组。"
+        },
+        "ja": {
+          "prompt": "元の図からテンパイできるツモをすべて選ぼう。",
+          "reason": "三・六筒と一・四索の4種類です。"
+        },
+        "en": {
+          "prompt": "Return to the starting hand and select all draws that reach tenpai.",
+          "reason": "3 or 6 dots and 1 or 4 bamboo each finish a run."
+        },
+        "zh-tw": {
+          "prompt": "回到原圖，選全能進聽的摸牌。",
+          "reason": "三六筒和一四條都能補好一組。"
+        }
+      }
+    }
+  ],
+  "advanced.pairs": [
+    {
+      "type": "group",
+      "answer": [
+        "66p"
+      ],
+      "copy": {
+        "zh": {
+          "prompt": "哪一对与三四筒有机会连成顺子？",
+          "reason": "拆一张六筒后，余下的六筒还能参与顺子。"
+        },
+        "ja": {
+          "prompt": "三四筒と同じ色で、順子に伸ばせる対子は？",
+          "reason": "六筒を1枚外しても残りを順子に使えます。"
+        },
+        "en": {
+          "prompt": "Which pair could help extend 3–4 dots into a run?",
+          "reason": "After cutting one 6 dot, its twin can still form a run."
+        },
+        "zh-tw": {
+          "prompt": "哪一對與三四筒有機會連成順子？",
+          "reason": "拆一張六筒後，余下的六筒還能參與順子。"
+        }
+      }
+    },
+    {
+      "type": "draw",
+      "answer": [
+        "5p"
+      ],
+      "choices": [
+        "2p",
+        "5p",
+        "6p",
+        "7p"
+      ],
+      "copy": {
+        "zh": {
+          "prompt": "摸哪张能让四筒与六筒连起来？",
+          "reason": "五筒填空，组成四五六筒。"
+        },
+        "ja": {
+          "prompt": "四筒と六筒の間を埋める牌は？",
+          "reason": "五筒で四五六筒ができます。"
+        },
+        "en": {
+          "prompt": "Which draw bridges 4 and 6 dots?",
+          "reason": "5 dots fills the gap in 4–5–6."
+        },
+        "zh-tw": {
+          "prompt": "摸哪張能讓四筒與六筒連起來？",
+          "reason": "五筒填空，組成四五六筒。"
+        }
+      }
+    }
+  ],
+  "advanced.iishanten": [
+    {
+      "type": "group",
+      "answer": [
+        "68s"
+      ],
+      "copy": {
+        "zh": {
+          "prompt": "为了留下更宽的听口，优先补哪组？",
+          "reason": "先补窄的六八条，保留三四筒两面。"
+        },
+        "ja": {
+          "prompt": "広い待ちを残すには、どのターツを先に埋めたい？",
+          "reason": "六八索を先に埋めて三四筒の両面を残します。"
+        },
+        "en": {
+          "prompt": "Which group would you finish first to leave a wider wait?",
+          "reason": "Finish the closed 6–8 bamboo and keep 3–4 dots."
+        },
+        "zh-tw": {
+          "prompt": "為了留下更寬的聽牌張，優先補哪組？",
+          "reason": "先補窄的六八條，保留三四筒兩面。"
+        }
+      }
+    },
+    {
+      "type": "draw",
+      "answer": [
+        "2p",
+        "5p"
+      ],
+      "choices": [
+        "2p",
+        "5p",
+        "7s",
+        "8s"
+      ],
+      "copy": {
+        "zh": {
+          "prompt": "摸七条打东后，选出全部听口。",
+          "reason": "二、五筒各最多四张，共八张。"
+        },
+        "ja": {
+          "prompt": "七索を引いて東を切った後の待ちは？",
+          "reason": "二・五筒が最大4枚ずつ、計8枚です。"
+        },
+        "en": {
+          "prompt": "After drawing 7 bamboo and cutting East, pick every wait.",
+          "reason": "Up to four each of 2 and 5 dots give eight outs."
+        },
+        "zh-tw": {
+          "prompt": "摸七條打東後，選出全部聽牌張。",
+          "reason": "二、五筒各最多四張，共八張。"
+        }
+      },
+      "replace": {
+        "68s": "678s",
+        "1z": ""
+      }
+    }
+  ],
+  "advanced.waits": [
+    {
+      "type": "group",
+      "answer": [
+        "46p"
+      ],
+      "copy": {
+        "zh": {
+          "prompt": "先找坎张，哪一组只能靠中间一张补齐？",
+          "reason": "四六筒只等五筒。"
+        },
+        "ja": {
+          "prompt": "間の1枚だけで完成する嵌張は？",
+          "reason": "四六筒は五筒だけです。"
+        },
+        "en": {
+          "prompt": "Find the closed wait that needs the tile in the middle.",
+          "reason": "4–6 dots needs 5 dots."
+        },
+        "zh-tw": {
+          "prompt": "先找坎張，哪一組只能靠中間一張補齊？",
+          "reason": "四六筒只等五筒。"
+        }
+      }
+    },
+    {
+      "type": "group",
+      "answer": [
+        "89s"
+      ],
+      "copy": {
+        "zh": {
+          "prompt": "再找靠边的边张。",
+          "reason": "八九条只能接七条。"
+        },
+        "ja": {
+          "prompt": "次に辺張を選ぼう。",
+          "reason": "八九索は七索だけです。"
+        },
+        "en": {
+          "prompt": "Now pick the edge wait.",
+          "reason": "8–9 bamboo can only take 7."
+        },
+        "zh-tw": {
+          "prompt": "再找靠邊的邊張。",
+          "reason": "八九條只能接七條。"
+        }
+      }
+    },
+    {
+      "type": "group",
+      "answer": [
+        "55z",
+        "66z"
+      ],
+      "copy": {
+        "zh": {
+          "prompt": "最后找出能构成双碰的两对。",
+          "reason": "白和发任一成刻，另一对就作将。"
+        },
+        "ja": {
+          "prompt": "シャンポン待ちを作る対子を二つ選ぼう。",
+          "reason": "白か發が刻子になれば、もう一方が雀頭です。"
+        },
+        "en": {
+          "prompt": "Select both pairs for a double-pair wait.",
+          "reason": "Turn either dragon pair into a triplet and keep the other pair."
+        },
+        "zh-tw": {
+          "prompt": "最後找出能構成雙碰的兩對。",
+          "reason": "白和發任一成刻，另一對就作將。"
+        }
+      }
+    }
+  ],
+  "advanced.shape": [
+    {
+      "type": "group",
+      "answer": [
+        "67m"
+      ],
+      "copy": {
+        "zh": {
+          "prompt": "只按形状，哪组听口更宽？",
+          "reason": "六七万等五八万，最多八张。"
+        },
+        "ja": {
+          "prompt": "形だけならどちらの待ちが広い？",
+          "reason": "六七萬は五・八萬待ちで最大8枚。"
+        },
+        "en": {
+          "prompt": "On shape alone, which wait is wider?",
+          "reason": "6–7 characters takes 5 or 8, up to eight copies."
+        },
+        "zh-tw": {
+          "prompt": "只按形狀，哪組聽牌張更寬？",
+          "reason": "六七萬等五八萬，最多八張。"
+        }
+      }
+    },
+    {
+      "type": "group",
+      "answer": [
+        "89p"
+      ],
+      "copy": {
+        "zh": {
+          "prompt": "五万全见、八万已见两张、七筒已见一张。现在选哪组？",
+          "reason": "边张还剩三张，两面只剩两张。"
+        },
+        "ja": {
+          "prompt": "五萬4枚、八萬2枚、七筒1枚が見えたら？",
+          "reason": "辺張は3枚、両面は2枚です。"
+        },
+        "en": {
+          "prompt": "All four 5 characters, two 8 characters and one 7 dot are visible. Pick again.",
+          "reason": "The edge wait has three outs, the two-sided wait just two."
+        },
+        "zh-tw": {
+          "prompt": "五萬全見、八萬已見兩張、七筒已見一張。現在選哪組？",
+          "reason": "邊張還剩三張，兩面只剩兩張。"
+        }
+      }
+    }
+  ],
+  "advanced.blocks": [
+    {
+      "type": "group",
+      "answer": [
+        "23m",
+        "46s",
+        "89p"
+      ],
+      "copy": {
+        "zh": {
+          "prompt": "按图中分组，点齐还没完成的三个搭子。",
+          "reason": "二三万两面，四六条坎张，八九筒边张。"
+        },
+        "ja": {
+          "prompt": "図の区切りで未完成のターツを三つ選ぼう。",
+          "reason": "二三萬は両面、四六索は嵌張、八九筒は辺張です。"
+        },
+        "en": {
+          "prompt": "Using the groups shown, select the three unfinished runs.",
+          "reason": "2–3 characters is open-ended, 4–6 bamboo closed, 8–9 dots an edge."
+        },
+        "zh-tw": {
+          "prompt": "按圖中分組，點齊還沒完成的三個搭子。",
+          "reason": "二三萬兩面，四六條坎張，八九筒邊張。"
+        }
+      }
+    },
+    {
+      "type": "group",
+      "answer": [
+        "23m"
+      ],
+      "copy": {
+        "zh": {
+          "prompt": "假设没有额外已见牌，哪一搭直接进张最多？",
+          "reason": "二三万可接一万、四万。图中已有一张四万，按原分组还剩七张。"
+        },
+        "ja": {
+          "prompt": "ほかに見えていなければ最も受け入れが多いのは？",
+          "reason": "二三萬は一・四萬待ち。四萬が手に1枚あるので計7枚です。"
+        },
+        "en": {
+          "prompt": "With no other tiles showing, which partial run has the most direct draws?",
+          "reason": "2–3 characters takes 1 or 4. One 4 is held, so seven copies remain."
+        },
+        "zh-tw": {
+          "prompt": "假設沒有額外已見牌，哪一搭直接進張最多？",
+          "reason": "二三萬可接一萬、四萬。圖中已有一張四萬，按原分組還剩七張。"
+        }
+      }
+    }
+  ],
+  "taiwan.blocks": [
+    {
+      "type": "group",
+      "answer": [
+        "23m",
+        "46s",
+        "89p"
+      ],
+      "copy": {
+        "zh": {
+          "prompt": "按图中分组，点齐还没完成的三个搭子。",
+          "reason": "二三万两面，四六条坎张，八九筒边张。"
+        },
+        "ja": {
+          "prompt": "図の区切りで未完成のターツを三つ選ぼう。",
+          "reason": "二三萬は両面、四六索は嵌張、八九筒は辺張です。"
+        },
+        "en": {
+          "prompt": "Using the groups shown, select the three unfinished runs.",
+          "reason": "2–3 characters is open-ended, 4–6 bamboo closed, 8–9 dots an edge."
+        },
+        "zh-tw": {
+          "prompt": "按圖中分組，點齊還沒完成的三個搭子。",
+          "reason": "二三萬兩面，四六條坎張，八九筒邊張。"
+        }
+      }
+    },
+    {
+      "type": "group",
+      "answer": [
+        "23m"
+      ],
+      "copy": {
+        "zh": {
+          "prompt": "假设没有额外已见牌，哪一搭直接进张最多？",
+          "reason": "二三万可接一万、四万。图中已有一张四万，按原分组还剩七张。"
+        },
+        "ja": {
+          "prompt": "ほかに見えていなければ最も受け入れが多いのは？",
+          "reason": "二三萬は一・四萬待ち。四萬が手に1枚あるので計7枚です。"
+        },
+        "en": {
+          "prompt": "With no other tiles showing, which partial run has the most direct draws?",
+          "reason": "2–3 characters takes 1 or 4. One 4 is held, so seven copies remain."
+        },
+        "zh-tw": {
+          "prompt": "假設沒有額外已見牌，哪一搭直接進張最多？",
+          "reason": "二三萬可接一萬、四萬。圖中已有一張四萬，按原分組還剩七張。"
+        }
+      }
+    }
+  ],
+  "advanced.tradeoff": [
+    {
+      "type": "group",
+      "answer": [
+        "1z"
+      ],
+      "copy": {
+        "zh": {
+          "prompt": "假设东是唯一相对安全的牌。点出为防守保留的那一块。",
+          "reason": "留东可以多留一次退路，也占了一个位置。"
+        },
+        "ja": {
+          "prompt": "東だけが比較的安全です。守備用に残すのは？",
+          "reason": "東は次の守備に使えますが、手牌を1枠使います。"
+        },
+        "en": {
+          "prompt": "Only East looks relatively safe. Select your defensive reserve.",
+          "reason": "Keeping East gives you a fallback but uses one slot."
+        },
+        "zh-tw": {
+          "prompt": "假設東是唯一相對安全的牌。點出為防守保留的那一塊。",
+          "reason": "留東可以多留一次退路，也佔了一個位置。"
+        }
+      }
+    },
+    {
+      "type": "group",
+      "answer": [
+        "68s"
+      ],
+      "copy": {
+        "zh": {
+          "prompt": "七条全见。保留东时，优先拆哪个搭子？",
+          "reason": "六八条的直接进张已用尽，三四万还有两端。"
+        },
+        "ja": {
+          "prompt": "七索が4枚見え。東を残すならどちらを外す？",
+          "reason": "六八索の直接の受けがなく、三四萬には両端があります。"
+        },
+        "en": {
+          "prompt": "All 7 bamboo are visible. Keep East and break which block?",
+          "reason": "6–8 bamboo has no direct outs left. 3–4 characters has two ends."
+        },
+        "zh-tw": {
+          "prompt": "七條全見。保留東時，優先拆哪個搭子？",
+          "reason": "六八條的直接進張已用盡，三四萬還有兩端。"
+        }
+      }
+    }
+  ],
+  "advanced.test": [
+    {
+      "type": "group",
+      "answer": [
+        "89s"
+      ],
+      "copy": {
+        "zh": {
+          "prompt": "选出只接受一种进张的数牌搭子。",
+          "reason": "八九条是边张，只接七条。"
+        },
+        "ja": {
+          "prompt": "数牌で1種類しか受けないターツは？",
+          "reason": "八九索は七索だけの辺張です。"
+        },
+        "en": {
+          "prompt": "Which partial run takes just one type of tile?",
+          "reason": "8–9 bamboo is an edge shape needing 7."
+        },
+        "zh-tw": {
+          "prompt": "選出只接受一種進張的數牌搭子。",
+          "reason": "八九條是邊張，只接七條。"
+        }
+      }
+    },
+    {
+      "type": "draw",
+      "answer": [
+        "5p"
+      ],
+      "choices": [
+        "5p",
+        "7s"
+      ],
+      "copy": {
+        "zh": {
+          "prompt": "场上有三张二筒和两张五筒，七条未见。摸哪张再打东，剩余听牌更多？",
+          "reason": "摸五筒留下四张七条。先摸七条则只剩三张筒子。"
+        },
+        "ja": {
+          "prompt": "二筒3枚と五筒2枚が見え、七索は0枚。どちらを引いて東を切ると待ちが広い？",
+          "reason": "五筒なら七索が4枚。七索なら筒子が計3枚です。"
+        },
+        "en": {
+          "prompt": "Three 2 dots and two 5 dots are out. No 7 bamboo is visible. Which draw leaves more outs after cutting East?",
+          "reason": "5 dots leaves four 7 bamboo. Drawing 7 bamboo leaves three dots."
+        },
+        "zh-tw": {
+          "prompt": "場上有三張二筒和兩張五筒，七條未見。摸哪張再打東，剩餘聽牌更多？",
+          "reason": "摸五筒留下四張七條。先摸七條則只剩三張筒子。"
+        }
+      }
+    }
+  ],
+  "defense.safe": [
+    {
+      "type": "tile",
+      "answer": [
+        "7p"
+      ],
+      "copy": {
+        "zh": {
+          "prompt": "这是对家的牌河。手中有七筒和八筒，点出牌河里有直接记录的那张。",
+          "reason": "七筒有记录，八筒只是相邻。是否安全还要结合玩法。"
+        },
+        "ja": {
+          "prompt": "対面の河です。手元の七筒と八筒のうち河にあるのは？",
+          "reason": "七筒は現物。八筒は隣の牌です。安全性はルールで変わります。"
+        },
+        "en": {
+          "prompt": "This is the opposite player’s river. Of 7 and 8 dots, tap the exact match.",
+          "reason": "7 dots appears exactly. 8 dots is only adjacent. Safety depends on the rules."
+        },
+        "zh-tw": {
+          "prompt": "這是對家的牌河。手中有七筒和八筒，點出牌河裡有直接記錄的那張。",
+          "reason": "七筒有記錄，八筒只是相鄰。是否安全還要結合玩法。"
+        }
+      }
+    },
+    {
+      "type": "tile",
+      "answer": [
+        "1z"
+      ],
+      "copy": {
+        "zh": {
+          "prompt": "上家只打过六筒和东，点出两家都打过的牌。",
+          "reason": "东是两份记录的交集，仍要分别判断两家。"
+        },
+        "ja": {
+          "prompt": "上家の河は六筒と東。両方にあるのは？",
+          "reason": "共通するのは東。相手ごとに判断しましょう。"
+        },
+        "en": {
+          "prompt": "The player to your left discarded 6 dots and East. Find the shared discard.",
+          "reason": "Only East appears in both. Assess the two players separately."
+        },
+        "zh-tw": {
+          "prompt": "上家只打過六筒和東，點出兩家都打過的牌。",
+          "reason": "東是兩份記錄的交集，仍要分別判斷兩家。"
+        }
+      }
+    }
+  ],
+  "defense.suji": [
+    {
+      "type": "group",
+      "answer": [
+        "23m"
+      ],
+      "copy": {
+        "zh": {
+          "prompt": "哪组搭子可以接四万形成顺子？",
+          "reason": "二三万可以接一万或四万。"
+        },
+        "ja": {
+          "prompt": "四萬で順子になるターツは？",
+          "reason": "二三萬は一・四萬を受けます。"
+        },
+        "en": {
+          "prompt": "Which group makes a run with 4 characters?",
+          "reason": "2–3 characters can take 1 or 4."
+        },
+        "zh-tw": {
+          "prompt": "哪組搭子可以接四萬形成順子？",
+          "reason": "二三萬可以接一萬或四萬。"
+        }
+      }
+    },
+    {
+      "type": "group",
+      "answer": [
+        "7777p"
+      ],
+      "copy": {
+        "zh": {
+          "prompt": "哪组牌能证明对手手里没有七筒？",
+          "reason": "四张七筒都在这里。八筒仍可能补刻子。"
+        },
+        "ja": {
+          "prompt": "相手に七筒がないと断定できる組は？",
+          "reason": "七筒が4枚とも見えます。八筒は刻子にはなれます。"
+        },
+        "en": {
+          "prompt": "Which group proves your opponent has no 7 dots?",
+          "reason": "All four 7 dots are accounted for. An 8 dot can still complete a triplet."
+        },
+        "zh-tw": {
+          "prompt": "哪組牌能證明對手手裡沒有七筒？",
+          "reason": "四張七筒都在這裡。八筒仍可能補刻子。"
+        }
+      }
+    }
+  ],
+  "defense.rank": [
+    {
+      "type": "tile",
+      "answer": [
+        "5p"
+      ],
+      "copy": {
+        "zh": {
+          "prompt": "只看组成顺子的途径，哪一张能接入三种顺子？",
+          "reason": "五筒可进三四五、四五六、五六七。"
+        },
+        "ja": {
+          "prompt": "3通りの順子に使えるのは？",
+          "reason": "五筒は345・456・567に入ります。"
+        },
+        "en": {
+          "prompt": "Which tile fits three different runs?",
+          "reason": "5 dots fits 3–4–5, 4–5–6 and 5–6–7."
+        },
+        "zh-tw": {
+          "prompt": "只看組成順子的途徑，哪一張能接入三種順子？",
+          "reason": "五筒可進三四五、四五六、五六七。"
+        }
+      }
+    },
+    {
+      "type": "tile",
+      "answer": [
+        "3z"
+      ],
+      "copy": {
+        "zh": {
+          "prompt": "哪一张连一种顺子也无法加入？",
+          "reason": "西风是字牌。它仍可以补对子或刻子。"
+        },
+        "ja": {
+          "prompt": "順子に使えないのは？",
+          "reason": "西は字牌です。対子や刻子には使えます。"
+        },
+        "en": {
+          "prompt": "Which tile cannot form any run?",
+          "reason": "West is an honor. It can still make a pair or a triplet."
+        },
+        "zh-tw": {
+          "prompt": "哪一張連一種順子也無法加入？",
+          "reason": "西風是字牌。它仍可以補對子或刻子。"
+        }
+      }
+    }
+  ],
+  "defense.reading": [
+    {
+      "type": "tile",
+      "answer": [
+        "1p",
+        "2p",
+        "3p"
+      ],
+      "copy": {
+        "zh": {
+          "prompt": "这是按次序排出的舍牌。找齐所有筒子。",
+          "reason": "一、二、三筒都是舍牌，不能把它们视为对手的明顺。"
+        },
+        "ja": {
+          "prompt": "捨て牌を順に並べました。筒子をすべて選ぼう。",
+          "reason": "一・二・三筒は捨て牌で、相手の副露ではありません。"
+        },
+        "en": {
+          "prompt": "These are discards in order. Mark every dot tile.",
+          "reason": "The 1, 2 and 3 dots are discards, not an exposed run."
+        },
+        "zh-tw": {
+          "prompt": "這是按次序排出的捨牌。找齊所有筒子。",
+          "reason": "一、二、三筒都是捨牌，不能把它們視為對手的明順。"
+        }
+      }
+    },
+    {
+      "type": "draw",
+      "answer": [
+        "5m"
+      ],
+      "choices": [
+        "5s",
+        "5m",
+        "5p"
+      ],
+      "copy": {
+        "zh": {
+          "prompt": "下面哪张的花色还没在牌河出现？",
+          "reason": "还没出现万子。单凭这一点不能断定清一色。"
+        },
+        "ja": {
+          "prompt": "河にまだ出ていない色はどれ？",
+          "reason": "萬子がまだありません。これだけで清一色とは読めません。"
+        },
+        "en": {
+          "prompt": "Pick the tile from the suit missing in the river.",
+          "reason": "Characters are missing. This alone cannot prove a flush."
+        },
+        "zh-tw": {
+          "prompt": "下面哪張的花色還沒在牌河出現？",
+          "reason": "還沒出現萬子。單憑這一點不能斷定清一色。"
+        }
+      }
+    }
+  ],
+  "defense.order": [
+    {
+      "type": "tile",
+      "answer": [
+        "2m"
+      ],
+      "copy": {
+        "zh": {
+          "prompt": "只针对第一家，二万的安全依据最充分。先打哪张还能留下同种牌？",
+          "reason": "二万有两张，舍一张还剩一张。"
+        },
+        "ja": {
+          "prompt": "一人目には二萬が最も安全。切っても同じ牌が残るのは？",
+          "reason": "二萬は2枚あるので1枚残ります。"
+        },
+        "en": {
+          "prompt": "2 characters has the best evidence against one player. Which discard leaves another copy?",
+          "reason": "You have two copies of 2 characters. One remains."
+        },
+        "zh-tw": {
+          "prompt": "只針對第一家，二萬的安全依據最充分。先打哪張還能留下同種牌？",
+          "reason": "二萬有兩張，捨一張還剩一張。"
+        }
+      }
+    },
+    {
+      "type": "tile",
+      "answer": [
+        "4z"
+      ],
+      "copy": {
+        "zh": {
+          "prompt": "第二家也开始进攻，只有北是两家都打过的。先复核哪张？",
+          "reason": "先核对北的风险。二万对第一家的依据不能直接套到第二家。"
+        },
+        "ja": {
+          "prompt": "二人目も攻めてきました。共通の捨て牌は北だけ。まず確認するのは？",
+          "reason": "北を確認。二萬の根拠は一人目にしか使えません。"
+        },
+        "en": {
+          "prompt": "A second player attacks. Only North is in both rivers. Which tile do you check first?",
+          "reason": "Check North. The evidence for 2 characters only concerns the first player."
+        },
+        "zh-tw": {
+          "prompt": "第二家也開始進攻，只有北是兩家都打過的。先復核哪張？",
+          "reason": "先核對北的風險。二萬對第一家的依據不能直接套到第二家。"
+        }
+      },
+      "replace": {
+        "22m": "2m"
+      }
+    }
+  ],
+  "defense.test": [
+    {
+      "type": "group",
+      "answer": [
+        "7777p"
+      ],
+      "copy": {
+        "zh": {
+          "prompt": "第一组是对手的舍牌。选出自己看全四张的那组。",
+          "reason": "七筒全见，排除了对手手里的六七筒和七九筒。"
+        },
+        "ja": {
+          "prompt": "先頭は相手の捨て牌。自分から4枚見える組は？",
+          "reason": "七筒が4枚見え、相手の六七筒と七九筒はありません。"
+        },
+        "en": {
+          "prompt": "The first tile is their discard. Pick the group with all four copies visible.",
+          "reason": "All 7 dots are visible, ruling out 6–7 and 7–9 dots in their hand."
+        },
+        "zh-tw": {
+          "prompt": "第一組是對手的捨牌。選出自己看全四張的那組。",
+          "reason": "七筒全見，排除了對手手裡的六七筒和七九筒。"
+        }
+      }
+    },
+    {
+      "type": "tile",
+      "answer": [
+        "8p"
+      ],
+      "copy": {
+        "zh": {
+          "prompt": "最后三张是候选舍牌。哪张数牌因为这堵壁而无法给对手补顺子？",
+          "reason": "包含八筒的顺子都需要七筒，但八筒仍可能补刻子。"
+        },
+        "ja": {
+          "prompt": "最後の3枚が候補。この壁で相手の順子を完成させない数牌は？",
+          "reason": "八筒を含む順子には七筒が必要です。刻子には注意。"
+        },
+        "en": {
+          "prompt": "Of the last three candidates, which suited tile cannot complete a run because of that wall?",
+          "reason": "Every run containing 8 dots needs a 7. A triplet is still possible."
+        },
+        "zh-tw": {
+          "prompt": "最後三張是候選捨牌。哪張數牌因為這堵壁而無法給對手補順子？",
+          "reason": "包含八筒的順子都需要七筒，但八筒仍可能補刻子。"
+        }
+      }
+    }
+  ],
+  "push.factors": [
+    {
+      "type": "group",
+      "answer": [
+        "34m"
+      ],
+      "copy": {
+        "zh": {
+          "prompt": "假设打五条能进听，请点出保留下来的两面搭子。",
+          "reason": "三四万能接二万或五万。"
+        },
+        "ja": {
+          "prompt": "五索を切ってテンパイ。残る両面は？",
+          "reason": "三四萬は二・五萬待ちです。"
+        },
+        "en": {
+          "prompt": "Assume cutting 5 bamboo gives tenpai. Pick the two-sided wait it preserves.",
+          "reason": "3–4 characters takes 2 or 5."
+        },
+        "zh-tw": {
+          "prompt": "假設打五條能進聽，請點出保留下來的兩面搭子。",
+          "reason": "三四萬能接二萬或五萬。"
+        }
+      }
+    },
+    {
+      "type": "tile",
+      "answer": [
+        "1z"
+      ],
+      "copy": {
+        "zh": {
+          "prompt": "换成低价值两向听。五条危险，东风险较低，先打哪张？",
+          "reason": "选择东，少承担一次风险。判断依据随距离和价值一起改变。"
+        },
+        "ja": {
+          "prompt": "安い2シャンテンに変更。五索は危険、東は比較的安全。どちらを切る？",
+          "reason": "東でリスクを抑えます。距離と打点で判断が変わります。"
+        },
+        "en": {
+          "prompt": "Now you have a cheap two-shanten hand. 5 bamboo is risky and East looks safer. What do you cut?",
+          "reason": "East limits risk. Both distance and value changed."
+        },
+        "zh-tw": {
+          "prompt": "換成低價值兩向聽。五條危險，東風險較低，先打哪張？",
+          "reason": "選擇東，少承擔一次風險。判斷依據隨距離和價值一起改變。"
+        }
+      }
+    }
+  ],
+  "push.ev": [
+    {
+      "type": "tile",
+      "answer": [
+        "5s"
+      ],
+      "copy": {
+        "zh": {
+          "prompt": "进攻打五条，防守打北按 0 分算。20% 得 4000，10% 失 6000，选期望较高的舍牌。",
+          "reason": "进攻期望为 800 − 600 = 200 分。"
+        },
+        "ja": {
+          "prompt": "五索で攻め、北で降りれば0点。20%で4000点得て10%で6000点失うなら？",
+          "reason": "攻めは800−600＝200点です。"
+        },
+        "en": {
+          "prompt": "Push with 5 bamboo or fold with North for zero. A 20% chance of +4000 and 10% of −6000. Pick the higher expectation.",
+          "reason": "Pushing gives 800 − 600 = 200 points."
+        },
+        "zh-tw": {
+          "prompt": "進攻打五條，防守打北按 0 分算。20% 得 4000，10% 失 6000，選期望較高的捨牌。",
+          "reason": "進攻期望為 800 − 600 = 200 分。"
+        }
+      }
+    },
+    {
+      "type": "tile",
+      "answer": [
+        "4z"
+      ],
+      "copy": {
+        "zh": {
+          "prompt": "只把损失概率提高到 15%，再选一次。",
+          "reason": "进攻变为 800 − 900 = −100 分，低于打北的零基准。"
+        },
+        "ja": {
+          "prompt": "失点確率だけを15%に変えて、もう一度選ぼう。",
+          "reason": "攻めは800−900＝−100点。北の0点を下回ります。"
+        },
+        "en": {
+          "prompt": "Raise only the loss probability to 15%. Choose again.",
+          "reason": "Pushing now gives 800 − 900 = −100, below North’s zero."
+        },
+        "zh-tw": {
+          "prompt": "只把損失概率提高到 15%，再選一次。",
+          "reason": "進攻變為 800 − 900 = −100 分，低於打北的零基準。"
+        }
+      }
+    }
+  ],
+  "push.shanten": [
+    {
+      "type": "group",
+      "answer": [
+        "46s"
+      ],
+      "copy": {
+        "zh": {
+          "prompt": "二三筒已补成顺子。哪组还缺五条？",
+          "reason": "四六条中间少一张。"
+        },
+        "ja": {
+          "prompt": "二三筒は完成済み。五索が必要なのは？",
+          "reason": "四六索の間が空いています。"
+        },
+        "en": {
+          "prompt": "2–3 dots is now complete. Which block still needs 5 bamboo?",
+          "reason": "The gap is in 4–6 bamboo."
+        },
+        "zh-tw": {
+          "prompt": "二三筒已補成順子。哪組還缺五條？",
+          "reason": "四六條中間少一張。"
+        }
+      }
+    },
+    {
+      "type": "number",
+      "answer": [
+        "2"
+      ],
+      "choices": [
+        "0",
+        "1",
+        "2"
+      ],
+      "copy": {
+        "zh": {
+          "prompt": "回到图中两个搭子都缺牌的状态。固定其他组，至少要几次有效摸牌才能成型？",
+          "reason": "一次只补一组，两组至少两次。"
+        },
+        "ja": {
+          "prompt": "二つのターツが未完成の元の図に戻ります。他を固定すると完成まで最低何回の有効なツモが必要？",
+          "reason": "1回に1組なので最低2回です。"
+        },
+        "en": {
+          "prompt": "Back to both incomplete runs. With everything else fixed, how many improving draws are needed to finish?",
+          "reason": "You need at least two draws, one for each group."
+        },
+        "zh-tw": {
+          "prompt": "回到圖中兩個搭子都缺牌的狀態。固定其他組，至少要幾次有效摸牌才能成型？",
+          "reason": "一次只補一組，兩組至少兩次。"
+        }
+      }
+    }
+  ],
+  "push.test": [
+    {
+      "type": "tile",
+      "answer": [
+        "2z"
+      ],
+      "copy": {
+        "zh": {
+          "prompt": "打七条进攻，打南按 0 分算。10% 得 5000、8% 失 8000，选期望较高的一张。",
+          "reason": "500 − 640 = −140 分，先打南。"
+        },
+        "ja": {
+          "prompt": "七索で攻め、南で降りて0点。10%で5000点得て8%で8000点失うなら？",
+          "reason": "500−640＝−140点なので南です。"
+        },
+        "en": {
+          "prompt": "Push with 7 bamboo or fold with South for zero. At 10% for +5000 and 8% for −8000, pick the better discard.",
+          "reason": "500 − 640 = −140 points. Choose South."
+        },
+        "zh-tw": {
+          "prompt": "打七條進攻，打南按 0 分算。10% 得 5000、8% 失 8000，選期望較高的一張。",
+          "reason": "500 − 640 = −140 分，先打南。"
+        }
+      }
+    },
+    {
+      "type": "tile",
+      "answer": [
+        "7s"
+      ],
+      "copy": {
+        "zh": {
+          "prompt": "得分概率改为 15%，其他条件不变。再选一次。",
+          "reason": "750 − 640 = 110 分，进攻在这个模型下占优。"
+        },
+        "ja": {
+          "prompt": "得点確率だけ15%に変更。もう一度選ぼう。",
+          "reason": "750−640＝110点。この条件では攻めが有利です。"
+        },
+        "en": {
+          "prompt": "Increase only the scoring chance to 15%. Try again.",
+          "reason": "750 − 640 = 110 points. Pushing wins this comparison."
+        },
+        "zh-tw": {
+          "prompt": "得分概率改為 15%，其他條件不變。再選一次。",
+          "reason": "750 − 640 = 110 分，進攻在這個模型下佔優。"
+        }
+      }
+    }
+  ],
+  "push.wall": [
+    {
+      "type": "group",
+      "answer": [
+        "79p"
+      ],
+      "copy": {
+        "zh": {
+          "prompt": "只剩一次摸牌。若摸到八筒，图中哪一组会完成？",
+          "reason": "七八九筒完成，二三条还没有补上。"
+        },
+        "ja": {
+          "prompt": "ツモはあと1回。八筒で完成するのは？",
+          "reason": "七八九筒は完成しますが、二三索は残ります。"
+        },
+        "en": {
+          "prompt": "One draw remains. Which group would an 8 dot finish?",
+          "reason": "7–8–9 dots is complete, but 2–3 bamboo is still short."
+        },
+        "zh-tw": {
+          "prompt": "只剩一次摸牌。若摸到八筒，圖中哪一組會完成？",
+          "reason": "七八九筒完成，二三條還沒有補上。"
+        }
+      }
+    },
+    {
+      "type": "number",
+      "answer": [
+        "2"
+      ],
+      "choices": [
+        "1",
+        "2",
+        "4"
+      ],
+      "copy": {
+        "zh": {
+          "prompt": "若轮到你时还有八张可摸，四人顺序摸牌、无人鸣牌补牌或提前结束，你能摸几次？",
+          "reason": "第 1 张和第 5 张轮到你。"
+        },
+        "ja": {
+          "prompt": "自分の番から残り8枚。4人で鳴きや補充、途中終了がなければ何回引ける？",
+          "reason": "1枚目と5枚目の2回です。"
+        },
+        "en": {
+          "prompt": "Start with you and eight live draws. Four players, no calls, replacements or early finish. How many draws are yours?",
+          "reason": "You draw the first and fifth tiles."
+        },
+        "zh-tw": {
+          "prompt": "若輪到你時還有八張可摸，四人順序摸牌、無人鳴牌補牌或提前結束，你能摸幾次？",
+          "reason": "第 1 張和第 5 張輪到你。"
+        }
+      }
+    }
+  ],
+  "calls.when": [
+    {
+      "type": "group",
+      "answer": [
+        "77z"
+      ],
+      "copy": {
+        "zh": {
+          "prompt": "有人打红中。选出用来碰牌的那组。",
+          "reason": "一对红中加上来牌成为刻子。"
+        },
+        "ja": {
+          "prompt": "他家から中。ポンに使うのはどの組？",
+          "reason": "中の対子に1枚加えて刻子です。"
+        },
+        "en": {
+          "prompt": "Someone discards Red. Select the group you would use to pon.",
+          "reason": "Your Red pair becomes a triplet."
+        },
+        "zh-tw": {
+          "prompt": "有人打紅中。選出用來碰牌的那組。",
+          "reason": "一對紅中加上來牌成為刻子。"
+        }
+      }
+    },
+    {
+      "type": "tile",
+      "answer": [
+        "4z"
+      ],
+      "copy": {
+        "zh": {
+          "prompt": "碰后想保留三四条两面，应该舍哪张孤牌？",
+          "reason": "打北后听二、五条。报和前还要核对本玩法的条件。"
+        },
+        "ja": {
+          "prompt": "ポンの後、三四索の両面を残すには何を切る？",
+          "reason": "北を切って二・五索待ち。アガリ条件も確認します。"
+        },
+        "en": {
+          "prompt": "After pon, which isolated tile do you cut to keep 3–4 bamboo?",
+          "reason": "Cut North for a 2 or 5 bamboo wait. Check the rule set before claiming a win."
+        },
+        "zh-tw": {
+          "prompt": "碰後想保留三四條兩面，應該捨哪張孤牌？",
+          "reason": "打北後聽二、五條。報和前還要核對本玩法的條件。"
+        }
+      },
+      "replace": {
+        "77z": "777z"
+      }
+    }
+  ],
+  "taiwan.calls": [
+    {
+      "type": "group",
+      "answer": [
+        "77z"
+      ],
+      "copy": {
+        "zh": {
+          "prompt": "有人打红中。选出用来碰牌的那组。",
+          "reason": "一对红中加上来牌成为刻子。"
+        },
+        "ja": {
+          "prompt": "他家から中。ポンに使うのはどの組？",
+          "reason": "中の対子に1枚加えて刻子です。"
+        },
+        "en": {
+          "prompt": "Someone discards Red. Select the group you would use to pon.",
+          "reason": "Your Red pair becomes a triplet."
+        },
+        "zh-tw": {
+          "prompt": "有人打紅中。選出用來碰牌的那組。",
+          "reason": "一對紅中加上來牌成為刻子。"
+        }
+      }
+    },
+    {
+      "type": "tile",
+      "answer": [
+        "4z"
+      ],
+      "copy": {
+        "zh": {
+          "prompt": "碰后想保留三四条两面，应该舍哪张孤牌？",
+          "reason": "打北后听二、五条。报和前还要核对本玩法的条件。"
+        },
+        "ja": {
+          "prompt": "ポンの後、三四索の両面を残すには何を切る？",
+          "reason": "北を切って二・五索待ち。アガリ条件も確認します。"
+        },
+        "en": {
+          "prompt": "After pon, which isolated tile do you cut to keep 3–4 bamboo?",
+          "reason": "Cut North for a 2 or 5 bamboo wait. Check the rule set before claiming a win."
+        },
+        "zh-tw": {
+          "prompt": "碰後想保留三四條兩面，應該捨哪張孤牌？",
+          "reason": "打北後聽二、五條。報和前還要核對本玩法的條件。"
+        }
+      },
+      "replace": {
+        "77z": "777z"
+      }
+    }
+  ],
+  "calls.after": [
+    {
+      "type": "group",
+      "answer": [
+        "777z"
+      ],
+      "copy": {
+        "zh": {
+          "prompt": "已经碰了红中。先点出不能拆开的那组。",
+          "reason": "碰出的刻子已固定，接下来只能从其余手牌里舍牌。"
+        },
+        "ja": {
+          "prompt": "中をポンしました。もう崩せない組は？",
+          "reason": "鳴いた刻子は固定です。残りから打牌します。"
+        },
+        "en": {
+          "prompt": "You called pon on Red. Mark the set you cannot break.",
+          "reason": "The exposed triplet is fixed. Discard from the remaining tiles."
+        },
+        "zh-tw": {
+          "prompt": "已經碰了紅中。先點出不能拆開的那組。",
+          "reason": "碰出的刻子已固定，接下來只能從其餘手牌裡捨牌。"
+        }
+      }
+    },
+    {
+      "type": "tile",
+      "answer": [
+        "1z"
+      ],
+      "copy": {
+        "zh": {
+          "prompt": "保留白板作将和三四条两面，打哪张？",
+          "reason": "打东后，二条或五条都能补齐牌形。"
+        },
+        "ja": {
+          "prompt": "白を雀頭にして三四索を残すには何を切る？",
+          "reason": "東を切れば二・五索で形が完成します。"
+        },
+        "en": {
+          "prompt": "Keep the White pair and 3–4 bamboo. Which tile goes?",
+          "reason": "Discard East. Either 2 or 5 bamboo completes the shape."
+        },
+        "zh-tw": {
+          "prompt": "保留白板作將和三四條兩面，打哪張？",
+          "reason": "打東後，二條或五條都能補齊牌形。"
+        }
+      }
+    }
+  ],
+  "calls.test": [
+    {
+      "type": "group",
+      "answer": [
+        "34s"
+      ],
+      "copy": {
+        "zh": {
+          "prompt": "上家打二条。先选出用来吃的搭子。",
+          "reason": "吃二条打北后，白、发双碰，最多四张。"
+        },
+        "ja": {
+          "prompt": "上家から二索。チーする組は？",
+          "reason": "二索をチーして北切り。白と發のシャンポンで最大4枚です。"
+        },
+        "en": {
+          "prompt": "The player to your left discards 2 bamboo. Pick the group for chi.",
+          "reason": "Chi, then cut North. The White and Green wait has up to four outs."
+        },
+        "zh-tw": {
+          "prompt": "上家打二條。先選出用來吃的搭子。",
+          "reason": "吃二條打北後，白、發雙碰，最多四張。"
+        }
+      }
+    },
+    {
+      "type": "group",
+      "answer": [
+        "66z"
+      ],
+      "copy": {
+        "zh": {
+          "prompt": "换个场景。对家打发，想留下三四条两面，应该碰哪一组？",
+          "reason": "碰发打北后等二、五条，最多八张。"
+        },
+        "ja": {
+          "prompt": "別の場面で対面が發を切りました。三四索を残すならどの組でポン？",
+          "reason": "發をポンして北を切ると二・五索待ちで最大8枚です。"
+        },
+        "en": {
+          "prompt": "In a separate scenario, the opposite player discards Green. Pick the pair to pon while keeping 3–4 bamboo.",
+          "reason": "Pon Green and cut North. The 2 or 5 bamboo wait has up to eight outs."
+        },
+        "zh-tw": {
+          "prompt": "換個場景。對家打發，想留下三四條兩面，應該碰哪一組？",
+          "reason": "碰發打北後等二、五條，最多八張。"
+        }
+      }
+    }
+  ],
+  "riichi.pairs": [
+    {
+      "type": "tile",
+      "answer": [
+        "5z"
+      ],
+      "copy": {
+        "zh": {
+          "prompt": "六对已经成形。点出还没成对的那一张。",
+          "reason": "再摸一张白板，正好凑成七种对子。"
+        },
+        "ja": {
+          "prompt": "対子は六つ。まだ対子でない1枚は？",
+          "reason": "白を引けば7種類の対子がそろいます。"
+        },
+        "en": {
+          "prompt": "Six pairs are complete. Tap the lone tile.",
+          "reason": "One more White makes seven distinct pairs."
+        },
+        "zh-tw": {
+          "prompt": "六對已經成形。點出還沒成對的那一張。",
+          "reason": "再摸一張白板，正好湊成七種對子。"
+        }
+      }
+    },
+    {
+      "type": "number",
+      "answer": [
+        "6"
+      ],
+      "choices": [
+        "5",
+        "6",
+        "7"
+      ],
+      "copy": {
+        "zh": {
+          "prompt": "把九万对子换成另一对一万，再摸白板。一共有几种不同的牌？",
+          "reason": "四张一万只算一种，六种牌无法组成日麻七对子。"
+        },
+        "ja": {
+          "prompt": "九萬の対子を一萬の対子に替えて白をツモ。何種類になる？",
+          "reason": "一萬4枚は1種類です。6種類では七対子になりません。"
+        },
+        "en": {
+          "prompt": "Replace the 9 character pair with two more 1 characters, then draw White. How many distinct types remain?",
+          "reason": "All four 1 characters count as one type. Six types cannot make riichi Seven Pairs."
+        },
+        "zh-tw": {
+          "prompt": "把九萬對子換成另一對一萬，再摸白板。一共有幾種不同的牌？",
+          "reason": "四張一萬只算一種，六種牌無法組成日麻七對子。"
+        }
+      },
+      "replace": {
+        "11m": "1111m",
+        "99m": "",
+        "5z": "55z"
+      }
+    }
+  ],
+  "riichi.scoring": [
+    {
+      "type": "group",
+      "answer": [
+        "22p"
+      ],
+      "copy": {
+        "zh": {
+          "prompt": "图中已立直，门清两面荣和。找出平和所用的非役牌雀头。",
+          "reason": "二筒作将，另外四组全是顺子。"
+        },
+        "ja": {
+          "prompt": "リーチ後、門前で両面ロン。平和の雀頭を選ぼう。",
+          "reason": "二筒が雀頭で、残りはすべて順子です。"
+        },
+        "en": {
+          "prompt": "After riichi, a closed two-sided ron. Pick the non-value pair for pinfu.",
+          "reason": "The pair is 2 dots. All four sets are runs."
+        },
+        "zh-tw": {
+          "prompt": "圖中已立直，門清兩面榮和。找出平和所用的非役牌雀頭。",
+          "reason": "二筒作將，另外四組全是順子。"
+        }
+      }
+    },
+    {
+      "type": "number",
+      "answer": [
+        "2000"
+      ],
+      "choices": [
+        "1920",
+        "2000",
+        "2900"
+      ],
+      "copy": {
+        "zh": {
+          "prompt": "闲家荣和，2 番 30 符，基本点 480，无本场供托。得几分？",
+          "reason": "480 × 4 = 1920，向上取到整百为 2000。"
+        },
+        "ja": {
+          "prompt": "子のロン、2飜30符、基本点480。本場・供託なしで何点？",
+          "reason": "480×4＝1920。100点単位で切り上げて2000点です。"
+        },
+        "en": {
+          "prompt": "Non-dealer ron, two han and 30 fu. Base 480, no counters or deposits. How many points?",
+          "reason": "480 × 4 = 1920. Round up to 2000."
+        },
+        "zh-tw": {
+          "prompt": "閒家榮和，2 番 30 符，基本點 480，無本場供托。得幾分？",
+          "reason": "480 × 4 = 1920，向上取到整百為 2000。"
+        }
+      }
+    }
+  ],
+  "rules.guobiao": [
+    {
+      "type": "group",
+      "answer": [
+        "123m",
+        "456m",
+        "789m"
+      ],
+      "copy": {
+        "zh": {
+          "prompt": "选齐组成清龙的三组顺子。",
+          "reason": "同一花色从一到九，清龙本身就有 16 番。"
+        },
+        "ja": {
+          "prompt": "清龍を作る順子を三つ選ぼう。",
+          "reason": "同じ色で1から9まで。清龍だけで16点です。"
+        },
+        "en": {
+          "prompt": "Mark the three runs that form a Pure Straight.",
+          "reason": "The three runs cover 1 through 9 in one suit. Pure Straight alone gives 16 fan."
+        },
+        "zh-tw": {
+          "prompt": "選齊組成清龍的三組順子。",
+          "reason": "同一花色從一到九，清龍本身就有 16 番。"
+        }
+      }
+    },
+    {
+      "type": "number",
+      "answer": [
+        "7"
+      ],
+      "choices": [
+        "7",
+        "8",
+        "9"
+      ],
+      "copy": {
+        "zh": {
+          "prompt": "换一副牌，非花番 7 番，花牌两朵。核对起和条件时算几番？",
+          "reason": "只算 7 番，仍差 1 番。"
+        },
+        "ja": {
+          "prompt": "別の手で花以外7点、花牌2枚。最低点の判定に使うのは何点？",
+          "reason": "花を除く7点で、あと1点必要です。"
+        },
+        "en": {
+          "prompt": "Another hand has seven fan and two flowers. How many count toward the minimum?",
+          "reason": "Only seven count. One more non-flower fan is needed."
+        },
+        "zh-tw": {
+          "prompt": "換一副牌，非花番 7 番，花牌兩朵。核對起和條件時算幾番？",
+          "reason": "只算 7 番，仍差 1 番。"
+        }
+      }
+    }
+  ],
+  "rules.pairs": [
+    {
+      "type": "tile",
+      "answer": [
+        "1m",
+        "9m",
+        "1p",
+        "9p",
+        "1s",
+        "9s"
+      ],
+      "copy": {
+        "zh": {
+          "prompt": "只点出十三幺需要的六种数牌。",
+          "reason": "三门的一和九，加上七种字牌，正好十三种。"
+        },
+        "ja": {
+          "prompt": "十三么に必要な数牌6種類だけを選ぼう。",
+          "reason": "3色の一と九に字牌7種類を加えて13種類です。"
+        },
+        "en": {
+          "prompt": "Pick only the six suited tiles required for Thirteen Orphans.",
+          "reason": "Add the seven honors to the six terminals for thirteen types."
+        },
+        "zh-tw": {
+          "prompt": "只點出十三幺需要的六種數牌。",
+          "reason": "三門的一和九，加上七種字牌，正好十三種。"
+        }
+      }
+    },
+    {
+      "type": "draw",
+      "answer": [
+        "4z"
+      ],
+      "choices": [
+        "1z",
+        "4z",
+        "5z"
+      ],
+      "copy": {
+        "zh": {
+          "prompt": "把北换成第二张东。现在只缺哪张？",
+          "reason": "东已有一对，必须补回北风。"
+        },
+        "ja": {
+          "prompt": "北を2枚目の東に替えました。足りないのは？",
+          "reason": "東が対子なので北が必要です。"
+        },
+        "en": {
+          "prompt": "Replace North with another East. Which tile is missing?",
+          "reason": "East is already paired. You need North."
+        },
+        "zh-tw": {
+          "prompt": "把北換成第二張東。現在只缺哪張？",
+          "reason": "東已有一對，必須補回北風。"
+        }
+      },
+      "replace": {
+        "1234567z": "1123567z"
+      }
+    }
+  ],
+  "mcr.knitted": [
+    {
+      "type": "group",
+      "answer": [
+        "147m",
+        "258p",
+        "369s"
+      ],
+      "copy": {
+        "zh": {
+          "prompt": "找出组成组合龙的三组数牌。",
+          "reason": "147、258、369 分属不同花色。"
+        },
+        "ja": {
+          "prompt": "組合龍を作る数牌の組を三つ選ぼう。",
+          "reason": "147・258・369が別々の色です。"
+        },
+        "en": {
+          "prompt": "Select the three suited groups for Knitted Straight.",
+          "reason": "1–4–7, 2–5–8 and 3–6–9 each use a separate suit."
+        },
+        "zh-tw": {
+          "prompt": "找出組成組合龍的三組數牌。",
+          "reason": "147、258、369 分屬不同花色。"
+        }
+      }
+    },
+    {
+      "type": "group",
+      "answer": [
+        "555z",
+        "11z"
+      ],
+      "copy": {
+        "zh": {
+          "prompt": "剩下哪两组承担面子和将的作用？",
+          "reason": "白板刻子和东风对子补齐另外五张。"
+        },
+        "ja": {
+          "prompt": "残る面子と雀頭の2組は？",
+          "reason": "白の刻子と東の対子で残り5枚です。"
+        },
+        "en": {
+          "prompt": "Select the remaining set and pair.",
+          "reason": "The White triplet and East pair account for the other five tiles."
+        },
+        "zh-tw": {
+          "prompt": "剩下哪兩組承擔面子和將的作用？",
+          "reason": "白板刻子和東風對子補齊另外五張。"
+        }
+      }
+    }
+  ],
+  "mcr.patterns": [
+    {
+      "type": "group",
+      "answer": [
+        "1111m"
+      ],
+      "copy": {
+        "zh": {
+          "prompt": "国标七对中，哪组可以拆成两对？",
+          "reason": "一万四张可拆成两对，加其余五对共七对。"
+        },
+        "ja": {
+          "prompt": "中国公式の七対で2対子に分けられるのは？",
+          "reason": "一萬4枚を2対子とし、残り5対子で計7対子です。"
+        },
+        "en": {
+          "prompt": "For MCR Seven Pairs, which group can count as two pairs?",
+          "reason": "Four 1 characters make two pairs. The other five bring the total to seven."
+        },
+        "zh-tw": {
+          "prompt": "國標七對中，哪組可以拆成兩對？",
+          "reason": "一萬四張可拆成兩對，加其餘五對共七對。"
+        }
+      }
+    },
+    {
+      "type": "number",
+      "answer": [
+        "24"
+      ],
+      "choices": [
+        "8",
+        "16",
+        "24"
+      ],
+      "copy": {
+        "zh": {
+          "prompt": "只算国标七对本身，是多少番？",
+          "reason": "七对是 24 番，不能把日麻七对子规则套过来。"
+        },
+        "ja": {
+          "prompt": "中国公式の七対そのものは何点？",
+          "reason": "七対は24点。リーチ麻雀の七対子とは条件が異なります。"
+        },
+        "en": {
+          "prompt": "How many fan does MCR Seven Pairs itself score?",
+          "reason": "Seven Pairs gives 24 fan. Its conditions differ from riichi."
+        },
+        "zh-tw": {
+          "prompt": "只算國標七對本身，是多少番？",
+          "reason": "七對是 24 番，不能把日麻七對子規則套過來。"
+        }
+      }
+    }
+  ],
+  "mcr.combo": [
+    {
+      "type": "group",
+      "answer": [
+        "123s",
+        "456m",
+        "789p"
+      ],
+      "copy": {
+        "zh": {
+          "prompt": "选出恰好组成花龙的三组，三门各用一次。",
+          "reason": "条子 123、万子 456、筒子 789 连成花龙。"
+        },
+        "ja": {
+          "prompt": "花龍になる3組を選ぼう。3色を1回ずつ使います。",
+          "reason": "索子123・萬子456・筒子789で花龍です。"
+        },
+        "en": {
+          "prompt": "Select the three runs for Mixed Straight. Use each suit once.",
+          "reason": "1–2–3 bamboo, 4–5–6 characters and 7–8–9 dots form Mixed Straight."
+        },
+        "zh-tw": {
+          "prompt": "選出恰好組成花龍的三組，三門各用一次。",
+          "reason": "條子 123、萬子 456、筒子 789 連成花龍。"
+        }
+      }
+    },
+    {
+      "type": "number",
+      "answer": [
+        "6"
+      ],
+      "choices": [
+        "4",
+        "6",
+        "8"
+      ],
+      "copy": {
+        "zh": {
+          "prompt": "另一手只有不求人 4 番及可兼计的平和 2 番。去掉重复项后几番？",
+          "reason": "门前清与自摸已包含在不求人里，只能合计 6 番。"
+        },
+        "ja": {
+          "prompt": "別の手で不求人4点と複合できる平和2点だけ。重複を除くと何点？",
+          "reason": "門前清と自摸は不求人に含まれるため計6点です。"
+        },
+        "en": {
+          "prompt": "In another hand, only Fully Concealed Hand (4) and compatible All Chows (2) apply. What is the total?",
+          "reason": "Concealed Hand and Self-Draw are already included. The total stays at six."
+        },
+        "zh-tw": {
+          "prompt": "另一手只有不求人 4 番及可兼計的平和 2 番。去掉重複項後幾番？",
+          "reason": "門清與自摸已包含在不求人裡，只能合計 6 番。"
+        }
+      }
+    }
+  ],
+  "taiwan.flow": [
+    {
+      "type": "group",
+      "answer": [
+        "34s"
+      ],
+      "copy": {
+        "zh": {
+          "prompt": "这是补花后的十六张。点出还缺一张的顺子搭子。",
+          "reason": "三四条缺二条或五条。花牌不能代替它们。"
+        },
+        "ja": {
+          "prompt": "補花後の16枚です。あと1枚で順子になるターツは？",
+          "reason": "三四索には二索か五索が必要です。花牌は使えません。"
+        },
+        "en": {
+          "prompt": "Here are 16 tiles after replacing flowers. Find the unfinished run.",
+          "reason": "3–4 bamboo needs 2 or 5. A flower cannot fill either end."
+        },
+        "zh-tw": {
+          "prompt": "這是補花後的十六張。點出還缺一張的順子搭子。",
+          "reason": "三四條缺二條或五條。花牌不能代替它們。"
+        }
+      }
+    },
+    {
+      "type": "number",
+      "answer": [
+        "17"
+      ],
+      "choices": [
+        "16",
+        "17",
+        "18"
+      ],
+      "copy": {
+        "zh": {
+          "prompt": "接着摸到春，亮花后补到北。打牌前手里几张可用？",
+          "reason": "春放在外面，北进手牌，16 + 1 = 17。"
+        },
+        "ja": {
+          "prompt": "春を引いて公開し、補充で北を引きました。切る前の手牌は何枚？",
+          "reason": "春を外に出し、北が加わって16＋1＝17枚です。"
+        },
+        "en": {
+          "prompt": "Draw Spring, expose it and draw North as a replacement. How many playable tiles before discarding?",
+          "reason": "Spring sits outside. North makes 16 + 1 = 17 playable tiles."
+        },
+        "zh-tw": {
+          "prompt": "接著摸到春，亮花後補到北。打牌前手裡幾張可用？",
+          "reason": "春放在外面，北進手牌，16 + 1 = 17。"
+        }
+      },
+      "replace": {
+        "55z": "55z 4z"
+      }
+    }
+  ],
+  "taiwan.firstwin": [
+    {
+      "type": "tile",
+      "answer": [
+        "1z"
+      ],
+      "copy": {
+        "zh": {
+          "prompt": "打哪张能留下六八条，听七条？",
+          "reason": "东风落单，打东回到十六张。"
+        },
+        "ja": {
+          "prompt": "六八索を残して七索待ちにするには何を切る？",
+          "reason": "孤立した東を切って16枚に戻します。"
+        },
+        "en": {
+          "prompt": "Which discard keeps 6–8 bamboo for a 7 bamboo wait?",
+          "reason": "East stands alone. Cutting it leaves 16 tiles."
+        },
+        "zh-tw": {
+          "prompt": "打哪張能留下六八條，聽七條？",
+          "reason": "東風落單，打東回到十六張。"
+        }
+      }
+    },
+    {
+      "type": "draw",
+      "answer": [
+        "7s"
+      ],
+      "choices": [
+        "5s",
+        "6s",
+        "7s",
+        "9s"
+      ],
+      "copy": {
+        "zh": {
+          "prompt": "现在摸哪张能补齐第五组面子？",
+          "reason": "六七八条完成，白板作眼。"
+        },
+        "ja": {
+          "prompt": "5面子目を完成させるツモは？",
+          "reason": "六七八索が完成し、白が雀頭です。"
+        },
+        "en": {
+          "prompt": "Which draw completes your fifth set?",
+          "reason": "6–7–8 bamboo completes the set. White is the pair."
+        },
+        "zh-tw": {
+          "prompt": "現在摸哪張能補齊第五組面子？",
+          "reason": "六七八條完成，白板作眼。"
+        }
+      },
+      "replace": {
+        "1z": ""
+      }
+    }
+  ],
+  "taiwan.melds": [
+    {
+      "type": "group",
+      "answer": [
+        "123m",
+        "789m",
+        "456p",
+        "222s"
+      ],
+      "copy": {
+        "zh": {
+          "prompt": "按图中分组，选出已经完成的四组面子。",
+          "reason": "三组顺子和二条刻子已完成，还要再补一组。"
+        },
+        "ja": {
+          "prompt": "図の区切りで完成している4面子を選ぼう。",
+          "reason": "順子3組と二索の刻子で4面子。あと1組です。"
+        },
+        "en": {
+          "prompt": "Mark the four complete sets as grouped here.",
+          "reason": "Three runs plus the 2 bamboo triplet make four. One set remains."
+        },
+        "zh-tw": {
+          "prompt": "按圖中分組，選出已經完成的四組面子。",
+          "reason": "三組順子和二條刻子已完成，還要再補一組。"
+        }
+      }
+    },
+    {
+      "type": "tile",
+      "answer": [
+        "4z"
+      ],
+      "copy": {
+        "zh": {
+          "prompt": "发作眼，保留三四筒。打哪张进听？",
+          "reason": "打北听二五筒。手中已有一张五筒，最多还能接七张。"
+        },
+        "ja": {
+          "prompt": "發を雀頭に、三四筒を残して何を切る？",
+          "reason": "北を切って二・五筒待ち。五筒が手に1枚あり最大7枚です。"
+        },
+        "en": {
+          "prompt": "Keep Green as the pair and 3–4 dots. Which discard reaches tenpai?",
+          "reason": "Cut North for 2 or 5 dots. You hold one 5, leaving up to seven copies."
+        },
+        "zh-tw": {
+          "prompt": "發作眼，保留三四筒。打哪張進聽？",
+          "reason": "打北聽二五筒。手中已有一張五筒，最多還能接七張。"
+        }
+      }
+    }
+  ],
+  "taiwan.tai": [
+    {
+      "type": "group",
+      "answer": [
+        "777z"
+      ],
+      "copy": {
+        "zh": {
+          "prompt": "本例只算三元牌刻子 1 台。点出这组刻子。",
+          "reason": "红中刻子计 1 台，二筒作眼。"
+        },
+        "ja": {
+          "prompt": "この例では三元牌の刻子だけを1台とします。該当する組は？",
+          "reason": "中の刻子で1台、二筒が雀頭です。"
+        },
+        "en": {
+          "prompt": "Only a dragon triplet earns one tai here. Select that set.",
+          "reason": "The Red triplet scores one tai. 2 dots is the pair."
+        },
+        "zh-tw": {
+          "prompt": "本例只算三元牌刻子 1 台。點出這組刻子。",
+          "reason": "紅中刻子計 1 台，二筒作眼。"
+        }
+      }
+    },
+    {
+      "type": "number",
+      "answer": [
+        "40"
+      ],
+      "choices": [
+        "10",
+        "30",
+        "40"
+      ],
+      "copy": {
+        "zh": {
+          "prompt": "底 30、每台 10，无其他加成。算出本次分值。",
+          "reason": "30 + 1 × 10 = 40。"
+        },
+        "ja": {
+          "prompt": "底30、1台10、加算なし。合計は？",
+          "reason": "30＋1×10＝40です。"
+        },
+        "en": {
+          "prompt": "Base 30, ten per tai, no other bonuses. What is the result?",
+          "reason": "30 + 1 × 10 = 40."
+        },
+        "zh-tw": {
+          "prompt": "底 30、每台 10，無其他加成。算出本次分值。",
+          "reason": "30 + 1 × 10 = 40。"
+        }
+      }
+    }
+  ],
+  "taiwan.ligu": [
+    {
+      "type": "group",
+      "answer": [
+        "666z"
+      ],
+      "copy": {
+        "zh": {
+          "prompt": "按本例的嚦咕嚦咕桌规，先找出唯一的暗刻。",
+          "reason": "三张发作暗刻，其余十四张分成七对。"
+        },
+        "ja": {
+          "prompt": "この卓の嚦咕嚦咕で、唯一の暗刻は？",
+          "reason": "發の暗刻を除くと残り14枚が7対子です。"
+        },
+        "en": {
+          "prompt": "Under this table’s Ligu rules, locate the sole concealed triplet.",
+          "reason": "The concealed Green triplet leaves fourteen tiles in seven pairs."
+        },
+        "zh-tw": {
+          "prompt": "按本例的嚦咕嚦咕桌規，先找出唯一的暗刻。",
+          "reason": "三張發作暗刻，其餘十四張分成七對。"
+        }
+      }
+    },
+    {
+      "type": "number",
+      "answer": [
+        "8"
+      ],
+      "choices": [
+        "7",
+        "8",
+        "9"
+      ],
+      "copy": {
+        "zh": {
+          "prompt": "七种不同的对子加一种独立的暗刻，共几种牌？",
+          "reason": "7 + 1 = 8 种。如果发是碰出来的，本例不成立。"
+        },
+        "ja": {
+          "prompt": "異なる7対子に別の暗刻を加えると何種類？",
+          "reason": "7＋1＝8種類。この例では發をポンすると成立しません。"
+        },
+        "en": {
+          "prompt": "Seven distinct pairs plus a separate concealed triplet give how many types?",
+          "reason": "7 + 1 = 8 types. Calling the Green triplet would invalidate this example."
+        },
+        "zh-tw": {
+          "prompt": "七種不同的對子加一種獨立的暗刻，共幾種牌？",
+          "reason": "7 + 1 = 8 種。如果發是碰出來的，本例不成立。"
+        }
+      }
+    }
+  ]
+}

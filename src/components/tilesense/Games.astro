@@ -1,0 +1,11 @@
+---
+import { games,link,words,type Game,type Language,type Lesson,routes } from '../../lib/tilesense';
+interface Props {lang:Language;selected:Game;current?:Lesson}
+const {lang,selected,current}=Astro.props;
+---
+<nav class="ts-games" aria-label={words[lang].switch}>
+  {games.map(g => {
+    const match = current && (routes[g].find(l => l.id === current.id) ?? routes[g].find(l => l.slug === current.slug) ?? routes[g][0]);
+    return <a href={link(lang,g,match)} data-game={g} aria-current={selected===g?'true':undefined}>{words[lang][g]}</a>;
+  })}
+</nav>

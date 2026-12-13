@@ -1,0 +1,25 @@
+---
+import { words, type Game, type Language, type Lesson } from '../../lib/tilesense';
+import { ui, options } from '../../lib/tilesense-practice';
+import Hand from './Hand.astro';
+interface Props {game:Game;lang:Language;lesson:Lesson}
+const {game,lang,lesson}=Astro.props;
+const c=lesson.copy[lang], t=words[lang], x=ui[lang];
+---
+<section class="ts-quiz">
+  <h2>{t.try}</h2>
+  <p>{c.question}</p>
+  <div data-answers hidden>
+    <div class="ts-options" role="group" aria-label={c.question}>
+      {options(lesson.id,lang).map(({hand,label,correct})=>
+        <button type="button" data-choice={correct?'right':'wrong'} aria-pressed="false">
+          {hand?<Hand {game} {lang} {hand}/>:label}
+        </button>)}
+    </div>
+    <div class="ts-result">
+      <span role="status" data-right={x.correct} data-wrong={x.wrong}></span>
+      <button type="button" data-retry hidden>{x.again}</button>
+    </div>
+  </div>
+  <details><summary>{t.show}</summary><p>{c.answer}</p></details>
+</section>

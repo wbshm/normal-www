@@ -1,0 +1,89 @@
+{
+  "id": "basics.calls",
+  "slug": "calls",
+  "diagram": "34m 77p 2222s",
+  "updated": "2026-12-13",
+  "related": [
+    "tiles",
+    "when",
+    "after"
+  ],
+  "copy": {
+    "zh": {
+      "title": "吃、碰、杠有什么区别？",
+      "lead": "吃接同色连续三张，碰凑三张相同的牌，杠需要四张相同的牌并补摸。",
+      "walkthrough": "手里有三四万，上家打二万就能吃。手里的七筒对子可以碰任意一家打出的七筒。四张二条在满足规则时可暗杠。",
+      "pitfall": "碰后直接打，杠后要先补摸。已经亮出的面子不能再拆回手里。",
+      "question": "右手边玩家打出五万，能用三四万吃吗？",
+      "answer": "不能。即使三四五万是顺子，吃也只接受上家打出的牌。换成上家打的五万才可以。",
+      "principles": [
+        "别人打出的牌，有时你可以拿过来，和手里的牌凑成 3 张一组。",
+        "碰：手里有 2 张一样的牌，别人打出第 3 张，就可以碰。",
+        "吃：上家（你左手边的人）打出的牌，可以和手里 2 张凑成连着的 3 张。",
+        "杠：4 张一样的牌放在一起。杠完要再补摸一张。"
+      ],
+      "notes": {
+        "riichi": "吃或碰会失去门清，暗杠仍能保留门清。",
+        "mcr": "鸣牌前先算番。吃碰可能失去门前清，导致不够八番。",
+        "taiwan": "每一组已亮的面子都算进五组目标。杠的四张仍只占一组。"
+      }
+    },
+    "ja": {
+      "title": "チー・ポン・カンはどう違う？",
+      "lead": "チーは同じ色の連番、ポンは同じ牌3枚。カンは同じ牌4枚を使い、補充牌を引きます。",
+      "walkthrough": "三四萬は上家の二萬をチーできます。七筒の対子ならどの相手の七筒もポン可能。二索4枚は条件が整えば暗槓できます。",
+      "pitfall": "ポンの後は打牌、カンの後は補充です。公開した面子は崩せません。",
+      "question": "下家が切った五萬を三四萬でチーできますか？",
+      "answer": "できません。三四五萬は順子ですが、チーできるのは上家からだけです。",
+      "principles": [
+        "他の人が捨てた牌を取って、手牌と合わせて3枚1組にできることがあります。",
+        "ポン：同じ牌を2枚持っていて、誰かが3枚目を捨てたらポンできます。",
+        "チー：上家（左隣の人）が捨てた牌と手牌2枚で、連続する3枚を作れます。",
+        "カン：同じ牌4枚をまとめること。カンしたら補充の牌を1枚引きます。"
+      ],
+      "notes": {
+        "riichi": "チー・ポンで門前は崩れますが暗槓は門前のままです。",
+        "mcr": "鳴いて門前清を失うと8点に届かないことがあります。",
+        "taiwan": "公開した面子も5組に数えます。槓子は4枚でも1組です。"
+      }
+    },
+    "en": {
+      "title": "When can you chow, pung or kong?",
+      "lead": "A chow makes a suited run. A pung makes a triplet. A kong uses four identical tiles and requires a replacement draw.",
+      "walkthrough": "The 3–4 characters can take a 2 from the left. The pair of 7 dots can take a third from anyone. The four 2 bamboo can form a concealed kong if allowed.",
+      "pitfall": "Discard after a pung. Replace a tile after a kong. Exposed sets are fixed.",
+      "question": "Can you claim 5 characters from the player on your right with 3–4 characters?",
+      "answer": "No. The numbers form a run, but a chow can only come from your left.",
+      "principles": [
+        "Sometimes you can take another player's discard and use it to make a set of three with your tiles.",
+        "Pung: you hold two of a tile and someone discards the third — you can pung it.",
+        "Chow: a tile discarded by the player on your left can complete a run with two of your tiles.",
+        "Kong: all four of the same tile. After a kong you draw a replacement tile."
+      ],
+      "notes": {
+        "riichi": "Chow and pung open the hand. A concealed kong preserves closed status.",
+        "mcr": "Recount fan before opening. Losing Concealed Hand may put you below eight.",
+        "taiwan": "Count called sets toward five. A kong of four tiles still occupies one slot."
+      }
+    },
+    "zh-tw": {
+      "title": "吃、碰、槓有什麼區別？",
+      "lead": "吃接同色連續三張，碰湊三張相同的牌，槓需要四張相同的牌並補摸。",
+      "walkthrough": "手裡有三四萬，上家打二萬就能吃。手裡的七筒對子可以碰任意一家打出的七筒。四張二條在滿足規則時可暗槓。",
+      "pitfall": "碰後直接打，槓後要先補摸。已經亮出的面子不能再拆回手裡。",
+      "question": "右手邊玩家打出五萬，能用三四萬吃嗎？",
+      "answer": "不能。即使三四五萬是順子，吃也只接受上家打出的牌。換成上家打的五萬才可以。",
+      "principles": [
+        "別人打出的牌，有時你可以拿過來，和手裡的牌湊成 3 張一組。",
+        "碰：手裡有 2 張一樣的牌，別人打出第 3 張，就可以碰。",
+        "吃：上家（你左手邊的人）打出的牌，可以和手裡 2 張湊成連著的 3 張。",
+        "槓：4 張一樣的牌放在一起。槓完要再補摸一張。"
+      ],
+      "notes": {
+        "riichi": "吃或碰會失去門清，暗槓仍能保留門清。",
+        "mcr": "鳴牌前先算番。吃碰可能失去門清，導致不夠八番。",
+        "taiwan": "每一組已亮的面子都算進五組目標。槓的四張仍只佔一組。"
+      }
+    }
+  }
+}

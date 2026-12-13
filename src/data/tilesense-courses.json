@@ -1,0 +1,668 @@
+{
+  "version": "1.6",
+  "digest": "400c6cbb6b29",
+  "routes": {
+    "riichi": [
+      "basics.tiles",
+      "basics.flow",
+      "basics.calls",
+      "riichi.yaku",
+      "riichi.furiten",
+      "efficiency.shanten",
+      "efficiency.ukeire",
+      "efficiency.partials",
+      "efficiency.isolated",
+      "efficiency.complex",
+      "efficiency.test",
+      "advanced.pairs",
+      "advanced.iishanten",
+      "advanced.waits",
+      "advanced.shape",
+      "advanced.blocks",
+      "advanced.tradeoff",
+      "advanced.test",
+      "defense.safe",
+      "defense.suji",
+      "defense.rank",
+      "defense.reading",
+      "defense.order",
+      "defense.test",
+      "push.factors",
+      "push.ev",
+      "push.shanten",
+      "push.wall",
+      "push.test",
+      "calls.when",
+      "calls.after",
+      "calls.test",
+      "riichi.pairs",
+      "riichi.scoring"
+    ],
+    "taiwan": [
+      "basics.tiles",
+      "taiwan.flow",
+      "taiwan.firstwin",
+      "basics.calls",
+      "taiwan.melds",
+      "taiwan.tai",
+      "taiwan.shanten",
+      "taiwan.ukeire",
+      "taiwan.partials",
+      "efficiency.isolated",
+      "taiwan.complex",
+      "efficiency.test",
+      "advanced.pairs",
+      "advanced.iishanten",
+      "advanced.waits",
+      "advanced.shape",
+      "taiwan.blocks",
+      "advanced.tradeoff",
+      "advanced.test",
+      "defense.safe",
+      "defense.suji",
+      "defense.rank",
+      "defense.reading",
+      "defense.order",
+      "defense.test",
+      "push.factors",
+      "push.ev",
+      "push.shanten",
+      "push.wall",
+      "push.test",
+      "calls.when",
+      "calls.after",
+      "calls.test",
+      "taiwan.ligu",
+      "taiwan.calls"
+    ],
+    "mcr": [
+      "basics.tiles",
+      "basics.flow",
+      "basics.calls",
+      "efficiency.shanten",
+      "efficiency.ukeire",
+      "efficiency.partials",
+      "efficiency.isolated",
+      "efficiency.complex",
+      "efficiency.test",
+      "advanced.pairs",
+      "advanced.iishanten",
+      "advanced.waits",
+      "advanced.shape",
+      "advanced.blocks",
+      "advanced.tradeoff",
+      "advanced.test",
+      "defense.safe",
+      "defense.suji",
+      "defense.rank",
+      "defense.reading",
+      "defense.order",
+      "defense.test",
+      "push.factors",
+      "push.ev",
+      "push.shanten",
+      "push.wall",
+      "push.test",
+      "calls.when",
+      "calls.after",
+      "calls.test",
+      "rules.pairs",
+      "rules.guobiao",
+      "mcr.knitted",
+      "mcr.patterns",
+      "mcr.combo"
+    ]
+  },
+  "lessons": {
+    "basics.tiles": {
+      "id": "basics.tiles",
+      "unit": "basics",
+      "free": true,
+      "names": {
+        "zh": "认识麻将牌",
+        "en": "Meet the tiles",
+        "ja": "牌を覚えよう",
+        "zh-tw": "認識麻將牌"
+      }
+    },
+    "basics.flow": {
+      "id": "basics.flow",
+      "unit": "basics",
+      "free": true,
+      "names": {
+        "zh": "一局怎么打",
+        "en": "How a game works",
+        "ja": "ゲームの流れ",
+        "zh-tw": "一局怎麼打"
+      }
+    },
+    "basics.calls": {
+      "id": "basics.calls",
+      "unit": "basics",
+      "free": true,
+      "names": {
+        "zh": "吃、碰、杠",
+        "en": "Chow, pung and kong",
+        "ja": "チー・ポン・カン",
+        "zh-tw": "吃、碰、槓"
+      }
+    },
+    "riichi.yaku": {
+      "id": "riichi.yaku",
+      "unit": "basics",
+      "free": true,
+      "names": {
+        "zh": "役与 1 番起胡规则",
+        "en": "Yaku & the 1-han rule",
+        "ja": "役と1飜縛り",
+        "zh-tw": "役與 1 番起胡規則"
+      }
+    },
+    "riichi.furiten": {
+      "id": "riichi.furiten",
+      "unit": "basics",
+      "free": true,
+      "names": {
+        "zh": "振听：何时禁止荣胡",
+        "en": "Furiten: when Ron locks",
+        "ja": "フリテン：ロンできない条件",
+        "zh-tw": "振聽：何時禁止榮胡"
+      }
+    },
+    "efficiency.shanten": {
+      "id": "efficiency.shanten",
+      "unit": "efficiency",
+      "free": true,
+      "names": {
+        "zh": "什么是向听数？",
+        "en": "What is shanten?",
+        "ja": "シャンテン数とは？",
+        "zh-tw": "什麼是向聽數？"
+      }
+    },
+    "efficiency.ukeire": {
+      "id": "efficiency.ukeire",
+      "unit": "efficiency",
+      "free": true,
+      "names": {
+        "zh": "数有效牌",
+        "en": "Counting effective tiles",
+        "ja": "有効牌を数える",
+        "zh-tw": "數有效牌"
+      }
+    },
+    "efficiency.partials": {
+      "id": "efficiency.partials",
+      "unit": "efficiency",
+      "free": true,
+      "names": {
+        "zh": "好搭子与坏搭子",
+        "en": "Good and bad partial melds",
+        "ja": "良いターツと悪いターツ",
+        "zh-tw": "好搭子與壞搭子"
+      }
+    },
+    "efficiency.isolated": {
+      "id": "efficiency.isolated",
+      "unit": "efficiency",
+      "free": false,
+      "names": {
+        "zh": "先打哪张孤张",
+        "en": "Which isolated tile to cut",
+        "ja": "孤立牌はどれから切る？",
+        "zh-tw": "先打哪張孤張"
+      }
+    },
+    "efficiency.complex": {
+      "id": "efficiency.complex",
+      "unit": "efficiency",
+      "free": true,
+      "names": {
+        "zh": "复合形",
+        "en": "Complex shapes",
+        "ja": "複合形",
+        "zh-tw": "複合形"
+      }
+    },
+    "efficiency.test": {
+      "id": "efficiency.test",
+      "unit": "efficiency",
+      "free": false,
+      "names": {
+        "zh": "单元测验",
+        "en": "Unit test",
+        "ja": "ユニットテスト",
+        "zh-tw": "單元測驗"
+      }
+    },
+    "advanced.pairs": {
+      "id": "advanced.pairs",
+      "unit": "advanced",
+      "free": false,
+      "names": {
+        "zh": "对子的数量",
+        "en": "How many pairs",
+        "ja": "対子の数",
+        "zh-tw": "對子的數量"
+      }
+    },
+    "advanced.iishanten": {
+      "id": "advanced.iishanten",
+      "unit": "advanced",
+      "free": false,
+      "names": {
+        "zh": "一向听的形",
+        "en": "1-shanten shapes",
+        "ja": "イーシャンテンの形",
+        "zh-tw": "一向聽的形"
+      }
+    },
+    "advanced.waits": {
+      "id": "advanced.waits",
+      "unit": "advanced",
+      "free": false,
+      "names": {
+        "zh": "听牌形与选听",
+        "en": "Waits and choosing a wait",
+        "ja": "待ちの形と待ち選び",
+        "zh-tw": "聽牌形與選聽"
+      }
+    },
+    "advanced.shape": {
+      "id": "advanced.shape",
+      "unit": "advanced",
+      "free": false,
+      "names": {
+        "zh": "好形与愚形",
+        "en": "Good and poor shapes",
+        "ja": "好形と愚形",
+        "zh-tw": "好形與愚形"
+      }
+    },
+    "advanced.blocks": {
+      "id": "advanced.blocks",
+      "unit": "advanced",
+      "free": false,
+      "names": {
+        "zh": "五块法",
+        "en": "The five-block method",
+        "ja": "5ブロック理論",
+        "zh-tw": "五塊法"
+      }
+    },
+    "advanced.tradeoff": {
+      "id": "advanced.tradeoff",
+      "unit": "advanced",
+      "free": false,
+      "names": {
+        "zh": "进张最多不一定最好",
+        "en": "Most tiles isn't always best",
+        "ja": "有効牌最大が最善とは限らない",
+        "zh-tw": "進張最多不一定最好"
+      }
+    },
+    "advanced.test": {
+      "id": "advanced.test",
+      "unit": "advanced",
+      "free": false,
+      "names": {
+        "zh": "单元测验",
+        "en": "Unit test",
+        "ja": "ユニットテスト",
+        "zh-tw": "單元測驗"
+      }
+    },
+    "defense.safe": {
+      "id": "defense.safe",
+      "unit": "defense",
+      "free": false,
+      "names": {
+        "zh": "安全牌",
+        "en": "Safe tiles",
+        "ja": "安全牌",
+        "zh-tw": "安全牌"
+      }
+    },
+    "defense.suji": {
+      "id": "defense.suji",
+      "unit": "defense",
+      "free": false,
+      "names": {
+        "zh": "筋与壁",
+        "en": "Suji and walls",
+        "ja": "スジと壁",
+        "zh-tw": "筋與壁"
+      }
+    },
+    "defense.rank": {
+      "id": "defense.rank",
+      "unit": "defense",
+      "free": false,
+      "names": {
+        "zh": "危险度排序",
+        "en": "Ranking danger",
+        "ja": "危険度の順番",
+        "zh-tw": "危險度排序"
+      }
+    },
+    "defense.reading": {
+      "id": "defense.reading",
+      "unit": "defense",
+      "free": false,
+      "names": {
+        "zh": "读舍牌",
+        "en": "Reading discards",
+        "ja": "捨て牌読み",
+        "zh-tw": "讀捨牌"
+      }
+    },
+    "defense.order": {
+      "id": "defense.order",
+      "unit": "defense",
+      "free": false,
+      "names": {
+        "zh": "弃胡的顺序",
+        "en": "Folding turn by turn",
+        "ja": "オリの手順",
+        "zh-tw": "棄胡的順序"
+      }
+    },
+    "defense.test": {
+      "id": "defense.test",
+      "unit": "defense",
+      "free": false,
+      "names": {
+        "zh": "单元测验",
+        "en": "Unit test",
+        "ja": "ユニットテスト",
+        "zh-tw": "單元測驗"
+      }
+    },
+    "push.factors": {
+      "id": "push.factors",
+      "unit": "push",
+      "free": false,
+      "names": {
+        "zh": "攻守的三个因素",
+        "en": "Three things to weigh",
+        "ja": "押し引きの3要素",
+        "zh-tw": "攻守的三個因素"
+      }
+    },
+    "push.ev": {
+      "id": "push.ev",
+      "unit": "push",
+      "free": false,
+      "names": {
+        "zh": "用数字比较",
+        "en": "Do the math",
+        "ja": "数字で比べる",
+        "zh-tw": "用數字比較"
+      }
+    },
+    "push.shanten": {
+      "id": "push.shanten",
+      "unit": "push",
+      "free": false,
+      "names": {
+        "zh": "听牌、一向听、两向听",
+        "en": "Tenpai, 1-shanten, 2-shanten",
+        "ja": "テンパイ・イーシャンテン・リャンシャンテン",
+        "zh-tw": "聽牌、一向聽、兩向聽"
+      }
+    },
+    "push.wall": {
+      "id": "push.wall",
+      "unit": "push",
+      "free": false,
+      "names": {
+        "zh": "牌墙快摸完时",
+        "en": "Late in the hand",
+        "ja": "山が残り少ないとき",
+        "zh-tw": "牌牆快摸完時"
+      }
+    },
+    "push.test": {
+      "id": "push.test",
+      "unit": "push",
+      "free": false,
+      "names": {
+        "zh": "单元测验",
+        "en": "Unit test",
+        "ja": "ユニットテスト",
+        "zh-tw": "單元測驗"
+      }
+    },
+    "calls.when": {
+      "id": "calls.when",
+      "unit": "calls",
+      "free": false,
+      "names": {
+        "zh": "鸣还是不鸣",
+        "en": "Call or not",
+        "ja": "鳴くか",
+        "zh-tw": "鳴還是不鳴"
+      }
+    },
+    "calls.after": {
+      "id": "calls.after",
+      "unit": "calls",
+      "free": false,
+      "names": {
+        "zh": "鸣牌后打哪张",
+        "en": "Discarding after a call",
+        "ja": "鳴いたあとの打牌",
+        "zh-tw": "鳴牌後打哪張"
+      }
+    },
+    "calls.test": {
+      "id": "calls.test",
+      "unit": "calls",
+      "free": false,
+      "names": {
+        "zh": "单元测验",
+        "en": "Unit test",
+        "ja": "ユニットテスト",
+        "zh-tw": "單元測驗"
+      }
+    },
+    "riichi.pairs": {
+      "id": "riichi.pairs",
+      "unit": "rules",
+      "free": false,
+      "names": {
+        "zh": "七对与国士",
+        "en": "Seven pairs and thirteen orphans",
+        "ja": "七対子と国士無双",
+        "zh-tw": "七對與國士"
+      }
+    },
+    "riichi.scoring": {
+      "id": "riichi.scoring",
+      "unit": "rules",
+      "free": false,
+      "names": {
+        "zh": "番数、符数与满贯以上",
+        "en": "Han, fu, and limit hands",
+        "ja": "飜・符と満貫以上の点数",
+        "zh-tw": "番數、符數與滿貫以上"
+      }
+    },
+    "taiwan.flow": {
+      "id": "taiwan.flow",
+      "unit": "basics",
+      "free": true,
+      "names": {
+        "zh": "16 张一局怎么打",
+        "en": "How a 16-tile game works",
+        "ja": "16枚麻雀の流れ",
+        "zh-tw": "16 張一局怎麼打"
+      }
+    },
+    "taiwan.firstwin": {
+      "id": "taiwan.firstwin",
+      "unit": "basics",
+      "free": true,
+      "names": {
+        "zh": "两分钟试打一手 16 张",
+        "en": "Your first 16-tile hand",
+        "ja": "2分で体験：初めての16枚",
+        "zh-tw": "兩分鐘試打一手 16 張"
+      }
+    },
+    "taiwan.melds": {
+      "id": "taiwan.melds",
+      "unit": "basics",
+      "free": true,
+      "names": {
+        "zh": "五组面子与六区块",
+        "en": "Five melds & six blocks",
+        "ja": "5面子と6ブロック",
+        "zh-tw": "五組面子與六區塊"
+      }
+    },
+    "taiwan.tai": {
+      "id": "taiwan.tai",
+      "unit": "basics",
+      "free": true,
+      "names": {
+        "zh": "台湾麻将算台：底与台",
+        "en": "Taiwan scoring: Base & Tai",
+        "ja": "台湾麻雀の計算：底と台",
+        "zh-tw": "台灣麻將算台：底與台"
+      }
+    },
+    "taiwan.shanten": {
+      "id": "taiwan.shanten",
+      "unit": "efficiency",
+      "free": true,
+      "names": {
+        "zh": "什么是向听数？",
+        "en": "What is shanten?",
+        "ja": "シャンテン数とは？",
+        "zh-tw": "什麼是向聽數？"
+      }
+    },
+    "taiwan.ukeire": {
+      "id": "taiwan.ukeire",
+      "unit": "efficiency",
+      "free": true,
+      "names": {
+        "zh": "数有效牌",
+        "en": "Counting effective tiles",
+        "ja": "有効牌を数える",
+        "zh-tw": "數有效牌"
+      }
+    },
+    "taiwan.partials": {
+      "id": "taiwan.partials",
+      "unit": "efficiency",
+      "free": true,
+      "names": {
+        "zh": "好搭子与坏搭子",
+        "en": "Good and bad partial melds",
+        "ja": "良いターツと悪いターツ",
+        "zh-tw": "好搭子與壞搭子"
+      }
+    },
+    "taiwan.complex": {
+      "id": "taiwan.complex",
+      "unit": "efficiency",
+      "free": true,
+      "names": {
+        "zh": "复合形",
+        "en": "Complex shapes",
+        "ja": "複合形",
+        "zh-tw": "複合形"
+      }
+    },
+    "taiwan.blocks": {
+      "id": "taiwan.blocks",
+      "unit": "advanced",
+      "free": false,
+      "names": {
+        "zh": "六搭理论",
+        "en": "The six-block method",
+        "ja": "6ブロック理論",
+        "zh-tw": "六搭理論"
+      }
+    },
+    "taiwan.ligu": {
+      "id": "taiwan.ligu",
+      "unit": "rules",
+      "free": false,
+      "names": {
+        "zh": "嚦咕嚦咕（7 对 + 1 刻）",
+        "en": "Ligu Ligu (7 pairs + triplet)",
+        "ja": "リグ・リグ（7対＋1刻）",
+        "zh-tw": "嚦咕嚦咕（7 對 + 1 刻）"
+      }
+    },
+    "taiwan.calls": {
+      "id": "taiwan.calls",
+      "unit": "rules",
+      "free": false,
+      "names": {
+        "zh": "吃碰节奏与不设限台",
+        "en": "Calling tempo & no yaku lock",
+        "ja": "鳴きのテンポと役縛りなし",
+        "zh-tw": "吃碰節奏與不設限台"
+      }
+    },
+    "rules.pairs": {
+      "id": "rules.pairs",
+      "unit": "rules",
+      "free": false,
+      "names": {
+        "zh": "七对与国士",
+        "en": "Seven pairs and thirteen orphans",
+        "ja": "七対子と国士無双",
+        "zh-tw": "七對與國士"
+      }
+    },
+    "rules.guobiao": {
+      "id": "rules.guobiao",
+      "unit": "rules",
+      "free": false,
+      "names": {
+        "zh": "国标：起和番",
+        "en": "Guobiao: the 8-fan minimum",
+        "ja": "国標：8番縛り",
+        "zh-tw": "國標：起和番"
+      }
+    },
+    "mcr.knitted": {
+      "id": "mcr.knitted",
+      "unit": "rules",
+      "free": false,
+      "names": {
+        "zh": "全不靠与组合龙",
+        "en": "Honors & Knitted, Knitted Straight",
+        "ja": "全不靠と組合龍",
+        "zh-tw": "全不靠與組合龍"
+      }
+    },
+    "mcr.patterns": {
+      "id": "mcr.patterns",
+      "unit": "rules",
+      "free": false,
+      "names": {
+        "zh": "常用番种与四张七对",
+        "en": "MCR patterns & 4-tile pairs",
+        "ja": "国標の基本役と四枚使い七対子",
+        "zh-tw": "常用番種與四張七對"
+      }
+    },
+    "mcr.combo": {
+      "id": "mcr.combo",
+      "unit": "rules",
+      "free": false,
+      "names": {
+        "zh": "凑 8 番与不重复原则",
+        "en": "Reaching 8 fan & non-repetition",
+        "ja": "8番メイクと不重複の原則",
+        "zh-tw": "湊 8 番與不重複原則"
+      }
+    }
+  }
+}

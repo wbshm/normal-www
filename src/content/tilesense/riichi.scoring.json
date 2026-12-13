@@ -1,0 +1,64 @@
+{
+  "id": "riichi.scoring",
+  "slug": "scoring",
+  "diagram": "123m 456m 789p 345s 22p",
+  "updated": "2026-12-13",
+  "related": [
+    "yaku",
+    "special-hands"
+  ],
+  "copy": {
+    "zh": {
+      "title": "立直麻将的番、符和满贯怎么算？",
+      "lead": "先确认有役，再数番和符。以闲家荣和、没有本场和供托为例，五番满贯为 8000 点。",
+      "walkthrough": "图示门清，三四条荣和五条，已立直。全是顺子，二筒作将且两面听，符合平和。立直和平和共 2 番，门清荣和 30 符。基本点 30 × 16 = 480，乘 4 后向上取整到百位为 2000 点。",
+      "pitfall": "庄家、闲家和自摸的点数公式不同。不要把闲家荣和的数字直接套给其他情形。",
+      "question": "同样的 2 番 30 符，若改成庄家荣和呢？",
+      "answer": "480 × 6 = 2880，向上取到 2900 点。计算假设无宝牌、一发及其他加番。",
+      "principles": [
+        "非封顶时基本点为符数乘以 2 的「番数加二」次方。本例 2 番，对应 2 的四次方。",
+        "常规上限依次为满贯、跳满（6–7 番）、倍满（8–10 番）、三倍满（11–12 番）。累计 13 番以上先确认当地规则。"
+      ],
+      "notes": {}
+    },
+    "ja": {
+      "title": "リーチ麻雀の飜・符と満貫はどう計算する？",
+      "lead": "役を確認してから飜と符を数えます。本場・供託なしで子のロンなら5飜の満貫は8000点です。",
+      "walkthrough": "図は門前でリーチし三四索に五索をロン。全て順子で二筒の雀頭、両面なので平和です。リーチ・平和で2飜30符。基本点30×16＝480を4倍し、100点単位で切り上げて2000点です。",
+      "pitfall": "親と子、ツモとロンで支払いが変わります。",
+      "question": "同じ2飜30符を親がロンすると？",
+      "answer": "480×6＝2880を切り上げて2900点です。ドラ、一発などの追加はありません。",
+      "principles": [
+        "上限未満の基本点は符に2の「飜数＋2」乗を掛けます。2飜なら2の4乗です。",
+        "満貫の上は跳満（6〜7飜）、倍満（8〜10飜）、三倍満（11〜12飜）です。数え役満の扱いは卓で確認します。"
+      ],
+      "notes": {}
+    },
+    "en": {
+      "title": "How do han, fu and mangan work?",
+      "lead": "Check yaku before counting han and fu. A five-han mangan pays 8,000 for a non-dealer ron before extra counters and deposits.",
+      "walkthrough": "Declare riichi and claim 5 bamboo on 3–4. All runs, a non-value pair and a two-sided wait give pinfu. Riichi and pinfu make two han, 30 fu for closed ron. Base points are 30 × 16 = 480. Multiply by four and round 1,920 up to 2,000.",
+      "pitfall": "Dealer and self-draw payments use different multipliers.",
+      "question": "What if the dealer wins the same two-han 30-fu hand by ron?",
+      "answer": "480 × 6 = 2,880, rounded up to 2,900. Assume no dora, ippatsu or other extras.",
+      "principles": [
+        "Below the limit, multiply fu by two raised to the power of han plus two. Two han gives a multiplier of 16.",
+        "Above mangan come haneman at 6–7 han, baiman at 8–10 and sanbaiman at 11–12. Check local rules for counted yakuman."
+      ],
+      "notes": {}
+    },
+    "zh-tw": {
+      "title": "立直麻將的番、符和滿貫怎麼算？",
+      "lead": "先確認有役，再數番和符。以閒家榮和、沒有本場和供托為例，五番滿貫為 8000 點。",
+      "walkthrough": "圖示門清，三四條榮和五條，已立直。全是順子，二筒作將且兩面聽，符合平和。立直和平和共 2 番，門清榮和 30 符。基本點 30 × 16 = 480，乘 4 後向上取整到百位為 2000 點。",
+      "pitfall": "莊家、閒家和自摸的點數公式不同。不要把閒家榮和的數字直接套給其他情形。",
+      "question": "同樣的 2 番 30 符，若改成莊家榮和呢？",
+      "answer": "480 × 6 = 2880，向上取到 2900 點。計算假設無寶牌、一發及其他加番。",
+      "principles": [
+        "非封頂時基本點為符數乘以 2 的「番數加二」次方。本例 2 番，對應 2 的四次方。",
+        "常規上限依次為滿貫、跳滿（6–7 番）、倍滿（8–10 番）、三倍滿（11–12 番）。累計 13 番以上先確認當地規則。"
+      ],
+      "notes": {}
+    }
+  }
+}

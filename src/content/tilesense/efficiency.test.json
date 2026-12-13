@@ -1,0 +1,74 @@
+{
+  "id": "efficiency.test",
+  "slug": "efficiency-review",
+  "diagram": "123m 789m 45p 23s 55z 4z",
+  "updated": "2026-12-13",
+  "related": [
+    "shanten",
+    "ukeire",
+    "partials"
+  ],
+  "copy": {
+    "zh": {
+      "title": "牌效小测，哪张进张能让你听牌？",
+      "lead": "先分出完成的面子和对子，再找两个只缺一张的搭子。",
+      "walkthrough": "白板作将，北风是孤张。四五筒接三六筒，二三条接一四条。任补一搭再打北，另一搭就成为听口。",
+      "pitfall": "把进张等同于最终和牌张，会混淆一向听和听牌。",
+      "question": "假设一条已见两张，其余进张都未见，能降低向听的牌还有几张？若摸到六筒呢？",
+      "answer": "四种各四张减两张，剩 14 张。摸六筒打北后听一、四条，仍有 2 + 4 = 6 张未见。",
+      "principles": [
+        "先分别在筒子与条子两侧试添一张，再从每种候选中扣掉已经看见的牌。"
+      ],
+      "notes": {
+        "mcr": "白板作将不计箭刻。把对子当刻子会多算两番。",
+        "taiwan": "红中刻子是第三组面子，两个搭子留给第四、五组。"
+      }
+    },
+    "ja": {
+      "title": "牌効率テスト、何を引けばテンパイ？",
+      "lead": "完成した面子と雀頭を除き、あと1枚で完成するターツを二つ探します。",
+      "walkthrough": "白を雀頭、北を孤立牌とします。四五筒は三・六筒、二三索は一・四索。どちらかを完成させ北を切るともう一方が待ちです。",
+      "pitfall": "1シャンテンの有効牌と最終的なアガリ牌を区別します。",
+      "question": "一索が2枚見え、他の有効牌は見えていません。受け入れは何枚？六筒を引いたら？",
+      "answer": "4種類各4枚から2枚引いて14枚。六筒を引いて北を切ると一・四索待ちで残り2＋4＝6枚です。",
+      "principles": [
+        "筒子と索子の両端に1枚足してみて、見えている分を引きます。"
+      ],
+      "notes": {
+        "mcr": "白の対子は箭刻の2点になりません。",
+        "taiwan": "中の刻子で三組、残るターツは四・五組目です。"
+      }
+    },
+    "en": {
+      "title": "Efficiency check: which draws reach tenpai?",
+      "lead": "Find the finished sets and pair, then isolate the two incomplete runs.",
+      "walkthrough": "Use the whites as the pair. North is loose. The dots need 3 or 6 and the bamboo need 1 or 4. Finish either run and discard North to wait on the other.",
+      "pitfall": "Improving a one-shanten hand and winning it are separate steps.",
+      "question": "Two 1 bamboo are visible and no other useful tiles are out. How many improving copies remain? What if you draw 6 dots?",
+      "answer": "Four types times four minus two gives 14. Draw 6 dots and cut North to wait on 1 or 4 bamboo, with 2 + 4 = 6 copies unseen.",
+      "principles": [
+        "Try adding a tile at either end of each partial run. Then subtract visible copies."
+      ],
+      "notes": {
+        "mcr": "The white pair cannot score the two fan for a Dragon Pung.",
+        "taiwan": "Count the red triplet as set three. The two incomplete runs fill slots four and five."
+      }
+    },
+    "zh-tw": {
+      "title": "牌效小測，哪張進張能讓你聽牌？",
+      "lead": "先分出完成的面子和對子，再找兩個只缺一張的搭子。",
+      "walkthrough": "白板作將，北風是孤張。四五筒接三六筒，二三條接一四條。任補一搭再打北，另一搭就成為聽牌張。",
+      "pitfall": "把進張等同於最終和牌張，會混淆一向聽和聽牌。",
+      "question": "假設一條已見兩張，其餘進張都未見，能降低向聽的牌還有幾張？若摸到六筒呢？",
+      "answer": "四種各四張減兩張，剩 14 張。摸六筒打北後聽一、四條，仍有 2 + 4 = 6 張未見。",
+      "principles": [
+        "先分別在筒子與條子兩側試添一張，再從每種候選中扣掉已經看見的牌。"
+      ],
+      "notes": {
+        "mcr": "白板作將不計箭刻。把對子當刻子會多算兩番。",
+        "taiwan": "紅中刻子是第三組面子，兩個搭子留給第四、五組。"
+      }
+    }
+  },
+  "taiwanDiagram": "123m 789m 777z 45p 23s 55z 4z"
+}

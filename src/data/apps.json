@@ -109,16 +109,87 @@
     "slug": "tilesense",
     "category": "tool",
     "status": "available",
-    "appStoreUrl": "https://apps.apple.com/us/app/tilesense-mahjong-trainer/id6830058870",
+    "appStoreUrl": "https://apps.apple.com/us/app/tilesense-learn-mahjong/id6830058870",
     "icon": "/images/tilesense/icon.png",
     "smallIcon": "/images/tilesense/icon-160.webp",
     "previewLayout": "analysis",
     "screenshots": [
-      { "src": "/images/tilesense/learn.webp", "en": "Courses", "zh": "课程", "height": 1695, "previewWidth": 480 },
-      { "src": "/images/tilesense/why.webp", "en": "Answer explanations", "zh": "答案图解", "height": 1695, "previewWidth": 480 },
-      { "src": "/images/tilesense/guide.webp", "en": "Mahjong basics", "zh": "麻将入门", "height": 1695 },
-      { "src": "/images/tilesense/analyze.webp", "en": "Hand analyzer", "zh": "手牌分析", "height": 1695, "showcase": true, "excerpt": { "src": "/images/tilesense/analyze-hand.webp", "width": 736, "height": 410 } },
-      { "src": "/images/tilesense/practice.webp", "en": "Daily practice", "zh": "每日练习", "height": 1695 }
+      {
+        "src": {
+          "zh": "/images/tilesense/shots/zh-1.webp",
+          "ja": "/images/tilesense/shots/ja-1.webp",
+          "en": "/images/tilesense/shots/en-1.webp",
+          "zh-tw": "/images/tilesense/shots/zh-tw-1.webp"
+        },
+        "en": "Course map",
+        "zh": "课程地图",
+        "height": 1695,
+        "previewWidth": 480,
+        "ja": "講座マップ",
+        "zh-tw": "課程地圖"
+      },
+      {
+        "src": {
+          "zh": "/images/tilesense/shots/zh-2.webp",
+          "ja": "/images/tilesense/shots/ja-2.webp",
+          "en": "/images/tilesense/shots/en-2.webp",
+          "zh-tw": "/images/tilesense/shots/zh-tw-2.webp"
+        },
+        "en": "Answer breakdown",
+        "zh": "答案图解",
+        "height": 1695,
+        "previewWidth": 480,
+        "ja": "解答と解説",
+        "zh-tw": "台麻算台"
+      },
+      {
+        "src": {
+          "zh": "/images/tilesense/shots/zh-3.webp",
+          "ja": "/images/tilesense/shots/ja-3.webp",
+          "en": "/images/tilesense/shots/en-3.webp",
+          "zh-tw": "/images/tilesense/shots/zh-tw-3.webp"
+        },
+        "en": "Reading the tiles",
+        "zh": "认牌讲解",
+        "height": 1695,
+        "previewWidth": 480,
+        "ja": "牌の読み方",
+        "zh-tw": "手牌分析"
+      },
+      {
+        "src": {
+          "zh": "/images/tilesense/shots/zh-4.webp",
+          "ja": "/images/tilesense/shots/ja-4.webp",
+          "en": "/images/tilesense/shots/en-4.webp",
+          "zh-tw": "/images/tilesense/shots/zh-tw-4.webp"
+        },
+        "en": "Hand analysis",
+        "zh": "手牌分析",
+        "height": 1695,
+        "showcase": true,
+        "excerpt": {
+          "src": "/images/tilesense/analyze-hand.webp",
+          "width": 736,
+          "height": 410
+        },
+        "previewWidth": 480,
+        "ja": "手牌分析",
+        "zh-tw": "答案圖解"
+      },
+      {
+        "src": {
+          "zh": "/images/tilesense/shots/zh-5.webp",
+          "ja": "/images/tilesense/shots/ja-5.webp",
+          "en": "/images/tilesense/shots/en-5.webp",
+          "zh-tw": "/images/tilesense/shots/zh-tw-5.webp"
+        },
+        "en": "Practice menu",
+        "zh": "专项练习",
+        "height": 1695,
+        "previewWidth": 480,
+        "ja": "練習メニュー",
+        "zh-tw": "專項練習"
+      }
     ],
     "platform": "iPhone",
     "requirement": "iOS 17+",
@@ -130,17 +201,55 @@
         "tagline": "Mahjong lessons and hand analysis",
         "cardPitch": "Compare the tiles each discard leaves open. Then work through 34 lessons on how to read a hand.",
         "description": "Study tile efficiency, defense and discard choices with 34 lessons, practice questions and a hand analyzer.",
-        "highlights": ["7 units, 34 lessons", "Daily practice & review", "Hand analyzer"],
-        "screenshotNote": "Screenshots show the Simplified Chinese interface."
+        "highlights": [
+          "7 units, 34 lessons",
+          "Daily practice & review",
+          "Hand analyzer"
+        ]
       },
       "zh": {
         "name": "牌感",
         "categoryLabel": "麻将学习",
-        "storefront": { "url": "https://apps.apple.com/us/app/tilesense-learn-mahjong/id6830058870", "label": "在美区 App Store 下载", "shortLabel": "美区下载" },
+        "storefront": {
+          "url": "https://apps.apple.com/us/app/tilesense-learn-mahjong/id6830058870",
+          "label": "在美区 App Store 下载",
+          "shortLabel": "美区下载"
+        },
         "tagline": "麻将入门与手牌分析",
         "cardPitch": "摆出一手牌，比较每种弃牌的进张。跟着 34 节课，练习判断下一步。",
         "description": "34 节课程，配合图解、练习题和手牌分析器，学习牌效、防守和弃牌判断。",
-        "highlights": ["7 个单元，34 节课", "每日练习与错题复习", "手牌分析器"]
+        "highlights": [
+          "7 个单元，34 节课",
+          "每日练习与错题复习",
+          "手牌分析器"
+        ]
+      },
+      "ja": {
+        "name": "牌感",
+        "tagline": "麻雀を覚える。切る理由がわかる。",
+        "description": "牌の読み方から押し引きまで。実際の手牌を見ながら、自分の言葉で一打を説明できるように。",
+        "highlights": [
+          "別の手牌でも試してみよう",
+          "牌感で何切る・待ち・シャンテン数を練習。オフラインで学べて、進捗は端末内に保存。完全版は買い切りです。"
+        ],
+        "storefront": {
+          "url": "https://apps.apple.com/jp/app/id6830058870",
+          "label": "App Storeで見る"
+        }
+      },
+      "zh-tw": {
+        "name": "牌感",
+        "tagline": "學會麻將，也學會為什麼這樣打",
+        "description": "從認牌到攻守判斷，跟著真實牌例，學會解釋自己的每一次選擇。",
+        "highlights": [
+          "換一手牌，試試自己的判斷",
+          "在牌感裡練習何切、聽牌和向聽數。離線學習，進度儲存在本機，完整版一次買斷。"
+        ],
+        "storefront": {
+          "url": "https://apps.apple.com/tw/app/id6830058870",
+          "label": "在 App Store 下載"
+        },
+        "screenshotNote": "畫面取自 1.6 教材預覽。商店版本的台麻頁面可能不同。"
       }
     }
   },

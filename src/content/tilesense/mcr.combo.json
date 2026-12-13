@@ -1,0 +1,65 @@
+{
+  "id": "mcr.combo",
+  "slug": "combination",
+  "diagram": "123m 456m 789p 123s 66p",
+  "updated": "2026-12-13",
+  "related": [
+    "minimum",
+    "patterns",
+    "knitted"
+  ],
+  "copy": {
+    "zh": {
+      "title": "国标如何避免重复计番？",
+      "lead": "先识别完整番种，去掉必然包含、不能重复计入的小番，再相加。",
+      "walkthrough": "图中万子一二三、四五六和筒子七八九只用了两门。用条子一二三替换第一组来观察，就能看到条一二三、万四五六、筒七八九组成花龙 8 番。",
+      "pitfall": "花龙必须跨三门。已经计入平和时，不能再单加无字。",
+      "question": "若一手只有不求人和可兼计的平和两项，能另加门前清和自摸到八番吗？",
+      "answer": "不能。不求人 4 番已经包含门前清与自摸，加平和 2 番仅 6 番。还需至少两番独立的可计项。",
+      "principles": [
+        "国标核心规则：不重复原则——计了大番，不再重复计它必然包含的小番。",
+        "例子：不求人（4 番）替代门前清（2）+ 自摸（1）；平和（2）包含无字（1）。"
+      ],
+      "notes": {}
+    },
+    "ja": {
+      "title": "中国公式で役の重複を避けるには？",
+      "lead": "先に役を特定し、上位の役に必ず含まれる下位の役を除いて合計します。",
+      "walkthrough": "萬子123・456と筒子789だけでは2色。最初の順子の代わりに図の索子123を使えば、索子123・萬子456・筒子789の花龍8点です。",
+      "pitfall": "花龍には3色が必要です。平和に無字を重ねることもできません。",
+      "question": "不求人と平和だけの手に門前清と自摸を足して8点にできる？",
+      "answer": "できません。不求人4点が門前清と自摸を含み、平和2点を足して6点。別に複合できる2点以上が必要です。",
+      "principles": [
+        "国標の鉄則：不重複の原則。上位役に含まれる下位役は重複加算しません。",
+        "例：不求人(4番)は門前清(2)＋自摸(1)を含み、平和(2)は無字(1)を含みます。"
+      ],
+      "notes": {}
+    },
+    "en": {
+      "title": "How do you avoid double counting fan?",
+      "lead": "Identify complete patterns before eliminating lesser ones that the larger pattern necessarily includes.",
+      "walkthrough": "The first two character runs and 789 dots use two suits. Instead select 123 bamboo, 456 characters and 789 dots from the diagram. They form a Mixed Straight worth eight fan.",
+      "pitfall": "Mixed Straight needs three suits. All Chows also excludes adding No Honors separately.",
+      "question": "With only Fully Concealed Hand and All Chows, can you add Concealed Hand and Self-Draw to reach eight?",
+      "answer": "No. Fully Concealed Hand already includes both. Its four plus two for All Chows gives six. Find at least two more compatible fan.",
+      "principles": [
+        "Key MCR rule: non-repetition — higher fans absorb smaller implied fans.",
+        "Example: Fully Concealed (4) replaces Concealed (2) + Self-Drawn (1)."
+      ],
+      "notes": {}
+    },
+    "zh-tw": {
+      "title": "國標如何避免重複計番？",
+      "lead": "先識別完整番種，去掉必然包含、不能重複計入的小番，再相加。",
+      "walkthrough": "圖中萬子一二三、四五六和筒子七八九隻用了兩門。用條子一二三替換第一組來觀察，就能看到條一二三、萬四五六、筒七八九組成花龍 8 番。",
+      "pitfall": "花龍必須跨三門。已經計入平和時，不能再單加無字。",
+      "question": "若一手只有不求人和可兼計的平和兩項，能另加門清和自摸到八番嗎？",
+      "answer": "不能。不求人 4 番已經包含門清與自摸，加平和 2 番僅 6 番。還需至少兩番獨立的可計項。",
+      "principles": [
+        "國標核心規則：不重複原則——計了大番，不再重複計它必然包含的小番。",
+        "例子：不求人（4 番）替代門清（2）+ 自摸（1）；平和（2）包含無字（1）。"
+      ],
+      "notes": {}
+    }
+  }
+}

@@ -1,0 +1,50 @@
+---
+import Layout from '../../../../../../layouts/Layout.astro';
+import Games from '../../../../../../components/tilesense/Games.astro';
+import Reader from '../../../../../../components/tilesense/Reader.astro';
+import Catalog from '../../../../../../components/tilesense/Catalog.astro';
+import { apps } from '../../../../../../lib/apps';
+import { pageUrl,pagePath } from '../../../../../../lib/urls';
+import { languageInfo } from '../../../../../../data/site';
+import { games,languages,words,host,routes,path,ruleIntro,type Language,type Game,type Lesson } from '../../../../../../lib/tilesense';
+import '../../../../../../styles/tilesense.css';
+
+export function getStaticPaths() {
+  return languages.flatMap(lang => games.flatMap(game => [undefined,...routes[game]].map(lesson => ({
+    params:{ prefix:lang==='en'?undefined:lang, game, lesson:lesson?.slug },
+    props:{lang,game,lesson}
+  }))));
+}
+interface Props {lang:Language;game:Game;lesson?:Lesson}
+const {lang,game,lesson}=Astro.props;
+const t=words[lang];
+const app=apps.find(a=>a.slug==='tilesense')!;
+const brand=app.locales[lang]!.name;
+const title=(lesson?lesson.copy[lang].title+' · '+t[game]:t[game]+' · '+routes[game].length+' '+t.lessons)+' | '+brand;
+const description=lesson?.copy[lang].lead ?? ruleIntro(lang,game);
+const canonicalPath=path(lang,game,lesson);
+const alternateLinks=languages.map(locale=>({locale,href:path(locale,game,lesson)}));
+const url=host+canonicalPath;
+const image='/images/tilesense/cards/'+game+'-'+(lesson?.slug??'index')+'.png';
+const courseUrl=host+path(lang,game);
+const provider={'@type':'Organization',name:brand,url:host+pagePath(lang,'tilesense')};
+const crumbs=[[brand,provider.url],[t[game],courseUrl],...(lesson?[[lesson.names[lang],url]]:[])];
+const structuredData=[
+  {'@context':'https://schema.org','@type':'BreadcrumbList',itemListElement:crumbs.map(([name,item],i)=>({'@type':'ListItem',position:i+1,name,item}))},
+  {'@context':'https://schema.org',url,description,image:host+image,inLanguage:languageInfo[lang].tag,isAccessibleForFree:true,
+    ...(lesson?{'@type':'LearningResource',name:lesson.copy[lang].title,dateModified:lesson.updated,learningResourceType:'Lesson',author:provider,
+      isPartOf:{'@type':'Course',name:t[game],url:courseUrl}}:
+      {'@type':'Course',name:t[game],provider,hasPart:routes[game].map(l=>({'@type':'LearningResource',name:l.copy[lang].title,url:host+path(lang,game,l)}))})}
+];
+---
+<Layout locale={lang} slug="tilesense" {title} {description} {image} {canonicalPath} {alternateLinks} {structuredData} appBrand={{name:brand,href:pageUrl(lang,'tilesense'),icon:app.icon}}>
+  <div class="ts container" data-course={game}>
+    <div class="ts-toolbar">
+      <nav class="ts-crumb" aria-label={t.catalog}>
+        {crumbs.map(([name,item],i)=>i===crumbs.length-1?lesson?<span aria-current="page">{name}</span>:<h1 aria-current="page">{name} · {t.catalog}</h1>:<a href={pageUrl(lang,'tilesense')+item.slice(provider.url.length)}>{name}</a>)}
+      </nav>
+      <Games {lang} selected={game} current={lesson}/>
+    </div>
+    {lesson?<Reader {app} {game} {lang} {lesson}/>:<Catalog {app} {game} {lang}/>}
+  </div>
+</Layout>

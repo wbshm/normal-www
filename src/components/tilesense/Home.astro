@@ -1,0 +1,43 @@
+---
+import { type App } from '../../lib/apps';
+import { link, routes, heroHand, words, type Language } from '../../lib/tilesense';
+import { pageUrl } from '../../lib/urls';
+import ScreenshotGallery from '../ScreenshotGallery.astro';
+import AppPageNav from '../AppPageNav.astro';
+import Board from './Board.astro';
+import Games from './Games.astro';
+import Catalog from './Catalog.astro';
+import Store from './Store.astro';
+import '../../styles/tilesense.css';
+interface Props {app:App;locale:Language}
+const {app,locale:lang}=Astro.props;
+const t=words[lang];
+const lessons=routes.riichi;
+---
+<div class="ts container">
+  <section class="ts-hero">
+    <p class="ts-kicker"><span class="ts-mark">✦</span> {t.riichi} · 34 {t.lessons}</p>
+    <h1>{t.hero.split(/(?<=[，。])/).map(part=><span>{part}</span>)}</h1>
+    <p class="ts-sub">{t.pitch}</p>
+    <Board {lang} game="riichi" hand={heroHand} mode="partials" hero/>
+    <div class="ts-actions">
+      <a data-start class="ts-btn ts-primary" href={link(lang,'riichi',lessons[0])}>{t.new} <span aria-hidden="true">→</span></a>
+      <a data-start class="ts-btn" href={link(lang,'riichi',lessons[7])}>{t.experienced}</a>
+    </div>
+    <a class="ts-underline" href="#courses">{t.catalog} ↓</a>
+  </section>
+  <section class="ts-section ts-library" id="courses">
+    <div class="ts-toolbar">
+      <h2>{t.how}</h2>
+      <Games {lang} selected="riichi"/>
+    </div>
+    <Catalog {app} {lang} game="riichi" home/>
+  </section>
+  <section class="ts-section ts-app" id="app">
+    <div class="product-story prose"><slot /></div>
+    <Store {app} {lang}/>
+  </section>
+  <ScreenshotGallery {app} locale={lang}/>
+  <a class="ts-underline" href={pageUrl(lang,'tilesense','support')}>{t.art} ↗</a>
+  <AppPageNav slug="tilesense" locale={lang} current="overview"/>
+</div>

@@ -1,0 +1,60 @@
+---
+import {level,link,numbered,routes,ruleIntro,words,tileName,tileGroups,type Game,type Language,type Lesson} from '../../lib/tilesense';
+import {pageUrl} from '../../lib/urls';
+import type {App} from '../../lib/apps';
+import Board from './Board.astro';
+import Quiz from './Quiz.astro';
+import Store from './Store.astro';
+import Directory from './Directory.astro';
+interface Props {app:App;game:Game;lang:Language;lesson:Lesson;mode?:'home'|'catalog'|'lesson'}
+const {app,game,lang,lesson:l,mode='lesson'}=Astro.props;
+const Heading=mode==='lesson'?'h1':'h2';
+const t=words[lang], c=l.copy[lang], lessons=routes[game];
+const next=lessons[l.number], prev=lessons[l.number-2];
+const related=l.related.map(slug=>lessons.find(s=>s.slug===slug)).filter((s):s is Lesson=>!!s);
+const comparison=l.slug==='partials';
+const hand=tileGroups(l.diagram).flat();
+const short=hand.length<(game==='taiwan'?16:13) && !['defense','push'].includes(l.unit);
+const reference=game==='riichi'?'https://saikouisen.com/wordpress/wp-content/uploads/fe9d1f2e3f4994352345f3eb5245e586.pdf':game==='mcr'?'https://mahjong-europe.org/portal/images/docs/mcr_EN.pdf':undefined;
+---
+<div class="ts-book ts-reader" data-mode={mode} data-lesson={l.id}>
+  <Directory {lang} {game} current={l}/>
+  <article class="ts-body">
+    <div class="ts-lesson-meta">
+      <p class="ts-kicker">{t[l.unit]}　/　{numbered(l.number)} · {level(lang,l.unit)}</p>
+      <small class:list={['ts-label',{free:l.free}]} title={t.freeWeb}>{l.free?t.free:t.paid}</small>
+    </div>
+    <Heading class="ts-lesson-title" tabindex="-1">{c.title}</Heading>
+    <p class="ts-lead">{c.lead}</p>
+    <Board {game} {lang} hand={l.diagram} mode={l.slug} topic={l.id}/>
+    {short&&<p class="ts-muted">{t.short}</p>}
+    <h2>{t.focus}</h2>
+    <ol class="ts-steps">{[...c.principles,c.walkthrough].map(s=><li>{s}</li>)}</ol>
+    {comparison&&<table class="ts-compare"><caption>{t.same}</caption>
+      <thead><tr>{[t.cut,t.distance,t.count,t.left].map(v=><th scope="col">{v}</th>)}</tr></thead>
+      <tbody>{[['1p','5p 8p 2s 5s','16'],['6p','3p 2s 5s','12']].map(([cut,draws,count])=>
+        <tr><th scope="row">{tileName(cut,lang)}</th><td>1</td><td>{draws.split(' ').map(code=>tileName(code,lang)).join(lang==='en'?', ':'、')}</td><td>{count}</td></tr>)}</tbody>
+    </table>}
+    <div class="ts-caution"><strong>{t.trap}</strong><p>{c.pitfall}</p></div>
+    {c.notes[game]&&<section><h2>{t.ruleTip}</h2><p>{c.notes[game]}</p></section>}
+    <Quiz {game} {lang} lesson={l}/>
+    <footer class="ts-byline">
+      <p>{t.author} · {t.updated} <time datetime={l.updated}>{l.updated}</time></p>
+      <p>{reference?<a href={reference} rel="external">{t.reference} ↗</a>:<strong>{t.reference}</strong>} · {ruleIntro(lang,game)}</p>
+      {game==='taiwan'&&<p>{t.twVersion}</p>}
+      <a href={pageUrl(lang,'tilesense','support')}>{t.art}</a>
+    </footer>
+    <h2>{t.related}</h2>
+    <ul class="ts-links">{related.map(s=><li><a href={link(lang,game,s)}>{s.copy[lang].title} →</a></li>)}</ul>
+    <nav class="ts-pager" aria-label={t.more}>
+      {prev&&<a rel="prev" href={link(lang,game,prev)}><small>← {t.previous}</small>{prev.names[lang]}</a>}
+      <a data-end={!next ? "" : undefined} rel={next?'next':undefined} href={link(lang,game,next)}><small>{next?t.next:t.more} →</small>{next?next.names[lang]:t.catalog}</a>
+    </nav>
+    <div class="ts-practice">
+      <h2>{t.practice}</h2><p>{t.practiceInfo}</p>
+      <p class="ts-muted">{t.freeWeb}</p>
+      <p>{t[game]} · {l.names[lang]} · {l.free?t.free:t.paid}</p>
+      <Store {app} {lang} campaign/>
+    </div>
+  </article>
+</div>

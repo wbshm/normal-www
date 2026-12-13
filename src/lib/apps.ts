@@ -19,7 +19,7 @@ const translation = z.object({
   screenshotNote: z.string().optional(),
 });
 const localAsset = z.string().regex(/^\/images\/[^?#]+$/, 'Use a local /images/ asset path');
-const localizedAsset = z.union([localAsset, z.object({ en: localAsset, zh: localAsset.optional(), de: localAsset.optional() })]);
+const localizedAsset = z.union([localAsset, z.object({ en: localAsset, zh: localAsset.optional(), de: localAsset.optional(), ja: localAsset.optional(), 'zh-tw': localAsset.optional() })]);
 const appSchema = z.object({
   slug: z.string().regex(/^[a-z0-9]+(?:-[a-z0-9]+)*$/),
   category: z.enum(['game', 'tool']),
@@ -34,7 +34,7 @@ const appSchema = z.object({
     excerpt: z.object({ src: localizedAsset, width: z.number().int().positive(), height: z.number().int().positive() }).optional(),
     en: z.string(),
     zh: z.string(),
-    de: z.string().optional(),
+    de: z.string().optional(), ja: z.string().optional(), 'zh-tw': z.string().optional(),
     width: z.number().int().positive().default(780),
     height: z.number().int().positive().default(1688),
     previewWidth: z.number().int().positive().optional(),
@@ -44,7 +44,7 @@ const appSchema = z.object({
   platform: z.string().min(1),
   requirement: z.string().min(1),
   accent: z.string().regex(/^#[a-fA-F0-9]{6}$/),
-  locales: z.object({ en: translation, zh: translation, de: translation.optional() }),
+  locales: z.object({ en: translation, zh: translation, de: translation.optional(), ja: translation.optional(), 'zh-tw': translation.optional() }),
 }).refine((app) => app.status !== 'available' || Boolean(app.appStoreUrl), {
   message: 'Available apps require a verified App Store URL.',
   path: ['appStoreUrl'],

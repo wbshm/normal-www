@@ -1,0 +1,69 @@
+{
+  "id": "taiwan.melds",
+  "slug": "melds",
+  "diagram": "123m 789m 456p 222s 34p 66z 4z",
+  "updated": "2026-12-13",
+  "related": [
+    "firstwin",
+    "blocks",
+    "shanten"
+  ],
+  "copy": {
+    "zh": {
+      "title": "十六张为什么要找五组面子？",
+      "lead": "普通型的十七张由五组三张牌和一对眼组成。杠要按一组处理。",
+      "walkthrough": "图中有四个现成面子。发为眼，打北后剩三四筒，需要二筒或五筒补第五组。",
+      "pitfall": "四五六筒里已有一张五筒。算可用张数时不能再算满四张。",
+      "question": "打北后假设没有额外已见牌，二筒和五筒共几张未见？",
+      "answer": "二筒 4 张、五筒 3 张，共 7 张。即使能重排筒子，也不能把同一张进张算两遍。",
+      "principles": [
+        "台湾麻将手牌有 16 张，摸牌后 17 张胡牌。",
+        "胡牌要凑成 5 组面子 + 1 对对子（也叫将），一共 6 块。",
+        "只差最后 1 张就能凑满 6 块胡牌，叫听牌。"
+      ],
+      "notes": {}
+    },
+    "ja": {
+      "title": "台湾麻雀はなぜ5面子が必要？",
+      "lead": "一般形は3枚の組が五つと雀頭で17枚。槓も一組です。",
+      "walkthrough": "図には完成した面子が四つ。發を雀頭に北を切ると三四筒が残り、二・五筒で五組目になります。",
+      "pitfall": "四五六筒に五筒を1枚使っています。",
+      "question": "北を切り、他に見えている牌がなければ二・五筒は計何枚？",
+      "answer": "二筒4枚と五筒3枚で計7枚。筒子を組み替えても同じ有効牌を重ねて数えません。",
+      "principles": [
+        "台湾麻雀は手牌16枚、アガリ時は17枚です。",
+        "アガリ形は 5面子＋1対子（雀頭）の計6ブロックです。",
+        "あと1枚で6ブロックが揃う状態を聴牌（テンパイ）といいます。"
+      ],
+      "notes": {}
+    },
+    "en": {
+      "title": "Why does a Taiwanese hand need five sets?",
+      "lead": "Five sets of three plus a pair occupy 17 slots. Count a kong as one set.",
+      "walkthrough": "Four sets are complete. Keep the green pair and discard North. The 3–4 dots need 2 or 5 dots to finish the fifth set.",
+      "pitfall": "Your 4–5–6 dots already uses a 5 dot.",
+      "question": "After cutting North, how many 2 and 5 dots are unseen if none are exposed?",
+      "answer": "Four 2s plus three 5s give seven. Rearranging the dots cannot create more copies.",
+      "principles": [
+        "Taiwanese mahjong plays 16 tiles, winning on the 17th tile.",
+        "A winning hand needs 5 melds + 1 pair — six blocks total.",
+        "One tile away from all six blocks is called tenpai."
+      ],
+      "notes": {}
+    },
+    "zh-tw": {
+      "title": "十六張為什麼要找五組面子？",
+      "lead": "普通型的十七張由五組三張牌和一對眼組成。槓要按一組處理。",
+      "walkthrough": "圖中有四個現成面子。發為眼，打北後剩三四筒，需要二筒或五筒補第五組。",
+      "pitfall": "四五六筒裡已有一張五筒。算可用張數時不能再算滿四張。",
+      "question": "打北後假設沒有額外已見牌，二筒和五筒共幾張未見？",
+      "answer": "二筒 4 張、五筒 3 張，共 7 張。即使能重排筒子，也不能把同一張進張算兩遍。",
+      "principles": [
+        "台灣麻將手牌有 16 張，摸牌後 17 張胡牌。",
+        "胡牌要湊成 5 組面子 + 1 對對子（也叫將），一共 6 塊。",
+        "只差最後 1 張就能湊滿 6 塊胡牌，叫聽牌。"
+      ],
+      "notes": {}
+    }
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "id": "advanced.shape",
+  "slug": "shape",
+  "diagram": "67m 89p",
+  "updated": "2026-12-13",
+  "related": [
+    "waits",
+    "tradeoff",
+    "ukeire"
+  ],
+  "copy": {
+    "zh": {
+      "title": "两面一定比边张好吗？",
+      "lead": "用剩余可用枚数比较听口。牌感用至少五张未见作为好形的练习标准。",
+      "walkthrough": "六七万最多等八张，八九筒最多等四张。若五万四张都已见、八万又出了两张，前者只剩两张。",
+      "pitfall": "形状名称不随牌河改变，可用张数却一直变化。",
+      "question": "七筒已见一张。此时哪个局部听口还剩更多？",
+      "answer": "边张还剩三张七筒，多于两面的两张八万。两个听口都低于练习的五张门槛。",
+      "principles": [
+        "一向听时，摸到不同的进张，听的形也不一样。",
+        "能听成好形的进张越多越好。进张一样多时，比这个。"
+      ],
+      "notes": {
+        "mcr": "若仅靠边张一番达到八番，改变听口后先重算。",
+        "taiwan": "若桌规给独听加台，先确认是否只有一种结构听口。"
+      }
+    },
+    "ja": {
+      "title": "両面はいつも辺張より有利？",
+      "lead": "見えていない枚数を比べます。牌感の練習では残り5枚以上を良形の目安とします。",
+      "walkthrough": "六七萬は最大8枚、八九筒は最大4枚。五萬4枚と八萬2枚が見えれば両面は残り2枚です。",
+      "pitfall": "形の名前は変わらなくても残り枚数は変わります。",
+      "question": "七筒が1枚見えていると、どちらが広いですか？",
+      "answer": "辺張は七筒3枚で、両面の八萬2枚より多く残ります。両方とも練習の5枚基準を下回ります。",
+      "principles": [
+        "イーシャンテンでは、引く有効牌によってテンパイの形が変わります。",
+        "好形になる有効牌が多いほど良い。有効牌の数が同じなら、ここを比べます。"
+      ],
+      "notes": {
+        "mcr": "辺張で8点になるなら、待ちを変えた後に数え直します。",
+        "taiwan": "独聴に台が付く卓なら形の待ちが1種類か確認します。"
+      }
+    },
+    "en": {
+      "title": "Is a two-sided wait always better?",
+      "lead": "Count unseen copies. TileSense uses five or more as a training benchmark for a strong wait.",
+      "walkthrough": "The 6–7 characters start with eight potential draws. The 8–9 dots have four. Expose all four 5 characters and two 8 characters and just two draws remain on the first side.",
+      "pitfall": "The shape keeps its name while its remaining count changes.",
+      "question": "If one 7 dot is also visible, which wait is wider now?",
+      "answer": "The edge has three 7 dots left against two 8 characters. Both fall below the five-copy benchmark.",
+      "principles": [
+        "At 1-shanten, different effective tiles leave you with different waits.",
+        "The more effective tiles lead to a good shape, the better. When totals tie, compare this."
+      ],
+      "notes": {
+        "mcr": "If Edge Wait supplies the eighth fan, widening it can remove the qualifying point.",
+        "taiwan": "For tables awarding a single wait, check whether only one type completes the shape."
+      }
+    },
+    "zh-tw": {
+      "title": "兩面一定比邊張好嗎？",
+      "lead": "用剩餘可用枚數比較聽牌張。牌感用至少五張未見作為好形的練習標準。",
+      "walkthrough": "六七萬最多等八張，八九筒最多等四張。若五萬四張都已見、八萬又出了兩張，前者只剩兩張。",
+      "pitfall": "形狀名稱不隨牌河改變，可用張數卻一直變化。",
+      "question": "七筒已見一張。此時哪個局部聽牌張還剩更多？",
+      "answer": "邊張還剩三張七筒，多於兩面的兩張八萬。兩個聽牌張都低於練習的五張門檻。",
+      "principles": [
+        "一向聽時，摸到不同的進張，聽的形也不一樣。",
+        "能聽成好形的進張越多越好。進張一樣多時，比這個。"
+      ],
+      "notes": {
+        "mcr": "若僅靠邊張一番達到八番，改變聽牌張後先重算。",
+        "taiwan": "若桌規給獨聽加台，先確認是否只有一種結構聽牌張。"
+      }
+    }
+  }
+}

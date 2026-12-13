@@ -1,0 +1,77 @@
+{
+  "id": "taiwan.flow",
+  "slug": "flow",
+  "diagram": "123m 789m 345p 678s 34s 55z",
+  "updated": "2026-12-13",
+  "related": [
+    "firstwin",
+    "calls",
+    "melds"
+  ],
+  "copy": {
+    "zh": {
+      "title": "十六张麻将摸到花怎么补？",
+      "lead": "先把花牌移出手牌，按桌规从牌尾补牌。补到花就继续补，直到拿到一般牌。",
+      "walkthrough": "图中是闲家补花后的十六张。轮到自己摸到春，亮出后仍有十六张；补到北风才有十七张可用。",
+      "pitfall": "花牌单独放，不要算进五组面子，也不要每次补花都打一张。",
+      "question": "补第一张花时又摸到梅，再补到二万，最后应打几张？",
+      "answer": "若没有胡牌，只打一张。两朵花都放在外面，手里从十六张增加到十七张，再回到十六张。",
+      "principles": [
+        "台湾麻将由 4 个人围坐一桌，采 16 张制。",
+        "开局时，闲家先拿 16 张牌（庄家 17 张）。",
+        "轮到你时，先摸一张成 17 张，再打出一张。",
+        "大家按逆时针轮流摸打。你打完，换右手边的下家。",
+        "摸到春夏秋冬梅兰竹菊等花牌时，要亮出来补花。"
+      ],
+      "notes": {}
+    },
+    "ja": {
+      "title": "台湾麻雀で花牌を引いたら？",
+      "lead": "花牌を横に出し、卓の取り決めに従い山の末尾から補充します。また花なら繰り返します。",
+      "walkthrough": "図は子の16枚。春を引いて出せば16枚のまま。補充で北を引いて17枚です。",
+      "pitfall": "花を面子に含めたり、補充のたびに切ったりしません。",
+      "question": "補充で梅、次に二萬を引いたら何枚切りますか？",
+      "answer": "アガらなければ1枚だけです。花2枚を横に出して16枚から17枚、打牌で16枚に戻します。",
+      "principles": [
+        "台湾16枚麻雀は 4人 で卓を囲んで遊びます。",
+        "開局時、子は 16枚 の牌を取ります（親は17枚）。",
+        "自分の番では1枚 ツモ して17枚にし、1枚 捨て ます。",
+        "反時計回りに順番が回ります。あなたの次は右隣の 下家 です。",
+        "花牌を引いたら場に出して、1枚補充（補花）します。"
+      ],
+      "notes": {}
+    },
+    "en": {
+      "title": "How do you replace a flower in Taiwanese mahjong?",
+      "lead": "Expose the flower and draw from the replacement end according to the table rules. Repeat if another flower appears.",
+      "walkthrough": "These are a non-dealer’s 16 playable tiles. Drawing and exposing Spring leaves 16. Replacing it with North gives 17.",
+      "pitfall": "Flowers are separate from sets. You do not discard for every replacement.",
+      "question": "Your replacement is Plum, followed by 2 characters. How many tiles do you discard?",
+      "answer": "One unless you win. Two flowers stay aside. The live hand goes from 16 to 17 and back to 16.",
+      "principles": [
+        "Taiwanese 16-tile mahjong is played by 4 players around a table.",
+        "At the start, non-dealers take 16 tiles (dealer takes 17).",
+        "On your turn, draw a 17th tile, then discard one.",
+        "Turns go counter-clockwise. Next after you is the player on your right.",
+        "When you draw a flower tile, set it aside and draw a replacement."
+      ],
+      "notes": {}
+    },
+    "zh-tw": {
+      "title": "十六張麻將摸到花怎麼補？",
+      "lead": "先把花牌移出手牌，按桌規從牌尾補牌。補到花就繼續補，直到拿到一般牌。",
+      "walkthrough": "圖中是閒家補花後的十六張。輪到自己摸到春，亮出後仍有十六張；補到北風才有十七張可用。",
+      "pitfall": "花牌單獨放，不要算進五組面子，也不要每次補花都打一張。",
+      "question": "補第一張花時又摸到梅，再補到二萬，最後應打幾張？",
+      "answer": "若沒有胡牌，只打一張。兩朵花都放在外面，手裡從十六張增加到十七張，再回到十六張。",
+      "principles": [
+        "台灣麻將由 4 個人圍坐一桌，採 16 張制。",
+        "開局時，閒家先拿 16 張牌（莊家 17 張）。",
+        "輪到你時，先摸一張成 17 張，再打出一張。",
+        "大家按逆時針輪流摸打。你打完，換右手邊的下家。",
+        "摸到春夏秋冬梅蘭竹菊等花牌時，要亮出來補花。"
+      ],
+      "notes": {}
+    }
+  }
+}

@@ -1,0 +1,13 @@
+---
+import { tileGroups,tileName,type Language,type Game } from '../../lib/tilesense';
+import { withBase } from '../../lib/urls';
+interface Props { lang:Language; game:Game; hand:string }
+const {lang,game,hand}=Astro.props;
+const groups=tileGroups(hand);
+const names=groups.map(g=>g.map(c=>tileName(c,lang)).join(lang==='en'?', ':'、')).join(' / ');
+---
+<span class="ts-hand" role="img" aria-label={names} data-hand={hand}>
+  {groups.map(group=><span class="ts-group">
+    {group.map(code=><span class="ts-tile" data-code={code}><img width="45" height="60" src={withBase('/images/tilesense/tiles/'+game+'/'+code+'.svg')} alt={tileName(code,lang)} /></span>)}
+  </span>)}
+</span>

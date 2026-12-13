@@ -1,0 +1,81 @@
+{
+  "id": "push.factors",
+  "slug": "factors",
+  "diagram": "34m 88p 5s 1z",
+  "updated": "2026-12-13",
+  "related": [
+    "expected-value",
+    "distance",
+    "safe"
+  ],
+  "copy": {
+    "zh": {
+      "title": "进攻还是防守，先看什么？",
+      "lead": "同时检查离听牌的距离、预计价值和下一张要打的牌。",
+      "walkthrough": "假设打五条能留三四万两面听，东则可用来防守。若五条风险高，先比较和牌收益与点炮损失。",
+      "pitfall": "听牌是进攻的理由之一，不能抹去危险牌的代价。",
+      "question": "若手牌改为两向听、价值偏低，五条危险度不变，该怎样调整？",
+      "answer": "倾向保留危险的五条，先打风险较低的东。还要多次改进，承担相同风险换来的机会更小。",
+      "principles": [
+        "对手快胡时，你要选：继续进攻，还是弃胡。",
+        "看三件事：你离胡多远、胡了值多少、要打的牌有多危险。",
+        "离胡越近、胡了越值钱，越该攻；要打的牌越危险，越该守。"
+      ],
+      "notes": {
+        "mcr": "若打五条后不足八番，先降低对这次进听的估值，检查能否换听增番。",
+        "taiwan": "十六张要确认第五组也有着落。若需要多补一组，原本的听牌估计就偏乐观。"
+      }
+    },
+    "ja": {
+      "title": "押し引きで最初に見るものは？",
+      "lead": "テンパイまでの距離、手の価値、今切る牌の危険度を同時に見ます。",
+      "walkthrough": "五索を切れば三四萬の両面テンパイ、東で降りられるとします。五索が危険なら収入と放銃時の損失を比較します。",
+      "pitfall": "テンパイしても危険牌の代償は残ります。",
+      "question": "安い2シャンテンで五索の危険度が同じなら？",
+      "answer": "危険な五索を持ち、比較的安全な東を先に切る方向です。同じ危険を負ってもアガリまで遠いためです。",
+      "principles": [
+        "相手が和了りそうなとき、攻め続けるか オリる かを選びます。",
+        "見るのは3つ：自分が和了にどれだけ近いか、和了の価値、切る牌の危険度。",
+        "和了に近く高い手ほど押し、切る牌が危険なほど引きます。"
+      ],
+      "notes": {
+        "mcr": "五索切り後に8点未満ならテンパイの価値を下げ、待ち替えを検討します。",
+        "taiwan": "16枚では五組目も確認します。あと一組必要ならテンパイの見積もりを修正します。"
+      }
+    },
+    "en": {
+      "title": "What determines a push or fold?",
+      "lead": "Weigh distance to ready, hand value and the next discard’s danger together.",
+      "walkthrough": "Suppose cutting 5 bamboo leaves an open 3–4 character wait. East is your escape. Compare the potential gain with the cost of dealing in on 5.",
+      "pitfall": "Reaching tenpai does not erase the cost of a risky discard.",
+      "question": "What if you have a cheap two-shanten hand with the same danger on 5 bamboo?",
+      "answer": "Lean toward keeping the dangerous tile and cutting the safer East. The same risk buys a much smaller chance to finish.",
+      "principles": [
+        "When an opponent is close, you choose: keep attacking, or fold.",
+        "Weigh three things: how close you are, how much a win is worth, and how dangerous your discard is.",
+        "The closer you are and the more it's worth, the more you push. The more dangerous the discard, the more you fold."
+      ],
+      "notes": {
+        "mcr": "If cutting 5 bamboo leaves fewer than eight fan, discount this ready shape and look for a scoring change.",
+        "taiwan": "Account for the fifth Taiwanese set. Missing a full block can turn an apparent ready hand into a distant one."
+      }
+    },
+    "zh-tw": {
+      "title": "進攻還是防守，先看什麼？",
+      "lead": "同時檢查離聽牌的距離、預計價值和下一張要打的牌。",
+      "walkthrough": "假設打五條能留三四萬兩面聽，東則可用來防守。若五條風險高，先比較和牌收益與放槍損失。",
+      "pitfall": "聽牌是進攻的理由之一，不能抹去危險牌的代價。",
+      "question": "若手牌改為兩向聽、價值偏低，五條危險度不變，該怎樣調整？",
+      "answer": "傾向保留危險的五條，先打風險較低的東。還要多次改進，承擔相同風險換來的機會更小。",
+      "principles": [
+        "對手快胡時，你要選：繼續進攻，還是棄胡。",
+        "看三件事：你離胡多遠、胡了值多少、要打的牌有多危險。",
+        "離胡越近、胡了越值錢，越該攻；要打的牌越危險，越該守。"
+      ],
+      "notes": {
+        "mcr": "若打五條後不足八番，先降低對這次進聽的估值，檢查能否換聽增番。",
+        "taiwan": "十六張要確認第五組也有著落。若需要多補一組，原本的聽牌估計就偏樂觀。"
+      }
+    }
+  }
+}

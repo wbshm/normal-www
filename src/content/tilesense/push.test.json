@@ -1,0 +1,73 @@
+{
+  "id": "push.test",
+  "slug": "push-review",
+  "diagram": "45m 7s 2z",
+  "updated": "2026-12-13",
+  "related": [
+    "expected-value",
+    "wall",
+    "distance"
+  ],
+  "copy": {
+    "zh": {
+      "title": "攻守测验，最后一巡怎么比较风险？",
+      "lead": "先给防守设定基准，再检查余下摸牌机会和进攻收益。",
+      "walkthrough": "打七条能留四五万两面。假设最后一次机会有 10% 得 5000 分、8% 失 8000 分，其他按零算。打南防守按零算。",
+      "pitfall": "即使是两面，终盘也不能直接沿用早巡概率。",
+      "question": "进攻的期望是多少？若获益概率变成 15%，结论会变吗？",
+      "answer": "500 − 640 = −140，先防守。改为 750 − 640 = 110，才倾向进攻。两个场景的差别在机会。 ",
+      "principles": [
+        "简化模型假定其余结果为零。先把两种可能的分值分别乘以概率，再相减。"
+      ],
+      "notes": {
+        "mcr": "对三万和六万分别数番。若只有一边满八番，题设中的得分概率需要重新估计。",
+        "taiwan": "若一边可加独听台，先核实桌规。题中两面不能直接套用独听加分。"
+      }
+    },
+    "ja": {
+      "title": "押し引きテスト、最終巡のリスクは？",
+      "lead": "守備の基準を決め、残りツモと押す利益を確かめます。",
+      "walkthrough": "七索を切れば四五萬の両面。最後の機会に10%で5000点、8%で8000点の損失、他は0。南で降りる場合も0とします。",
+      "pitfall": "両面でも序盤の確率を終盤に使い回せません。",
+      "question": "押す期待値は？得点確率が15%なら結論は変わる？",
+      "answer": "500−640＝−140で降り。750−640＝110なら押しが優勢です。機会の違いで変わります。",
+      "principles": [
+        "他の結果は0と仮定し、得点と失点をそれぞれの確率で重み付けして差を取ります。"
+      ],
+      "notes": {
+        "mcr": "三萬と六萬を別々に計算し、片方だけ8点なら得点確率を見直します。",
+        "taiwan": "独聴の加算条件を確認します。図の両面にそのまま加算しません。"
+      }
+    },
+    "en": {
+      "title": "Last-turn check: push or fold?",
+      "lead": "Set a defensive baseline. Check the remaining chances before valuing the attack.",
+      "walkthrough": "Discard 7 bamboo for the 4–5 character wait. Assume a 10% chance of gaining 5,000 and 8% of losing 8,000, otherwise zero. Folding on South is zero here.",
+      "pitfall": "A wide wait late in the hand may have fewer opportunities than it did early.",
+      "question": "What is the expected gain? What changes at a 15% chance of scoring?",
+      "answer": "500 − 640 = −140 favors folding. At 15%, 750 − 640 = 110 favors pushing. The changed input is opportunity.",
+      "principles": [
+        "Assume all other outcomes score zero. Weight gains and losses separately before subtracting."
+      ],
+      "notes": {
+        "mcr": "Score 3 and 6 characters separately. If only one clears eight fan, revise the assumed scoring probability.",
+        "taiwan": "Check local single-wait awards. Do not add one automatically to the two-ended wait here."
+      }
+    },
+    "zh-tw": {
+      "title": "攻守測驗，最後一巡怎麼比較風險？",
+      "lead": "先給防守設定基準，再檢查余下摸牌機會和進攻收益。",
+      "walkthrough": "打七條能留四五萬兩面。假設最後一次機會有 10% 得 5000 分、8% 失 8000 分，其他按零算。打南防守按零算。",
+      "pitfall": "即使是兩面，終盤也不能直接沿用早巡概率。",
+      "question": "進攻的期望是多少？若獲益概率變成 15%，結論會變嗎？",
+      "answer": "500 − 640 = −140，先防守。改為 750 − 640 = 110，才傾向進攻。兩個場景的差別在機會。 ",
+      "principles": [
+        "簡化模型假定其餘結果為零。先把兩種可能的分值分別乘以概率，再相減。"
+      ],
+      "notes": {
+        "mcr": "對三萬和六萬分別數番。若只有一邊滿八番，題設中的得分概率需要重新估計。",
+        "taiwan": "若一邊可加獨聽台，先覈實桌規。題中兩面不能直接套用獨聽加分。"
+      }
+    }
+  }
+}

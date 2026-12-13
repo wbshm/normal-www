@@ -43,12 +43,16 @@ const app = apps.find((entry) => entry.slug === slug);
 const brandMark = app?.smallIcon ?? brand.icon;
 const home = pageUrl(homeLocale);
 const support = app ? pageUrl(productLocaleFor(locale), app.slug, 'support') : '#studio-support';
-const canonical = new URL(canonicalPath ? withBase(canonicalPath) : pageUrl(locale, slug, kind), site.url).href;
+// TileSense is also served on GitHub Pages for links embedded in older app versions.
+const primary = (href: string) => slug === 'tilesense'
+  ? new URL(href.slice(withBase('/').length - 1), 'https://wangrq.cn').href
+  : new URL(href, site.url).href;
+const canonical = primary(canonicalPath ? withBase(canonicalPath) : pageUrl(locale, slug, kind));
 const resolvedAlternates = alternateLinks
   ? alternateLinks.map((item) => ({ locale: item.locale, href: withBase(item.href) }))
   : availableLocales.map((language) => ({ locale: language, href: pageUrl(language, slug, kind) }));
 const defaultAlternate = resolvedAlternates.find((item) => item.locale === 'en') ?? resolvedAlternates[0];
-const imageUrl = new URL(withBase(image), site.url).href;
+const imageUrl = primary(withBase(image));
 const email = `mailto:${site.email}?subject=${encodeURIComponent(slug ? `${slug} support` : `Hello ${site.name}`)}`;
 const copyright = `© ${new Date().getUTCFullYear()} ${appBrand?.name ?? t.rights}`;
 const resolvedAppStoreId = appStoreId ?? (slug === 'dayweave' ? '6836203431' : undefined);
@@ -67,8 +71,8 @@ const trackPageView = import.meta.env.PROD && new URL(site.url).hostname === 'wa
     <title>{title}</title>
     {!noindex && <>
       <link rel="canonical" href={canonical} />
-      {resolvedAlternates.map((item) => <link rel="alternate" hreflang={languageInfo[item.locale].tag} href={new URL(item.href, site.url).href} />)}
-      {defaultAlternate && <link rel="alternate" hreflang="x-default" href={new URL(defaultAlternate.href, site.url).href} />}
+      {resolvedAlternates.map((item) => <link rel="alternate" hreflang={languageInfo[item.locale].tag} href={primary(item.href)} />)}
+      {defaultAlternate && <link rel="alternate" hreflang="x-default" href={primary(defaultAlternate.href)} />}
     </>}
     <link rel="icon" href={withBase(appBrand?.icon ?? site.icon)} />
     {!appBrand?.icon && <link rel="icon" type="image/svg+xml" sizes="any" href={withBase(site.tabIcon)} />}
@@ -79,7 +83,7 @@ const trackPageView = import.meta.env.PROD && new URL(site.url).hostname === 'wa
     <meta property="og:url" content={noindex ? Astro.url.href : canonical} />
     <meta property="og:image" content={imageUrl} />
     <meta property="og:locale" content={languageInfo[locale].og} />
-    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:card" content={image.includes("/cards/") ? "summary_large_image" : "summary"} />
     <meta name="twitter:title" content={title} />
     <meta name="twitter:description" content={description} />
     <meta name="twitter:image" content={imageUrl} />
@@ -97,7 +101,7 @@ const trackPageView = import.meta.env.PROD && new URL(site.url).hostname === 'wa
     )}
     {structuredData.map((schema) => <script type="application/ld+json" set:html={JSON.stringify(schema)} />)}
   </head>
-  <body>
+  <body data-tilesense={slug === 'tilesense' ? '' : undefined}>
     <a class="skip-link" href="#main">{t.skip}</a>
     <header class="site-header">
       <div class:list={['masthead', 'container', { 'compact-masthead': resolvedAlternates.length <= 2 }]}>

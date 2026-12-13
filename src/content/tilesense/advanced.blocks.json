@@ -1,0 +1,77 @@
+{
+  "id": "advanced.blocks",
+  "slug": "blocks",
+  "diagram": "456m 222z 23m 46s 89p 66z",
+  "updated": "2026-12-13",
+  "related": [
+    "partials",
+    "pairs",
+    "tradeoff"
+  ],
+  "copy": {
+    "zh": {
+      "title": "五搭理论怎么用？",
+      "lead": "普通型需要四组面子和一对将。先划五个位置，再决定多余的一块。",
+      "walkthrough": "一组顺子与一组南风刻子、三组搭子和一对发，共六块。二三万和四五六万相邻，可以重新分配。先比较四六条与八九筒。",
+      "pitfall": "块之间会重叠。不能把同一张四万同时放进两组。",
+      "question": "如果五条全见，七筒却未见，优先处理哪块？",
+      "answer": "只比这两块，先处理四六条。五条已无剩余；八九筒还有四张七筒能完成原搭。",
+      "principles": [
+        "胡牌要 4 个面子 + 1 个雀头，一共 5 块。",
+        "五块法：把手牌分成 5 块，每块是面子、搭子或对子。",
+        "分出来超过 5 块，就有一块是多余的，先拆最弱的那块。"
+      ],
+      "notes": {
+        "mcr": "跨三门的 147、258、369 可能凑成组合龙，不能直接当作孤张拆掉。"
+      }
+    },
+    "ja": {
+      "title": "五ブロック理論の使い方",
+      "lead": "一般形の4面子と雀頭を置く場所を決め、余るブロックを探します。",
+      "walkthrough": "順子一つと南の刻子、ターツ三つ、發の対子で六つ。二三萬と四五六萬には組み替えがあります。まず四六索と八九筒を比較します。",
+      "pitfall": "一つの四萬を二つの組で同時には使えません。",
+      "question": "五索が全て見えて七筒は見えていません。どちらから外す？",
+      "answer": "この二つなら四六索。五索が残らず、八九筒には七筒が4枚あります。",
+      "principles": [
+        "和了形は面子4つ＋雀頭1つ、合わせて5ブロック。",
+        "5ブロック理論：手牌を5つのブロック（面子・ターツ・対子）に分けて考えます。",
+        "5ブロックより多ければ1つ余分。一番弱いブロックから崩します。"
+      ],
+      "notes": {
+        "mcr": "三色147・258・369は組合龍の候補。孤立牌として外す前に確認します。"
+      }
+    },
+    "en": {
+      "title": "How does the five-block method work?",
+      "lead": "Reserve four set slots and one pair slot. Identify the extra block.",
+      "walkthrough": "A run, a South triplet, three incomplete runs and the green pair make six blocks. The character blocks can rearrange. Compare 4–6 bamboo with 8–9 dots first.",
+      "pitfall": "Overlapping blocks compete for tiles. You cannot use a single 4 character twice.",
+      "question": "All four 5 bamboo are visible, with no 7 dots showing. Which of those two blocks goes first?",
+      "answer": "Break 4–6 bamboo. Its direct completion has gone, whereas 8–9 dots still has four potential 7s.",
+      "principles": [
+        "A winning hand is 4 melds + 1 pair: 5 blocks.",
+        "Five-block method: split your hand into 5 blocks, each a meld, partial or pair.",
+        "If you find more than 5 blocks, one is extra. Break the weakest one first."
+      ],
+      "notes": {
+        "mcr": "The 147, 258 and 369 families can occupy three slots as a Knitted Straight. Check them before breaking singles."
+      }
+    },
+    "zh-tw": {
+      "title": "五搭理論怎麼用？",
+      "lead": "普通型需要四組面子和一對將。先划五個位置，再決定多餘的一塊。",
+      "walkthrough": "一組順子與一組南風刻子、三組搭子和一對發，共六塊。二三萬和四五六萬相鄰，可以重新分配。先比較四六條與八九筒。",
+      "pitfall": "塊之間會重疊。不能把同一張四萬同時放進兩組。",
+      "question": "如果五條全見，七筒卻未見，優先處理哪塊？",
+      "answer": "只比這兩塊，先處理四六條。五條已無剩餘；八九筒還有四張七筒能完成原搭。",
+      "principles": [
+        "胡牌要 4 個面子 + 1 個雀頭，一共 5 塊。",
+        "五塊法：把手牌分成 5 塊，每塊是面子、搭子或對子。",
+        "分出來超過 5 塊，就有一塊是多餘的，先拆最弱的那塊。"
+      ],
+      "notes": {
+        "mcr": "跨三門的 147、258、369 可能湊成組合龍，不能直接當作孤張拆掉。"
+      }
+    }
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "id": "riichi.pairs",
+  "slug": "special-hands",
+  "diagram": "11m 99m 22p 88p 33s 66s 5z",
+  "updated": "2026-12-13",
+  "related": [
+    "shanten",
+    "scoring",
+    "yaku"
+  ],
+  "copy": {
+    "zh": {
+      "title": "七对子和国士无双怎么认？",
+      "lead": "七对子要求七种不同的对子。国士无双需要十三种幺九字牌各一张，另加其中一种作对子。",
+      "walkthrough": "图中已有六种对子和一张白板。再来白板就凑齐七对。国士则先列三门的一九和七种字牌，逐一检查缺项。",
+      "pitfall": "日麻四张相同牌不能拆成两对。两种特殊型都要求门清。",
+      "question": "把一对九万换成另一对一万，再摸白板，能算七对子吗？",
+      "answer": "不能。四张一万只是一种，整手只有六种不同的牌。应重新比较普通型。",
+      "principles": [
+        "七对先分牌种，再看每种是否正好两张。",
+        "国士先检查风牌和三元牌，再点齐每门的两张端牌。"
+      ],
+      "notes": {}
+    },
+    "ja": {
+      "title": "七対子と国士無双はどう数える？",
+      "lead": "七対子は異なる7対子。国士無双は13種類の么九牌を1枚ずつと、そのうち1種類をもう1枚です。",
+      "walkthrough": "図は6対子と白1枚。白を引けば七対子です。国士なら3色の一と九、字牌7種類を順に確認します。",
+      "pitfall": "同じ牌4枚を2対子にできません。どちらも門前限定です。",
+      "question": "九萬2枚を一萬2枚に替えて白を引くと七対子？",
+      "answer": "いいえ。一萬4枚は1種類なので全体で6種類だけです。一般形も検討します。",
+      "principles": [
+        "七対子は種類ごとに分け、各2枚あるか確かめます。",
+        "国士無双は風牌と三元牌、各色の一九を順に確認します。"
+      ],
+      "notes": {}
+    },
+    "en": {
+      "title": "How do Seven Pairs and Thirteen Orphans differ?",
+      "lead": "Seven Pairs needs seven distinct pairs. Thirteen Orphans needs all thirteen terminal and honor types plus a duplicate of one.",
+      "walkthrough": "Six pairs and a lone white need one more white. For Orphans, list the ones and nines of all three suits and the seven honors instead.",
+      "pitfall": "Riichi cannot count four identical tiles as two pairs. Both special hands require a closed hand.",
+      "question": "Replace the two 9 characters with two more 1 characters and draw White. Is that Seven Pairs?",
+      "answer": "No. Four 1 characters count as one type. You have only six distinct types. Reconsider a standard shape.",
+      "principles": [
+        "For Seven Pairs, group by type and check for exactly two copies of each.",
+        "For Orphans, check the winds and dragons, then each suit’s two terminals."
+      ],
+      "notes": {}
+    },
+    "zh-tw": {
+      "title": "七對子和國士無雙怎麼認？",
+      "lead": "七對子要求七種不同的對子。國士無雙需要十三種幺九字牌各一張，另加其中一種作對子。",
+      "walkthrough": "圖中已有六種對子和一張白板。再來白板就湊齊七對。國士則先列三門的一九和七種字牌，逐一檢查缺項。",
+      "pitfall": "日麻四張相同牌不能拆成兩對。兩種特殊型都要求門清。",
+      "question": "把一對九萬換成另一對一萬，再摸白板，能算七對子嗎？",
+      "answer": "不能。四張一萬只是一種，整手只有六種不同的牌。應重新比較普通型。",
+      "principles": [
+        "七對先分牌種，再看每種是否正好兩張。",
+        "國士先檢查風牌和三元牌，再點齊每門的兩張端牌。"
+      ],
+      "notes": {}
+    }
+  }
+}

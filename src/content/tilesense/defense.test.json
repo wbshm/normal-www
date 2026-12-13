@@ -1,0 +1,73 @@
+{
+  "id": "defense.test",
+  "slug": "defense-review",
+  "diagram": "4m 7777p 1m 8p 2z",
+  "updated": "2026-12-13",
+  "related": [
+    "safe",
+    "suji",
+    "rank"
+  ],
+  "copy": {
+    "zh": {
+      "title": "防守测验，哪条证据最可靠？",
+      "lead": "把对方舍牌、自己看全的牌和候选舍牌分开处理。",
+      "walkthrough": "对手打过四万。你持有四张七筒，考虑打一万、八筒或南。先排除需要七筒的听法，再想其他组合。",
+      "pitfall": "不能给三张候选牌都贴上安全标签。南风还要看剩余张数。",
+      "question": "八筒和南能否分别补成顺子？能否补成刻子？",
+      "answer": "此时八筒所需的七筒全在你手里，南本来就不能组成顺子。两张都可能补成刻子，还需检查对手与桌面信息。",
+      "principles": [
+        "先看一张牌怎样补成顺子，再单独检查它能否补对子或刻子。"
+      ],
+      "notes": {
+        "mcr": "国标没有日麻振听。对手打过四万，二三万仍能接一万，不能删掉这种听法。",
+        "taiwan": "若对手有四组明刻，只剩一组和眼未知。留意南风是否在做对倒或单钓。"
+      }
+    },
+    "ja": {
+      "title": "守備テスト、どの根拠が強い？",
+      "lead": "相手の捨て牌、使い切った牌、打牌候補を分けます。",
+      "walkthrough": "相手は四萬を切っています。自分は七筒を4枚持ち、候補は一萬・八筒・南です。七筒を必要とする形から消します。",
+      "pitfall": "3枚とも安全とは言えません。南の残り枚数も調べます。",
+      "question": "八筒と南は順子や刻子を完成させますか？",
+      "answer": "八筒に必要な七筒がなく、南は順子になりません。どちらも刻子には使えるため河と場を確認します。",
+      "principles": [
+        "順子になる形を調べ、対子や刻子に使えるか別に確認します。"
+      ],
+      "notes": {
+        "mcr": "中国公式には捨て牌フリテンがなく、四萬を切っていても二三萬から一萬で完成できます。",
+        "taiwan": "台湾で4組の明刻なら残りは一組と雀頭。南のシャンポンや単騎を考えます。"
+      }
+    },
+    "en": {
+      "title": "Defense check: which evidence is decisive?",
+      "lead": "Separate the opponent’s discard, the blocked tile and the candidates.",
+      "walkthrough": "They cut 4 characters. You have all four 7 dots. Consider 1 character, 8 dots and South. Eliminate waits that require a 7 dot.",
+      "pitfall": "All three candidates still need checking. Count visible Souths too.",
+      "question": "Can 8 dots and South complete runs here? What about triplets?",
+      "answer": "Every run with 8 dots needs a 7 that you hold. South never forms a run. Both can still make triplets, so check the river and exposed tiles.",
+      "principles": [
+        "List possible runs first. Check pair and triplet routes separately."
+      ],
+      "notes": {
+        "mcr": "MCR lacks discard furiten. Even after discarding 4, an opponent may still hold 2–3 and claim 1.",
+        "taiwan": "Four open triplets leave one set and the eyes in Taiwan. Check for a South pair or single wait."
+      }
+    },
+    "zh-tw": {
+      "title": "防守測驗，哪條證據最可靠？",
+      "lead": "把對方捨牌、自己看全的牌和候選捨牌分開處理。",
+      "walkthrough": "對手打過四萬。你持有四張七筒，考慮打一萬、八筒或南。先排除需要七筒的聽法，再想其他組合。",
+      "pitfall": "不能給三張候選牌都貼上安全標籤。南風還要看剩餘張數。",
+      "question": "八筒和南能否分別補成順子？能否補成刻子？",
+      "answer": "此時八筒所需的七筒全在你手裡，南本來就不能組成順子。兩張都可能補成刻子，還需檢查對手與桌面信息。",
+      "principles": [
+        "先看一張牌怎樣補成順子，再單獨檢查它能否補對子或刻子。"
+      ],
+      "notes": {
+        "mcr": "國標沒有日麻振聽。對手打過四萬，二三萬仍能接一萬，不能刪掉這種聽法。",
+        "taiwan": "若對手有四組明刻，只剩一組和眼未知。留意南風是否在做對倒或單釣。"
+      }
+    }
+  }
+}

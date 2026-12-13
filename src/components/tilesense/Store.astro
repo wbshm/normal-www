@@ -1,0 +1,13 @@
+---
+import { storeUrlFor, type App } from '../../lib/apps';
+import { words,type Language } from '../../lib/tilesense';
+interface Props { app:App;lang:Language; campaign?:boolean }
+const {app,lang,campaign=false}=Astro.props;
+const t=words[lang];
+const url=storeUrlFor(app,lang)!;
+const href=campaign && lang==='ja' ? url+'?pt=128307725&ct=tilesense_web_ja&mt=8':url;
+---
+{lang==='zh' ? <div class="ts-regions">
+  <p>{t.regions}</p>
+  <a href={url}>美国 ↗</a> <a href={storeUrlFor(app,'ja')}>日本 ↗</a> <a href={storeUrlFor(app,'zh-tw')}>台湾 ↗</a>
+</div> : <a class="ts-btn ts-primary" href={href} data-umami-event={'tilesense-app-'+lang}>{t.store}<span aria-hidden="true">↗</span></a>}

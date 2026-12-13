@@ -7,7 +7,7 @@ export interface PolicyApp {
 
 // Policy translations, including extra languages for apps with product pages.
 export const policyApps: readonly PolicyApp[] = [
-  { slug: 'tilesense', names: { en: 'TileSense', zh: '牌感', ja: '牌感' } },
+  { slug: 'tilesense', names: { en: 'TileSense', zh: '牌感', ja: '牌感', 'zh-tw': '牌感' } },
 ];
 
 export function policyLocales(app: PolicyApp): ContentLocale[] {

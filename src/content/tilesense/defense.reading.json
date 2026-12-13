@@ -1,0 +1,81 @@
+{
+  "id": "defense.reading",
+  "slug": "reading",
+  "diagram": "1p 9s 2p 6s 3p",
+  "updated": "2026-12-13",
+  "related": [
+    "rank",
+    "order",
+    "factors"
+  ],
+  "copy": {
+    "zh": {
+      "title": "从牌河能看出对手做什么吗？",
+      "lead": "按时间读舍牌，把观察与猜测分开。",
+      "walkthrough": "图中先后出现筒子和条子，万子没有出现。若对手又碰两组万子，收集万子的解释更可信。",
+      "pitfall": "五张牌里没有万子，也可能仅仅是对手没摸到万子。",
+      "question": "若对手随后明吃二三四筒，万子清一色的猜测还成立吗？",
+      "answer": "不成立。固定的筒子顺子不能再拆，排除万子清一色。先修正判断，再重排风险。",
+      "principles": [
+        "每个人打出去的牌，叫舍牌。从舍牌能看出他要什么、不要什么。",
+        "一直不打某一种花色，他可能在凑这种花色，比如做清一色。",
+        "读牌只能看出「可能」，不能保证。多结合场上情况一起判断。"
+      ],
+      "notes": {
+        "mcr": "明吃筒子后仍可争取花龙。检查另外两门能否拼出四五六、七八九。",
+        "taiwan": "十六张若已碰两组万子，仍有三组面子和眼待确认。花牌不要混在牌河里读。"
+      }
+    },
+    "ja": {
+      "title": "河から相手の狙いをどう読む？",
+      "lead": "切られた順に並べ、観察と仮説を分けます。",
+      "walkthrough": "図の河には筒子と索子だけ。さらに萬子を二つポンすれば、萬子を集めている可能性が高まります。",
+      "pitfall": "萬子が5枚の河にないだけなら、単に引いていない可能性もあります。",
+      "question": "相手が二三四筒をチーしました。萬子の清一色はまだ可能？",
+      "answer": "不可能です。筒子の順子は固定されるので萬子の清一色を候補から外し、危険度を更新します。",
+      "principles": [
+        "各プレイヤーが捨てた牌を 捨て牌 といいます。捨て牌から、何が要って何が要らないかが見えてきます。",
+        "ある種類をまったく捨てない人は、その種類を集めているのかもしれません（たとえば清一色）。",
+        "捨て牌読みでわかるのは「可能性」だけで、確実ではありません。場の状況と合わせて判断しましょう。"
+      ],
+      "notes": {
+        "mcr": "筒子をチーしても花龍は残ります。他の2色に456と789があるか見ます。",
+        "taiwan": "萬子を2組ポンしても残りは3面子と雀頭です。花牌は河と分けます。"
+      }
+    },
+    "en": {
+      "title": "What can discards tell you?",
+      "lead": "Read discards in order and separate observations from hypotheses.",
+      "walkthrough": "The river shows dots and bamboo but no characters. Two exposed character triplets would make a character flush more plausible.",
+      "pitfall": "Five missing character discards could also mean the player drew none.",
+      "question": "They now expose 2–3–4 dots. Could they still make a pure character flush?",
+      "answer": "No. The dot run is fixed. Drop that hypothesis before ranking your next discard.",
+      "principles": [
+        "The tiles each player throws away are their discards. They hint at what a player wants and doesn't want.",
+        "If a player never discards one suit, they may be collecting it, for example for a one-suit hand.",
+        "Reading discards only tells you what's likely, never what's certain. Combine it with everything else on the table."
+      ],
+      "notes": {
+        "mcr": "An exposed 123 dots can still support Mixed Straight. Check the other two suits for 456 and 789.",
+        "taiwan": "After two called character triplets, three sets and the eyes remain unknown. Separate flowers from the river."
+      }
+    },
+    "zh-tw": {
+      "title": "從牌河能看出對手做什麼嗎？",
+      "lead": "按時間讀捨牌，把觀察與猜測分開。",
+      "walkthrough": "圖中先後出現筒子和條子，萬子沒有出現。若對手又碰兩組萬子，收集萬子的解釋更可信。",
+      "pitfall": "五張牌裡沒有萬子，也可能僅僅是對手沒摸到萬子。",
+      "question": "若對手隨後明吃二三四筒，萬子清一色的猜測還成立嗎？",
+      "answer": "不成立。固定的筒子順子不能再拆，排除萬子清一色。先修正判斷，再重排風險。",
+      "principles": [
+        "每個人打出去的牌，叫捨牌。從捨牌能看出他要什麼、不要什麼。",
+        "一直不打某一種花色，他可能在湊這種花色，比如做清一色。",
+        "讀牌只能看出「可能」，不能保證。多結合場上情況一起判斷。"
+      ],
+      "notes": {
+        "mcr": "明吃筒子後仍可爭取花龍。檢查另外兩門能否拼出四五六、七八九。",
+        "taiwan": "十六張若已碰兩組萬子，仍有三組面子和眼待確認。花牌不要混在牌河裡讀。"
+      }
+    }
+  }
+}

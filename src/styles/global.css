@@ -1048,3 +1048,14 @@ html.screenshot-modal-open {
     transform: none;
   }
 }
+
+/* Keep the three alternate languages legible on phone-sized TileSense pages. */
+[data-tilesense] .legacy-locales { display:flex; gap:12px; flex-wrap:wrap; }
+[data-tilesense] .legacy-locales a { padding:8px 0; color:var(--brand-ink); text-decoration:underline; }
+@media(max-width:600px) {
+  [data-tilesense] .main-nav { gap:8px; justify-content:space-between; }
+  [data-tilesense] .main-nav a { font-size:.78rem; white-space:nowrap; }
+  [data-tilesense] .main-nav a:nth-child(2) {display:none}
+  [data-tilesense] .masthead .language-links {gap:4px}
+  [data-tilesense] .masthead .language-links svg {display:none}
+}

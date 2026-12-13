@@ -1,0 +1,89 @@
+{
+  "id": "efficiency.isolated",
+  "slug": "isolated",
+  "diagram": "1m 5p 4z",
+  "updated": "2026-12-13",
+  "related": [
+    "partials",
+    "complex",
+    "pairs"
+  ],
+  "copy": {
+    "zh": {
+      "title": "孤张该先打哪一张？",
+      "lead": "只看连张潜力时，先比较每张孤牌能和多少种新牌组成对子或搭子。",
+      "walkthrough": "北只能配北。一万可配一二三万。五筒可配三到七筒。目标是快速做顺子时，五筒最灵活。",
+      "pitfall": "安全性与计分会改变次序，不能机械地先打所有字牌。",
+      "question": "若北是急需的安全牌，另外两张孤牌中先舍谁？",
+      "answer": "按连张潜力先舍一万。五筒两侧都能发展；保留北给防守留后路。",
+      "principles": [
+        "孤张有好几张时，先打最难连上的那张。",
+        "字牌没有顺子，只能等同一张凑对：能连的只有 1 种。",
+        "1 和 9 在边上，只能和 1、2、3 连：一共 3 种。",
+        "中间的牌两边都能连。比如 5 能和 3 到 7 连：一共 5 种。"
+      ],
+      "notes": {
+        "riichi": "若是北家，北刻可成役牌。比较保留北的价值。",
+        "mcr": "北家可用北刻计门风刻。拆北前检查是否还凑得齐八番。",
+        "taiwan": "已有五搭时，单张五筒可以发展出第六搭。先看是否已有眼。"
+      }
+    },
+    "ja": {
+      "title": "孤立牌はどれから切る？",
+      "lead": "孤立牌に何種類の牌がくっついて対子やターツになるか比べます。",
+      "walkthrough": "北には北だけ。一萬には一二三萬。五筒には三から七筒がつながります。順子を作るなら五筒が柔軟です。",
+      "pitfall": "安全度や打点で順序は変わります。字牌を必ず先に切るとは限りません。",
+      "question": "北を守備用に残すならどちらを切りますか？",
+      "answer": "つながりを重視して一萬。五筒は両側に伸び、北は守備に使えます。",
+      "principles": [
+        "孤立牌が何枚かあるときは、一番つながりにくい 牌から切ります。",
+        "字牌は順子にならず、同じ牌と対子になるだけ：つながるのは1種類だけです。",
+        "1と9は端にあり、1なら1・2・3としかつながりません：3種類。",
+        "真ん中の牌は両側につながります。5なら3〜7とつながり、5種類です。"
+      ],
+      "notes": {
+        "riichi": "北家なら北の刻子が役牌です。北を残す価値もあります。",
+        "mcr": "北家なら北の刻子で門風刻。北を外しても8点になるか調べます。",
+        "taiwan": "5ブロックなら五筒から六つ目を作れます。雀頭も確認します。"
+      }
+    },
+    "en": {
+      "title": "Which isolated tile should go first?",
+      "lead": "Count how many types can make a pair or a partial run with each isolated tile.",
+      "walkthrough": "North only pairs with North. A 1 character connects with ranks 1–3. A 5 dot connects with 3 through 7, giving it the most flexibility.",
+      "pitfall": "Defense and scoring can change this order. An honor may be worth saving.",
+      "question": "If North is needed for defense, which other tile would you cut?",
+      "answer": "Cut 1 character for efficiency. The 5 dot develops in both directions and North stays available for defense.",
+      "principles": [
+        "With several isolated tiles, discard the one that's hardest to connect first.",
+        "Honors can't form runs. They only pair with the same tile: just 1 kind connects.",
+        "1s and 9s sit on the edge. A 1 only connects with 1, 2 and 3: 3 kinds.",
+        "Middle tiles connect on both sides. A 5 connects with 3 through 7: 5 kinds."
+      ],
+      "notes": {
+        "riichi": "For North seat, a North triplet earns a yaku.",
+        "mcr": "A North triplet scores Seat Wind for North. Recount before abandoning this route to eight.",
+        "taiwan": "With five blocks, 5 dots could develop into the sixth. Check the eyes first."
+      }
+    },
+    "zh-tw": {
+      "title": "孤張該先打哪一張？",
+      "lead": "只看連張潛力時，先比較每張孤牌能和多少種新牌組成對子或搭子。",
+      "walkthrough": "北只能配北。一萬可配一二三萬。五筒可配三到七筒。目標是快速做順子時，五筒最靈活。",
+      "pitfall": "安全性與計分會改變次序，不能機械地先打所有字牌。",
+      "question": "若北是急需的安全牌，另外兩張孤牌中先捨誰？",
+      "answer": "按連張潛力先捨一萬。五筒兩側都能發展；保留北給防守留後路。",
+      "principles": [
+        "孤張有好幾張時，先打最難連上的那張。",
+        "字牌沒有順子，只能等同一張湊對：能連的只有 1 種。",
+        "1 和 9 在邊上，只能和 1、2、3 連：一共 3 種。",
+        "中間的牌兩邊都能連。比如 5 能和 3 到 7 連：一共 5 種。"
+      ],
+      "notes": {
+        "riichi": "若是北家，北刻可成役牌。比較保留北的價值。",
+        "mcr": "北家可用北刻計門風刻。拆北前檢查是否還湊得齊八番。",
+        "taiwan": "已有五搭時，單張五筒可以發展出第六搭。先看是否已有眼。"
+      }
+    }
+  }
+}

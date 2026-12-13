@@ -1,0 +1,81 @@
+{
+  "id": "defense.safe",
+  "slug": "safe",
+  "diagram": "2m 7p 4s 1z",
+  "updated": "2026-12-13",
+  "related": [
+    "suji",
+    "rank",
+    "order"
+  ],
+  "copy": {
+    "zh": {
+      "title": "如何找出相对安全的牌？",
+      "lead": "先锁定一名威胁，再核对他亲自打出的牌，并检查玩法是否有振听限制。",
+      "walkthrough": "把图当作对家的牌河。他打过二万、七筒、四条和东。手中同样的七筒有直接证据，八筒只有相邻关系。",
+      "pitfall": "对一家有效的依据不自动适用于另一家。",
+      "question": "上家也显得危险，只打过东和六筒。两家牌河的交集是哪张？",
+      "answer": "东。把两份记录分开核对，七筒只在第一家出现。",
+      "principles": [
+        "对手快胡时，你打出的牌可能让他胡，叫点炮。",
+        "不太可能让对手胡的牌，叫安全牌。危险时，优先打它。"
+      ],
+      "notes": {
+        "riichi": "对家自己打过的七筒是他的现物。振听规则使他不能荣和这张牌。",
+        "mcr": "国标没有日麻舍牌振听。这家后来换听，可以和自己曾经打过的七筒，仍需满足八番。",
+        "taiwan": "台麻不套用日麻现物保证。先前舍牌与桌规中的过水限制分开判断。"
+      }
+    },
+    "ja": {
+      "title": "安全牌はどう探す？",
+      "lead": "まず警戒する相手を決め、その人が切った牌とフリテンの有無を確認します。",
+      "walkthrough": "図は対面の河です。二萬・七筒・四索・東があり、七筒には直接の情報があります。八筒は隣というだけです。",
+      "pitfall": "一人に通る根拠が他の人にも使えるとは限りません。",
+      "question": "上家も危険で、東と六筒だけを切っています。二人に共通する牌は？",
+      "answer": "東です。七筒があるのは対面の河だけです。",
+      "principles": [
+        "相手が和了りそうなとき、自分の捨て牌で和了られることを 放銃 といいます。",
+        "相手に和了られにくい牌を 安全牌 といいます。危ないときは優先して切ります。"
+      ],
+      "notes": {
+        "riichi": "対面が切った七筒はその人の現物です。フリテンによりその七筒ではロンできません。",
+        "mcr": "中国公式には捨て牌フリテンがありません。待ちを変え、8点を満たせば以前切った七筒でもアガれます。",
+        "taiwan": "台湾では現物による保証はありません。過水の取り決めと自分の捨て牌を区別します。"
+      }
+    },
+    "en": {
+      "title": "How do you find a safer discard?",
+      "lead": "Identify one threat. Check that player’s own discards and whether furiten applies.",
+      "walkthrough": "Read this as the opposite player’s river. You can verify 2 characters, 7 dots, 4 bamboo and East. The neighboring 8 dots has no such evidence.",
+      "pitfall": "Information about one opponent does not protect you from another.",
+      "question": "The player to your left has discarded only East and 6 dots. Which tile appears in both rivers?",
+      "answer": "East. Only the first opponent has discarded 7 dots. Keep separate records.",
+      "principles": [
+        "When an opponent is close to winning, the tile you discard may let them win. That's dealing in.",
+        "A tile unlikely to let them win is a safe tile. When in danger, discard it first."
+      ],
+      "notes": {
+        "riichi": "The 7 dots is genbutsu against that player. Furiten prevents that player from claiming it for ron.",
+        "mcr": "MCR has no riichi discard furiten. A changed wait may allow a claim on the same 7 dots if the hand scores enough.",
+        "taiwan": "Taiwanese rules give no blanket genbutsu guarantee. Check local pass restrictions separately."
+      }
+    },
+    "zh-tw": {
+      "title": "如何找出相對安全的牌？",
+      "lead": "先鎖定一名威脅，再核對他親自打出的牌，並檢查玩法是否有振聽限制。",
+      "walkthrough": "把圖當作對家的牌河。他打過二萬、七筒、四條和東。手中同樣的七筒有直接證據，八筒只有相鄰關係。",
+      "pitfall": "對一家有效的依據不自動適用於另一家。",
+      "question": "上家也顯得危險，只打過東和六筒。兩家牌河的交集是哪張？",
+      "answer": "東。把兩份記錄分開核對，七筒只在第一家出現。",
+      "principles": [
+        "對手快胡時，你打出的牌可能讓他胡，叫放槍。",
+        "不太可能讓對手胡的牌，叫安全牌。危險時，優先打它。"
+      ],
+      "notes": {
+        "riichi": "對家自己打過的七筒是他的現物。振聽規則使他不能榮和這張牌。",
+        "mcr": "國標沒有日麻捨牌振聽。這家後來換聽，可以和自己曾經打過的七筒，仍需滿足八番。",
+        "taiwan": "台麻不套用日麻現物保證。先前捨牌與桌規中的過水限制分開判斷。"
+      }
+    }
+  }
+}

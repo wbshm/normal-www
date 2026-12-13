@@ -1,0 +1,296 @@
+/* Only loaded on TileSense learning surfaces. Keep studio navigation and footer intact. */
+.ts {
+  --pine: #175544;
+  --leaf: #236453;
+  --gold: #f3cf90;
+  --deck: #f0ece3;
+  max-width: 1120px;
+  padding-bottom: 48px;
+  line-height: 1.7;
+  overflow-wrap: anywhere;
+  text-wrap: pretty;
+}
+.ts :is(h1,h2,h3,p,ul,ol) {margin:0}
+.ts :is(h1,h2) {
+  font-family: var(--editorial-serif);
+  font-weight: 600;
+  line-height: 1.23;
+  letter-spacing: -.032em;
+  text-wrap: balance;
+}
+.ts h1 {font-size:clamp(2rem,4vw,3.55rem)}
+.ts h2 {font-size:clamp(1.45rem,3vw,2.15rem)}
+.ts small, .ts-muted {font:500 .88rem/1.55 system-ui,sans-serif;color:var(--muted)}
+.ts-kicker, .ts-num {color:var(--brand-ink);font-weight:600;letter-spacing:.045em;font-variant-numeric:tabular-nums}
+.ts-kicker {font-size:.87rem}
+.ts-mark {padding-inline-end:8px}
+.ts-hero {text-align:center;padding:clamp(18px,4vw,55px) 0 38px}
+.ts-hero h1 {font-size:clamp(2.1rem,5vw,4.3rem);margin:14px auto 16px;max-width:22ch}
+.ts-hero h1 span {display:inline-block}
+.ts-hero h1:lang(zh),.ts-hero h1:lang(ja) {max-width:17em}
+.ts .ts-sub {max-width:55ch;margin:auto;color:var(--ink-soft);font-size:clamp(1rem,1.6vw,1.15rem)}
+.ts-board {
+  display:block;
+  margin:28px auto 24px;
+  padding:clamp(18px,3.2vw,42px) clamp(12px,3vw,36px) 20px;
+  border-radius:var(--card-radius);
+  color:white;
+  background:radial-gradient(ellipse at 50% 0%,#28725c,#174f40 85%);
+  box-shadow:inset 0 0 0 5px #ffffff0c,inset 0 0 0 6px #fff2;
+}
+.ts-hand {display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:13px .68em;font-size:clamp(7px,1.2vw,16px);margin:4px 0 20px}
+.ts-group {display:flex;flex-wrap:wrap;justify-content:center;gap:2px}
+.ts-tile {
+  display:grid;
+  place-items:center;
+  border-radius:14%;
+  background:linear-gradient(155deg,#fffefa 45%,#f4efde);
+  box-shadow:inset 0 0 0 1px #fff8,0 3px 0 #dbd0b2,0 6px 0 #c18943,0 9px 6px #0c252c66;
+  width:clamp(27px,4vw,46px);
+  aspect-ratio:3/4;
+}
+.ts-tile img {width:100%;height:100%;object-fit:contain}
+.ts-board {margin:26px auto 12px;text-align:center;container-type:inline-size}
+@container (min-width:550px) {
+  .ts-hand {column-gap:7px}
+  .ts-hand .ts-tile {width:min(46px,5.25cqw)}
+  .ts-board:not([data-large]) .ts-hand .ts-tile {width:min(46px,6.28cqw)}
+}
+@container (max-width:549px) {
+  .ts-hand {gap:20px 9px}
+  .ts-hand .ts-tile {width:clamp(30px,10cqw,40px)}
+  .ts-board .ts-hand {row-gap:20px}
+}
+.ts-demo {max-width:850px;margin:28px auto 24px}
+.ts-board p {font-size:.84rem;line-height:1.7;color:#fcf5e5}
+.ts-actions,.ts-games,.ts-app,.ts-crumb {display:flex;flex-wrap:wrap;align-items:center;gap:12px}
+.ts-actions {justify-content:center}
+.ts-btn,.ts-games a,.ts-label,.ts-regions a {
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  gap:16px;
+  min-height:46px;
+  background:var(--surface);
+  border:1px solid #d1cbbc;
+  padding:10px 20px;
+  border-radius:12px;
+  font-weight:600;
+  font-size:.95rem;
+}
+.ts-primary,.ts-games a[aria-current] {background:var(--pine);border-color:var(--pine);color:white}
+.ts-btn:hover,.ts-games a:hover,.ts-regions a:hover {background:#dce9e1;color:#113e31}
+.ts-underline,.ts-byline a,.ts-links a {display:inline-block;color:var(--pine);text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px;padding-block:12px}
+.ts-hero .ts-underline {margin-top:4px}
+.ts-section {border-top:1px solid var(--line);padding:38px 0}
+.ts-app {justify-content:space-between;gap:26px}
+.ts-games {gap:6px}
+.ts-games a,.ts-regions a {font-size:.86rem;min-height:42px;padding:8px 14px;border-radius:100px}
+.ts-app .prose {max-width:58ch}
+.ts-app h2 {margin-bottom:12px}
+.ts-regions p {margin-bottom:12px}
+/* Keep the contents tree independent of the reading column. */
+.ts-toolbar,.ts-lesson-meta,.ts-outline,.ts-result {display:flex;align-items:center;justify-content:space-between;gap:12px}
+.ts-toolbar {flex-wrap:wrap;padding:10px 0 18px;border-bottom:1px solid var(--line)}
+.ts-toolbar .ts-games {gap:6px}
+.ts-toolbar .ts-games a {font-size:.85rem;min-height:40px;padding:7px 13px}
+.ts-crumb {font-size:.92rem;color:var(--muted);gap:6px 12px}
+.ts-crumb [aria-current] {color:var(--ink);font-weight:600;letter-spacing:0}
+.ts-crumb h1[aria-current] {font-family:inherit;font-size:1.08rem}
+.ts-crumb a {padding:8px 0}
+.ts-crumb a::after {content:'/';margin-left:12px;color:var(--muted)}
+.ts-book {
+  display:grid;
+  grid-template-columns:clamp(196px,23.5%,264px) minmax(0,1fr);
+  align-items:start;
+  gap:clamp(24px,4%,46px);
+  margin-top:26px;
+  scroll-margin-top:12px;
+}
+.ts-toc {position:sticky;top:14px;max-height:calc(100dvh - 28px);overflow:auto;overscroll-behavior:contain}
+.ts :is(button,summary) {cursor:pointer}
+.ts button {color:inherit;font:inherit;border:0;padding:0;background:none}
+.ts [hidden] {display:none!important}
+.ts button:disabled {cursor:default;opacity:.5}
+.ts-book[aria-busy=true] {cursor:progress}
+.ts-toc :focus-visible {outline-offset:-3px}
+.ts-toc summary {display:flex;align-items:center;list-style:none;gap:10px;line-height:1.45}
+.ts-toc summary::-webkit-details-marker {display:none}
+.ts-shelf>summary {color:var(--pine);font-weight:600;min-height:46px;font-size:.9rem}
+.ts-shelf>summary span {font:500 .8rem/1.5 system-ui,sans-serif;color:var(--muted)}
+.ts-shelf>summary [data-unit-name] {margin-left:auto;text-align:right}
+.ts-shelf>summary [data-position] {white-space:nowrap;font-variant-numeric:tabular-nums}
+.ts-directory {border-top:2px solid var(--pine)}
+.ts-outline {padding:12px 8px;color:var(--pine)}
+.ts-outline strong {font-size:1.02rem}
+.ts-outline span {color:var(--muted);font-size:.8rem}
+.ts-directory [data-expand],.ts [data-retry] {color:var(--leaf);font-size:.85rem;font-weight:600;min-height:42px;flex:none}
+.ts-directory [data-expand] {padding-inline:8px}
+.ts-tree {border-block:1px solid var(--line);padding:5px 0}
+.ts-unit>.ts-row {min-height:44px;font-size:.97rem;padding:9px 8px;border-radius:8px}
+.ts-row strong {flex:1;font-weight:600}
+.ts-row small {font-size:.77rem;font-variant-numeric:tabular-nums}
+.ts-row .ts-num {color:var(--muted);font-size:.76rem;letter-spacing:0}
+.ts-row::after {content:"";width:6px;height:6px;border:solid var(--leaf);border-width:0 1.6px 1.6px 0;transform:rotate(45deg);margin:0 2px 4px}
+.ts-unit[open]>.ts-row::after {transform:rotate(225deg);margin-block:4px 0}
+.ts-unit[open]>.ts-row,.ts-unit:has([aria-current])>.ts-row {color:var(--pine)}
+.ts-lesson-link {display:flex;align-items:baseline;gap:10px;margin:2px 0 2px 14px;padding:10px 10px 10px 14px;line-height:1.45;border-radius:0 7px 7px 0;border-left:1px solid var(--line);color:var(--ink-soft);font-size:.91rem}
+.ts-lesson-link span {font-size:.76rem;font-variant-numeric:tabular-nums;color:var(--muted)}
+.ts-lesson-link:last-child {margin-bottom:8px}
+.ts-lesson-link:hover,.ts-row:hover {background:var(--surface-muted)}
+.ts-lesson-link[aria-current] {box-shadow:inset 2px 0 var(--leaf);border-color:var(--leaf);background:#deebe2;color:var(--pine);font-weight:650}
+.ts-lesson-link[aria-current] span {color:var(--pine)}
+.ts-label {font-size:.78rem;min-height:auto;padding:4px 10px;border:none;background:var(--deck);color:var(--ink-soft);white-space:nowrap}
+.ts-label.free {background:#dfebe1;color:var(--pine)}
+.ts-body {width:100%;min-width:0;font-size:clamp(1rem,1.4vw,1.12rem);line-height:1.85}
+.ts-body .ts-lesson-title {margin:14px 0 16px;font-size:clamp(1.85rem,3.3vw,2.8rem)}
+.ts-lesson-title:focus {outline:none}
+.ts-body .ts-lead {font-size:1.08em;color:var(--ink-soft)}
+.ts-body h2 {margin:36px 0 15px;font-size:clamp(1.4rem,2.5vw,1.8rem)}
+.ts-body .ts-board {margin-top:22px}
+.ts-drawer {margin:0 auto 0 0;padding:0 18px 16px;border:0;width:min(340px,88vw);height:100dvh;max-height:100dvh;overscroll-behavior:contain;color:var(--ink);background:var(--paper)}
+.ts-drawer::backdrop {background:#11271f66}
+body:has(.ts-drawer[open]) {overflow:hidden}
+.ts-drawer .ts-directory {border-top:none}
+.ts-drawer .ts-outline {position:sticky;top:0;z-index:1;padding:10px 0 10px 8px;background:var(--paper)}
+.ts-drawer .ts-outline span {margin-right:auto}
+.ts-drawer [data-close-menu] {font-size:1.45rem;border-radius:10px;width:42px;height:42px;line-height:1;background:var(--surface-muted)}
+@media(min-width:700px) {
+  .ts-shelf[data-ready]>summary {display:none}
+}
+@media(min-width:700px) and (max-width:940px) {
+  .ts-book {gap:24px}
+  .ts-toc summary {gap:7px}
+  .ts-unit>.ts-row {padding-inline:5px;font-size:.9rem}
+  .ts-lesson-link {margin-left:11px;padding-left:10px;font-size:.86rem}
+  .ts-toolbar .ts-games a {font-size:.8rem;padding:6px 10px}
+}
+@media(max-width:699px){
+  .ts-toolbar {gap:8px;padding:6px 0 12px}
+  .ts-crumb {font-size:.8rem;gap:4px 8px}
+  .ts-crumb a::after {margin-left:8px}
+  .ts-crumb h1[aria-current] {font-size:.94rem}
+  .ts-toolbar .ts-games {gap:5px}
+  .ts-toolbar .ts-games a {min-height:38px;font-size:.79rem;padding:6px 9px}
+  .ts-book {display:block;margin:0}
+  .ts-toc {position:sticky;top:0;z-index:2;max-height:none;overflow:visible;background:var(--paper);border-bottom:1px solid var(--line);margin-bottom:18px}
+  .ts-toc:has(.ts-shelf[open]) {position:static}
+  .ts-lesson-meta {gap:6px}
+  .ts-lesson-meta .ts-kicker {font-size:.83rem}
+  .ts-lesson-meta .ts-label {max-width:42%;white-space:normal;padding:4px 7px;font-size:.71rem;text-align:center}
+  .ts-body .ts-lesson-title {margin:12px 0}
+  .ts-body .ts-lead {font-size:1rem}
+  .ts-drawer .ts-lesson-link {min-height:44px}
+  .ts-body :is(button,summary,a) {scroll-margin-top:56px}
+}
+.ts-steps {padding-left:1.5em}
+.ts-steps li {padding:0 0 12px 6px}
+.ts-steps li::marker {color:var(--pine);font-weight:bold}
+.ts-compare {border-collapse:collapse;margin:8px 0 22px;width:100%;font-size:.9em}
+.ts-compare caption {text-align:left;padding-bottom:6px;font-weight:600}
+.ts-compare :is(th,td) {padding:10px;text-align:left;border-bottom:1px solid var(--line)}
+.ts-compare thead th {background:var(--deck)}
+.ts-compare td:last-child {font-weight:700;color:var(--pine)}
+.ts-caution {margin-top:14px;border-left:3px solid #ba8049;padding:4px 0 4px 18px}
+.ts-caution strong {color:var(--brand-ink)}
+.ts-quiz,.ts-practice {border-radius:18px;background:#e5eee6;padding:clamp(18px,3vw,32px);margin:28px 0;color:#193f34}
+.ts-quiz h2,.ts-practice h2 {margin:0 0 10px}
+.ts-quiz details {border-top:1px solid #b7c9be;margin-top:18px}
+.ts-quiz summary {padding:14px 0 4px;cursor:pointer;font-weight:650}
+.ts-quiz details p {margin-top:12px}
+.ts-byline {font-size:.87rem;color:var(--muted)}
+.ts-byline a {padding:4px 0}
+.ts-links {padding:0;list-style:none}
+.ts-links a {padding:6px 0}
+.ts-pager {display:flex;gap:16px;margin:32px 0;border-block:1px solid var(--line)}
+.ts-pager a {flex:1;padding:18px 0;font-weight:600}
+.ts-pager a:last-child {text-align:right}
+.ts-pager small {display:block}
+.ts-practice {background:var(--surface-muted);color:var(--ink)}
+.ts-practice p {margin:8px 0 16px}
+.ts-app .prose {flex:1 1 460px}
+.ts-app .prose ul {padding-left:1.3em;margin-top:1em}
+.ts-app .prose li {margin-bottom:.4em}
+/* The hand always renders as static SVG tiles first. */
+.ts-board button:focus-visible {outline-color:var(--gold);outline-offset:3px}
+.ts-cut {border-radius:5px;min-height:40px;touch-action:manipulation}
+.ts-cut .ts-tile {transition:transform .14s ease}
+.ts-cut[aria-pressed=true] .ts-tile {transform:translateY(-9px);outline:3px solid var(--gold);background:#ffedc9}
+.ts-decision .ts-instruction {margin-top:6px;color:#f8e0b3}
+.ts-decision [role=status]:has(strong:not(:empty)),.ts-counter {padding-top:14px;margin-top:16px;border-top:1px solid #ffffff36}
+.ts-decision strong,.ts-counter [role=status] {color:#ffe1a8;font-size:1rem}
+.ts-decision strong+p {margin:5px auto 8px;font-variant-numeric:tabular-nums}
+.ts-decision [data-reset],.ts-stepper button {min-width:40px;min-height:40px;background:#ffffff14;border:1px solid #ffffff67;border-radius:9px}
+.ts-decision [data-reset] {margin-top:12px;padding:6px 18px;font-size:.88rem}
+.ts-counter {font-size:.95rem}
+.ts-counts,.ts-stepper,.ts-options {display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:10px}
+.ts-counts {gap:12px 32px;margin:14px 0}
+.ts-stepper b {min-width:1em;font-variant-numeric:tabular-nums}
+.ts-stepper button {font-size:1.2rem}
+.ts-options {justify-content:start;margin:18px 0 0}
+.ts-options button {display:flex;align-items:center;justify-content:center;min-width:68px;min-height:48px;padding:9px 18px;background:var(--surface);border-radius:12px;border:1px solid #a8bdb0;font-size:.96rem;font-weight:600;line-height:1.5;box-shadow:0 3px 0 #b2c4b7}
+.ts-options button[aria-pressed=true] {background:var(--pine);color:white;border-color:var(--pine);transform:translateY(2px);box-shadow:none}
+.ts-options button[data-choice=wrong][aria-pressed=true] {background:#874526;border-color:#874526}
+.ts-options .ts-hand {margin:0 0 6px;gap:5px}
+.ts-options .ts-tile {width:32px}
+.ts-result {font-size:.9rem;font-weight:600;margin-top:14px}
+.ts-result .is-error {color:#803f22}
+.ts-board[data-steps] {padding-top:22px}
+.ts-task {margin:0 auto 26px}
+.ts-task-meta {display:flex;align-items:center;justify-content:space-between;gap:10px;color:#f9d99d;font-size:.82rem;font-weight:600;line-height:1.5;font-variant-numeric:tabular-nums}
+.ts-task>strong {display:block;margin:12px auto 0;line-height:1.55;max-width:50ch;font-size:1.05em;text-wrap:balance}
+.ts-task>strong:focus {outline:none}
+.ts-board .ts-hand:has(.ts-block) {gap:22px 12px}
+.ts-board .ts-block {position:relative;isolation:isolate}
+.ts-block::before {content:"";position:absolute;inset:-5px -4px -10px;border:1px solid #ffffff65;background:#ffffff0c;border-radius:9px;z-index:-1}
+.ts-board .ts-cut[aria-pressed=true] .ts-tile {outline-width:2px;transform:translateY(-6px)}
+.ts-board .ts-block[aria-pressed=true]::before {border-color:var(--gold);background:#ffe3a340}
+.ts-play {margin-top:14px;border-top:1px solid #ffffff35;padding-top:12px}
+.ts-play-footer {display:flex;flex-wrap:wrap;align-items:center;gap:9px;text-align:left;line-height:1.45}
+.ts-play [role=status] {flex:1 1 260px;font-size:.94rem;color:#ffe1a8}
+.ts-play [role=status]:has(strong:empty) {display:none}
+.ts-play [role=status] p {margin-top:4px;font-size:.9rem}
+.ts-controls {display:flex;align-items:center;flex-wrap:wrap;gap:8px;margin-left:auto}
+.ts-controls button {min-height:40px;border:1px solid #ffffff67;border-radius:10px;padding:8px 14px;font-size:.88rem}
+.ts-controls [data-advance] {background:#ffdda0;color:#123b30;font-weight:650;border-color:transparent}
+.ts-pool {display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:14px 9px;margin:6px 0 16px}
+.ts-pool [data-option] {padding:6px 10px;min-height:44px;min-width:50px;background:#ffffff13;border:1px solid #ffffff80;border-radius:10px;font-weight:600}
+.ts-pool [data-option]:has(.ts-tile) {padding:4px 4px 10px;min-width:0}
+.ts-pool .ts-hand {margin:0}
+.ts-board .ts-pool .ts-hand .ts-tile {width:clamp(30px,9cqw,40px)}
+.ts-pool [aria-pressed=true] {background:var(--gold);color:#173c2f}
+.ts-board button.is-miss {outline:3px dashed #ffb798;outline-offset:1px}
+.ts-board button[aria-disabled=true] {cursor:default}
+@media (hover:hover) {
+  .ts-cut[aria-pressed=false]:not([aria-disabled]):hover .ts-tile {transform:translateY(-4px)}
+  .ts-controls button:hover,.ts-pool [data-option]:not([aria-disabled]):hover {border-color:var(--gold)}
+}
+@container (max-width:370px) {
+  .ts-task-meta {font-size:.76rem}
+  .ts-board .ts-hand:has(.ts-block) {gap:23px 12px}
+  .ts-task>strong {font-size:1rem}
+  .ts-controls button {padding:7px 10px;font-size:.82rem}
+  .ts-pool {gap:10px 5px}
+}
+@media (prefers-reduced-motion:reduce){.ts-cut .ts-tile {transition:none}}
+@media(max-width:820px){
+  .ts-hero {padding-bottom:24px}
+  .ts-demo {margin-top:20px}
+  .ts-hand {row-gap:20px}
+  .ts-tile {width:clamp(29px,6.8vw,38px)}
+}
+@media(max-width:520px){
+  .ts .ts-compare {font-size:.8rem}
+  .ts-compare :is(th,td) {padding:7px 4px}
+  .ts-options button {padding:9px 12px}
+  .ts-actions .ts-btn {width:100%}
+  .ts-section {padding:26px 0}
+  .ts .ts-hero h1:not(:lang(zh)) {font-size:clamp(1.9rem,8vw,2.5rem)}
+  .ts-hero .ts-hand {display:grid;grid-template-columns:repeat(3,auto);gap:20px 6px}
+  .ts-hero .ts-group {justify-content:center}
+  .ts-hero .ts-tile {width:clamp(26px,7.6vw,36px)}
+  .ts-hero h1:lang(zh) {font-size:clamp(1.7rem,8.4vw,2.3rem)}
+  [data-tilesense] .masthead {column-gap:6px}
+  [data-tilesense] .masthead .language-links {gap:5px}
+  [data-tilesense] .masthead .language-links svg {display:none}
+}

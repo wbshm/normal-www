@@ -1,0 +1,61 @@
+{
+  "id": "taiwan.firstwin",
+  "slug": "firstwin",
+  "diagram": "123m 789m 456p 123s 68s 55z 1z",
+  "updated": "2026-12-13",
+  "related": [
+    "melds",
+    "tai",
+    "waits"
+  ],
+  "copy": {
+    "zh": {
+      "title": "十六张第一手，打哪张才能听七条？",
+      "lead": "先把四组完整顺子和白板眼留下，再看六八条与孤张东。",
+      "walkthrough": "摸牌后共十七张，打东回到十六张。六八条只缺七条。补进七条后形成五组顺子与一对眼。",
+      "pitfall": "单听一种牌不等于只有一张可胡，还要扣掉已见的七条。",
+      "question": "若牌河已有两张七条，自己再摸到七条，和别人打七条有什么不同？",
+      "answer": "原本还剩两张未见。自己摸进叫自摸，别人打出可按桌规胡其舍牌。两种方式都补成六七八条，算台时要区分来源。",
+      "principles": [
+        "只差最后 1 张就能胡牌，叫听牌。跟着这手牌走一遍！"
+      ],
+      "notes": {}
+    },
+    "ja": {
+      "title": "台湾麻雀の最初の一手、七索待ちにするには？",
+      "lead": "完成した順子四つと白の雀頭を残し、六八索と東を見ます。",
+      "walkthrough": "17枚から東を切ると16枚。六八索は七索だけで完成し、5面子と1雀頭がそろいます。",
+      "pitfall": "待ちが1種類でも残り1枚とは限りません。",
+      "question": "河に七索が2枚。自分で七索を引く場合と他家が切る場合の違いは？",
+      "answer": "残りは最大2枚です。自分ならツモ、相手の打牌なら卓の条件に従ってロン。どちらも六七八索ですが台数計算で区別します。",
+      "principles": [
+        "あと1枚でアガれる状態を聴牌（テンパイ）といいます。1局流れを体験しよう！"
+      ],
+      "notes": {}
+    },
+    "en": {
+      "title": "Your first 16-tile hand: how do you wait on 7 bamboo?",
+      "lead": "Set aside the four runs and the white pair. Compare 6–8 bamboo with the lone East.",
+      "walkthrough": "Discard East from 17 tiles. The remaining 16 need 7 bamboo between 6 and 8. That completes five runs and one pair.",
+      "pitfall": "One type of winning tile can still have several copies left.",
+      "question": "Two 7 bamboo are in the river. How does drawing one yourself differ from claiming a discard?",
+      "answer": "Two copies were unseen. Both paths complete 6–7–8 bamboo. Record whether you won by self-draw or discard before counting tai.",
+      "principles": [
+        "One tile away from winning is tenpai. Play through one full 16-tile hand!"
+      ],
+      "notes": {}
+    },
+    "zh-tw": {
+      "title": "十六張第一手，打哪張才能聽七條？",
+      "lead": "先把四組完整順子和白板眼留下，再看六八條與孤張東。",
+      "walkthrough": "摸牌後共十七張，打東回到十六張。六八條只缺七條。補進七條後形成五組順子與一對眼。",
+      "pitfall": "單聽一種牌不等於只有一張可胡，還要扣掉已見的七條。",
+      "question": "若牌河已有兩張七條，自己再摸到七條，和別人打七條有什麼不同？",
+      "answer": "原本還剩兩張未見。自己摸進叫自摸，別人打出可按桌規胡其捨牌。兩種方式都補成六七八條，算台時要區分來源。",
+      "principles": [
+        "只差最後 1 張就能胡牌，叫聽牌。跟著這手牌走一遍！"
+      ],
+      "notes": {}
+    }
+  }
+}

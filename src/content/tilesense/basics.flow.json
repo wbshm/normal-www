@@ -1,0 +1,85 @@
+{
+  "id": "basics.flow",
+  "slug": "flow",
+  "diagram": "123m 456m 789p 34s 55z",
+  "updated": "2026-12-13",
+  "related": [
+    "tiles",
+    "calls",
+    "shanten"
+  ],
+  "copy": {
+    "zh": {
+      "title": "轮到我时，先摸还是先打？",
+      "lead": "一般轮到自己先摸一张，再打出一张。庄家起手多一张，第一巡直接打。",
+      "walkthrough": "图中是 13 张。摸进二条可以补成二三四条。若摸进孤立的北，打北就回到原来的 13 张，保留二、五条的听口。",
+      "pitfall": "凑成四组一对后仍须检查起和条件，不能只看张数。",
+      "question": "上家打出二条，你用它和牌，还要再摸一张吗？",
+      "answer": "不用。符合规则并宣告和牌就结束这手。若只是吃二条，则接着打出一张。",
+      "principles": [
+        "麻将一般是 4 个人围着一张桌子打。",
+        "轮到你时，先摸一张，再打出一张。",
+        "大家按逆时针轮流摸打。你打完，轮到你右手边的下家。",
+        "自己摸到最后一张、胡了，叫自摸。"
+      ],
+      "notes": {
+        "mcr": "摸到花牌时先补花，再检查手牌张数，花牌不算在起和八番内。",
+        "riichi": "这手两面听，但白板作将不能做平和。荣和前另外检查役和振听。"
+      }
+    },
+    "ja": {
+      "title": "自分の番はツモと打牌のどちらが先？",
+      "lead": "普通は1枚引いて1枚切ります。親は最初から1枚多いので最初の打牌から始めます。",
+      "walkthrough": "図は13枚。二索なら二三四索が完成。孤立した北を引いてそのまま切れば、二・五索待ちの13枚に戻ります。",
+      "pitfall": "4面子と1雀頭ができても、アガる条件は別に確認します。",
+      "question": "上家が切った二索でアガる場合、もう1枚引きますか？",
+      "answer": "引きません。条件を満たしてアガれば終了です。チーだけなら次は打牌です。",
+      "principles": [
+        "麻雀はふつう 4人 で卓を囲んで遊びます。",
+        "自分の番では、1枚 ツモ して、1枚 捨て ます。",
+        "反時計回りに順番が回ります。あなたの次は右隣の 下家 です。",
+        "自分で引いた牌で和了ることを ツモ といいます。"
+      ],
+      "notes": {
+        "mcr": "花牌は補充してから枚数を確認します。花は8点の条件に含めません。",
+        "riichi": "両面でも白の雀頭では平和になりません。ロンの前に役とフリテンを確認します。"
+      }
+    },
+    "en": {
+      "title": "Do you draw or discard first?",
+      "lead": "Normally draw one tile and discard one. The dealer starts with an extra tile and makes the first discard.",
+      "walkthrough": "Start with these 13 tiles. A 2 bamboo completes 2–3–4. Draw and discard a lone North instead and you return to 13 tiles, waiting on 2 or 5 bamboo.",
+      "pitfall": "Check the winning requirements as well as the four sets and pair.",
+      "question": "If you win on the player to your left’s 2 bamboo, should you draw again?",
+      "answer": "No. A valid win ends the hand. If you only call a chow, discard next.",
+      "principles": [
+        "Mahjong is usually played by 4 players around a table.",
+        "On your turn, draw one tile, then discard one.",
+        "Turns go counter-clockwise. After you, it's the player on your right — the next player.",
+        "Winning on a tile you draw yourself is a self-draw."
+      ],
+      "notes": {
+        "mcr": "Replace a flower before counting your hand. Flower points cannot satisfy the 8-fan minimum.",
+        "riichi": "The white pair prevents pinfu despite the open wait. Check yaku and furiten before ron."
+      }
+    },
+    "zh-tw": {
+      "title": "輪到我時，先摸還是先打？",
+      "lead": "一般輪到自己先摸一張，再打出一張。莊家起手多一張，第一巡直接打。",
+      "walkthrough": "圖中是 13 張。摸進二條可以補成二三四條。若摸進孤立的北，打北就回到原來的 13 張，保留二、五條的聽牌張。",
+      "pitfall": "湊成四組一對後仍須檢查起和條件，不能只看張數。",
+      "question": "上家打出二條，你用它和牌，還要再摸一張嗎？",
+      "answer": "不用。符合規則並宣告和牌就結束這手。若只是吃二條，則接著打出一張。",
+      "principles": [
+        "麻將一般是 4 個人圍著一張桌子打。",
+        "輪到你時，先摸一張，再打出一張。",
+        "大家按逆時針輪流摸打。你打完，輪到你右手邊的下家。",
+        "自己摸到最後一張、胡了，叫自摸。"
+      ],
+      "notes": {
+        "mcr": "摸到花牌時先補花，再檢查手牌張數，花牌不算在起和八番內。",
+        "riichi": "這手兩面聽，但白板作將不能做平和。榮和前另外檢查役和振聽。"
+      }
+    }
+  }
+}

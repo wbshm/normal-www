@@ -1,0 +1,81 @@
+{
+  "id": "efficiency.complex",
+  "slug": "complex",
+  "diagram": "23456s",
+  "updated": "2026-12-13",
+  "related": [
+    "partials",
+    "waits",
+    "blocks"
+  ],
+  "copy": {
+    "zh": {
+      "title": "复合形为什么能听三种牌？",
+      "lead": "将连续五张牌从两头分别拆开，再合并所有能补成两组顺子的牌种。",
+      "walkthrough": "拆成二三四和五六，等四、七条。拆成二三和四五六，等一、四条。合并为一、四、七条。",
+      "pitfall": "四条在两种拆法中重复，而且手里已有一张。",
+      "question": "若场上未见额外牌，共多少张可以完成两组顺子？",
+      "answer": "一条 4 张，四条 3 张，七条 4 张，共 11 张。只按一种拆法会漏掉一端。",
+      "principles": [
+        "3、4 张挨在一起、能拆成好几种样子的组合，叫复合形。",
+        "2-3-4-5 条可以看成 2-3-4 + 5，也能看成 2 + 3-4-5。",
+        "拆法多，能接的牌就多。复合形的进张往往比单个搭子多得多。"
+      ],
+      "notes": {
+        "riichi": "自己打过一条，四条与七条也受振听约束。",
+        "mcr": "进一条凑出一二三和四五六，可以考虑连六；若进四条则重新计番。"
+      }
+    },
+    "ja": {
+      "title": "複合形の三面待ちはどう見つける？",
+      "lead": "5連形を左右から分け、二つの順子になる牌をまとめます。",
+      "walkthrough": "二三四と五六なら四・七索。二三と四五六なら一・四索。合わせて一・四・七索です。",
+      "pitfall": "四索は両方に登場し、手の中にも1枚あります。",
+      "question": "ほかに見えていないとき、何枚で二つの順子になりますか？",
+      "answer": "一索4枚、四索3枚、七索4枚の計11枚。一方の分解だけでは端を見落とします。",
+      "principles": [
+        "3〜4枚が近くに集まり、いくつもの見方ができる形を 複合形 といいます。",
+        "2-3-4-5索は、2-3-4＋5とも、2＋3-4-5とも見られます。",
+        "見方が多いほど、くっつく牌も多くなります。複合形は単独のターツより有効牌がずっと多いことがほとんどです。"
+      ],
+      "notes": {
+        "riichi": "自分で一索を切っていれば四・七索もフリテンです。",
+        "mcr": "一索なら一二三と四五六で連六。四索なら点を数え直します。"
+      }
+    },
+    "en": {
+      "title": "How does a five-tile run create three waits?",
+      "lead": "Break the shape from both ends and combine the tile types that complete two runs.",
+      "walkthrough": "Read 234 plus 56 for 4 or 7 bamboo. Read 23 plus 456 for 1 or 4. The combined list is 1, 4 and 7.",
+      "pitfall": "The 4 appears twice on the list and you already hold one.",
+      "question": "How many copies complete the two runs if nothing else is visible?",
+      "answer": "Four 1s, three 4s and four 7s give eleven. Reading from only one end misses a wait.",
+      "principles": [
+        "3 or 4 tiles close together that can be read several ways form a complex shape.",
+        "2-3-4-5 Bamboo can be 2-3-4 + 5, or 2 + 3-4-5.",
+        "More ways to read it means more tiles that fit. Complex shapes usually have far more effective tiles than a single partial."
+      ],
+      "notes": {
+        "riichi": "A 1 bamboo in your river also prevents ron on 4 and 7.",
+        "mcr": "A 1 yields 123 and 456 for Short Straight. Score a 4 separately."
+      }
+    },
+    "zh-tw": {
+      "title": "複合形為什麼能聽三種牌？",
+      "lead": "將連續五張牌從兩頭分別拆開，再合併所有能補成兩組順子的牌種。",
+      "walkthrough": "拆成二三四和五六，等四、七條。拆成二三和四五六，等一、四條。合併為一、四、七條。",
+      "pitfall": "四條在兩種拆法中重複，而且手裡已有一張。",
+      "question": "若場上未見額外牌，共多少張可以完成兩組順子？",
+      "answer": "一條 4 張，四條 3 張，七條 4 張，共 11 張。只按一種拆法會漏掉一端。",
+      "principles": [
+        "3、4 張挨在一起、能拆成好幾種樣子的組合，叫複合形。",
+        "2-3-4-5 條可以看成 2-3-4 + 5，也能看成 2 + 3-4-5。",
+        "拆法多，能接的牌就多。複合形的進張往往比單個搭子多得多。"
+      ],
+      "notes": {
+        "riichi": "自己打過一條，四條與七條也受振聽約束。",
+        "mcr": "進一條湊出一二三和四五六，可以考慮連六；若進四條則重新計番。"
+      }
+    }
+  }
+}

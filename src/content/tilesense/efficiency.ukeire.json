@@ -1,0 +1,77 @@
+{
+  "id": "efficiency.ukeire",
+  "slug": "ukeire",
+  "diagram": "123m 789m 456p 23s 66z",
+  "updated": "2026-12-13",
+  "related": [
+    "shanten",
+    "partials",
+    "waits"
+  ],
+  "copy": {
+    "zh": {
+      "title": "什么是有效牌？怎样算出还剩几张？",
+      "lead": "先找出能降低向听数的牌种，再从每种的四张里减去手牌和桌上已经看见的张数。",
+      "walkthrough": "三组顺子和一对发已经就位。二三条需要一条或四条。没见过它们时最多 8 张；若牌河有两张一条和一张四条，还剩 2 + 3 = 5 张未见。",
+      "pitfall": "未见牌也可能在其他人手中。把两种牌写成两张，或只数种类不扣已见牌，都会高估或低估选择。",
+      "question": "沿用上面的牌河，又看到别人打出一张四条。形状和张数分别怎么变？",
+      "answer": "仍是两面听，牌形没有变。现在一条与四条各剩 2 张未见，共 4 张。枚数变化不会把听牌变回一向听。",
+      "principles": [
+        "摸到后能让向听数变小的牌，叫进张。",
+        "同一种牌，一副麻将里一共有 4 张。"
+      ],
+      "notes": {
+        "mcr": "以上是牌形成型的张数。八番门槛可能让两端的实际和牌价值不同，检查各自形成的番种后再决定是否报和。",
+        "riichi": "若一条曾被自己打出，四条也不能荣和，但仍可自摸。"
+      }
+    },
+    "ja": {
+      "title": "受け入れ枚数の数え方",
+      "lead": "シャンテン数を下げる牌を探し、各4枚から手牌と場に見えている分を引きます。",
+      "walkthrough": "順子が三つと發の対子。二三索は一索か四索で完成します。どちらも見えていなければ最大8枚。河に一索2枚と四索1枚なら、残りは2＋3＝5枚です。",
+      "pitfall": "見えていない牌は他家の手の中にもあります。2種類を2枚と数えたり、場に出た分を引き忘れたりしないようにしましょう。",
+      "question": "ここから、さらに四索が1枚切られました。待ちと残り枚数はどう変わりますか？",
+      "answer": "両面待ちのまま、一索と四索が各2枚で計4枚。残り枚数が減ってもテンパイから1シャンテンに戻るわけではありません。",
+      "principles": [
+        "引くとシャンテン数が下がる牌を 有効牌 といいます。",
+        "同じ牌は1セットに 4枚 あります。"
+      ],
+      "notes": {
+        "mcr": "これは形を完成させる枚数です。両端で役の組み合わせが変わることがあるので、花を除く8点をそれぞれ確認します。",
+        "riichi": "一索を自分で切っていれば四索もロンできません。ツモは可能です。"
+      }
+    },
+    "en": {
+      "title": "What is ukeire? Count the tiles that help",
+      "lead": "Find the tile types that reduce shanten. For each type, start with four copies and subtract what you hold and what you can see.",
+      "walkthrough": "Three runs and a pair of green dragons are set. The 2–3 bamboo needs a 1 or 4. That gives eight potential copies. Two visible 1s and one visible 4 leave 2 + 3 = 5 unseen.",
+      "pitfall": "Two types can mean as many as eight copies. Unseen tiles might be in other hands, so this count cannot tell you exactly what is left in the wall.",
+      "question": "One more 4 bamboo is discarded. What happens to the shape and the count?",
+      "answer": "The wait stays two-sided. Two 1s and two 4s are unseen, for a total of four. A smaller pool of draws does not change the structural distance to tenpai.",
+      "principles": [
+        "Tiles that lower your shanten when you draw them are effective tiles.",
+        "Each tile comes in 4 copies in a set."
+      ],
+      "notes": {
+        "mcr": "Count shape completions first. Score each end separately because one end can fall short of 8 fan even when the other qualifies.",
+        "riichi": "If one discarded 1 bamboo was yours, furiten also blocks ron on 4. You can still self-draw."
+      }
+    },
+    "zh-tw": {
+      "title": "什麼是有效牌？怎樣算出還剩幾張？",
+      "lead": "先找出能降低向聽數的牌種，再從每種的四張裡減去手牌和桌上已經看見的張數。",
+      "walkthrough": "三組順子和一對發已經就位。二三條需要一條或四條。沒見過它們時最多 8 張；若牌河有兩張一條和一張四條，還剩 2 + 3 = 5 張未見。",
+      "pitfall": "未見牌也可能在其他人手中。把兩種牌寫成兩張，或只數種類不扣已見牌，都會高估或低估選擇。",
+      "question": "沿用上面的牌河，又看到別人打出一張四條。形狀和張數分別怎麼變？",
+      "answer": "仍是兩面聽，牌形沒有變。現在一條與四條各剩 2 張未見，共 4 張。枚數變化不會把聽牌變回一向聽。",
+      "principles": [
+        "摸到後能讓向聽數變小的牌，叫進張。",
+        "同一種牌，一副麻將裡一共有 4 張。"
+      ],
+      "notes": {
+        "mcr": "以上是牌形成型的張數。八番門檻可能讓兩端的實際和牌價值不同，檢查各自形成的番種後再決定是否報和。",
+        "riichi": "若一條曾被自己打出，四條也不能榮和，但仍可自摸。"
+      }
+    }
+  }
+}

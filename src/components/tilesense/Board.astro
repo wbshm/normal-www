@@ -1,0 +1,57 @@
+---
+import {tileGroups,tileName,words,type Game,type Language} from '../../lib/tilesense';
+import {ui,outcomes,sequence} from '../../lib/tilesense-practice';
+import Hand from './Hand.astro';
+interface Props {game:Game;lang:Language;hand:string;mode:string;topic?:string;hero?:boolean}
+const {game,lang,hand,mode,topic,hero=false}=Astro.props;
+const t=words[lang], x=ui[lang];
+const table=mode==='partials' ? outcomes(hand,lang) : undefined;
+const steps = topic && !table ? sequence(topic,hand,lang) : undefined;
+const names=tileGroups(hand).map(g=>g.map(v=>tileName(v,lang)).join(lang==='en'?', ':'、')).join('  /  ');
+---
+<div class:list={['ts-board',{'ts-demo':hero}]} data-large={tileGroups(hand).flat().length>14 ? "" : undefined} data-discards={table && JSON.stringify(table)} data-steps={steps && JSON.stringify(steps)}>
+  {steps && <div class="ts-task" hidden>
+    <div class="ts-task-meta"><span></span><span></span></div>
+    <strong tabindex="-1"></strong>
+  </div>}
+  <Hand {game} {lang} {hand}/>
+  {hero?<strong>{t.prompt}</strong>:<p>{names}</p>}
+  {steps?.map(({diagram},i)=>diagram!==hand &&
+    <template data-stage={i}><Hand {lang} {game} hand={diagram}/></template>)}
+  {steps && <div class="ts-play" hidden data-keep={x.continuePick} data-hit={x.correct}>
+    {steps.map(({type,options},i)=>options && <div class="ts-pool" data-pool={i} hidden>
+      {options.map(option=><button type="button" data-option={option} aria-pressed="false">
+        {type==='draw'?<Hand {lang} {game} hand={option}/>:option}
+      </button>)}
+    </div>)}
+    <div class="ts-play-footer">
+      <div role="status" aria-atomic="true"><strong></strong><p></p></div>
+      <div class="ts-controls">
+        <button type="button" data-reset>{x.reset}</button>
+        <button type="button" data-advance hidden>{x.step} →</button>
+      </div>
+    </div>
+  </div>}
+  {table && <div class="ts-decision" hidden>
+    <p class="ts-instruction">{x.pick}</p>
+    <div role="status" aria-atomic="true">
+      <strong></strong><p></p><p></p>
+    </div>
+    <button type="button" data-reset hidden>{x.reset}</button>
+  </div>}
+  {mode==='ukeire' && <div class="ts-counter" hidden>
+    <strong>{x.visible}</strong>
+    <div class="ts-counts">
+      {['1s','4s'].map((code,i)=>{
+        const name=tileName(code,lang);
+        return <div class="ts-stepper">
+          <span>{name}</span>
+          <button type="button" data-step="-1" aria-label={x.less+' '+name}>−</button>
+          <b>{(game==='taiwan'?3:2)-i}</b>
+          <button type="button" data-step="1" aria-label={x.more+' '+name}>+</button>
+        </div>
+      })}
+    </div>
+    <div role="status">{t.left}　<b></b></div>
+  </div>}
+</div>

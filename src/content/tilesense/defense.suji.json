@@ -1,0 +1,81 @@
+{
+  "id": "defense.suji",
+  "slug": "suji",
+  "diagram": "23m 4m 7777p",
+  "updated": "2026-12-13",
+  "related": [
+    "safe",
+    "rank",
+    "defense-review"
+  ],
+  "copy": {
+    "zh": {
+      "title": "筋与壁到底能排除什么？",
+      "lead": "筋研究两面听的另一端。壁利用同一种牌只有四张的事实，排除需要它的组合。",
+      "walkthrough": "二三万两端是一四万。若四张七筒都已在自己手里，对手手中就不可能有六七筒搭子。",
+      "pitfall": "壁只排除用到那张牌的组合。看不见七筒并不等于七筒已经用完。",
+      "question": "七筒全部在自己手中，八筒还可能让对手和牌吗？",
+      "answer": "可能。对手可以拿一对八筒等第三张，整个组合不需要七筒。",
+      "principles": [
+        "对手听两面时，会等 2 种牌：2-3 万等 1 万和 4 万。",
+        "壁：某张牌 4 张都见到了，靠它的搭子就凑不成。"
+      ],
+      "notes": {
+        "riichi": "对手打过四万，振听可排除他用二三万荣和一万，不能排除单骑一万。",
+        "mcr": "没有舍牌振听，四万在对手牌河也无法排除他用二三万和一万。四张七筒形成的壁仍有用。",
+        "taiwan": "台麻不能用日麻的筋直接排除两面。五组目标下仍只有四张七筒，壁的扣牌方法不变。"
+      }
+    },
+    "ja": {
+      "title": "筋と壁で何が消える？",
+      "lead": "筋は両面の反対側を見ます。壁は同じ牌が4枚しかないことを使い、必要な組み合わせを消します。",
+      "walkthrough": "二三萬の両端は一・四萬。七筒4枚を自分が持っていれば、相手は六七筒を持てません。",
+      "pitfall": "壁で消えるのはその牌を使う形だけです。見えない牌と使い切った牌も区別します。",
+      "question": "七筒4枚が自分の手にあっても八筒でアガられることは？",
+      "answer": "あります。八筒の対子に3枚目を待つ形なら七筒を使いません。",
+      "principles": [
+        "両面待ちは2種類：2-3萬は1萬と4萬を待ちます。",
+        "壁：ある牌が4枚とも見えていれば、その牌を使うターツは作れません。"
+      ],
+      "notes": {
+        "riichi": "相手が四萬を切っていれば二三萬からの一萬ロンは消えますが、一萬単騎は残ります。",
+        "mcr": "捨て牌フリテンがないため四萬が河にあっても一萬を消せません。七筒の壁は使えます。",
+        "taiwan": "台湾で筋だけでは両面を消せません。5面子でも七筒は4枚なので壁は使えます。"
+      }
+    },
+    "en": {
+      "title": "What do suji and walls rule out?",
+      "lead": "Suji checks the other end of a two-sided wait. A wall eliminates shapes that require unavailable copies.",
+      "walkthrough": "2–3 characters waits on 1 or 4. If you hold all four 7 dots, nobody can hold 6–7 dots.",
+      "pitfall": "A wall rules out only shapes using the blocked tile. An unseen tile is very different from an exhausted one.",
+      "question": "If you hold all four 7 dots, can 8 dots still complete a hand?",
+      "answer": "Yes. Someone holding a pair of 8 dots could use a third without needing any 7s.",
+      "principles": [
+        "A two-sided wait takes 2 kinds: 2-3 Characters waits on 1 and 4.",
+        "Wall: when all 4 copies of a tile are visible, partials that need it can't exist."
+      ],
+      "notes": {
+        "riichi": "A discarded 4 bars ron on 1 from 2–3, but a single wait on 1 remains possible.",
+        "mcr": "Without discard furiten, the 4 cannot rule out a win on 1. The physical wall of 7 dots still works.",
+        "taiwan": "Do not eliminate the two-sided wait using suji. Five sets still draw from only four 7 dots, so the wall applies."
+      }
+    },
+    "zh-tw": {
+      "title": "筋與壁到底能排除什麼？",
+      "lead": "筋研究兩面聽的另一端。壁利用同一種牌只有四張的事實，排除需要它的組合。",
+      "walkthrough": "二三萬兩端是一四萬。若四張七筒都已在自己手裡，對手手中就不可能有六七筒搭子。",
+      "pitfall": "壁只排除用到那張牌的組合。看不見七筒並不等於七筒已經用完。",
+      "question": "七筒全部在自己手中，八筒還可能讓對手和牌嗎？",
+      "answer": "可能。對手可以拿一對八筒等第三張，整個組合不需要七筒。",
+      "principles": [
+        "對手聽兩面時，會等 2 種牌：2-3 萬等 1 萬和 4 萬。",
+        "壁：某張牌 4 張都見到了，靠它的搭子就湊不成。"
+      ],
+      "notes": {
+        "riichi": "對手打過四萬，振聽可排除他用二三萬榮和一萬，不能排除單騎一萬。",
+        "mcr": "沒有捨牌振聽，四萬在對手牌河也無法排除他用二三萬和一萬。四張七筒形成的壁仍有用。",
+        "taiwan": "台麻不能用日麻的筋直接排除兩面。五組目標下仍只有四張七筒，壁的扣牌方法不變。"
+      }
+    }
+  }
+}

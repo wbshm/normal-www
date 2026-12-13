@@ -1,0 +1,77 @@
+{
+  "id": "push.wall",
+  "slug": "wall",
+  "diagram": "23s 79p 4m",
+  "updated": "2026-12-13",
+  "related": [
+    "distance",
+    "expected-value",
+    "factors"
+  ],
+  "copy": {
+    "zh": {
+      "title": "终盘还值得打危险牌吗？",
+      "lead": "先估计自己还有几次摸牌，再判断需要几次有效进张。",
+      "walkthrough": "二三条和七九筒都还需补牌。若只剩一次自己摸牌，即使摸到八筒，也只完成其中一组。",
+      "pitfall": "牌墙有八张，不等于自己有八次摸牌。",
+      "question": "四人按顺序摸牌，轮到你时还剩八张可摸，无鸣牌、补牌或提前结束，你能摸几次？",
+      "answer": "两次，分别是第 1 张和第 5 张。若还要连续改进两步，余地很小。",
+      "principles": [
+        "牌墙剩得越少，你能摸牌的次数越少，胡牌机会越小。",
+        "同一手牌，开局时值得攻，到最后几巡可能就不值得。"
+      ],
+      "notes": {
+        "mcr": "花牌需要补摸。计算剩余次数时要说明是否已经扣除补花和杠后的补牌。",
+        "taiwan": "先按桌规扣掉保留牌，再数实际能摸的次数。补花或有人碰牌都会改变轮次。"
+      }
+    },
+    "ja": {
+      "title": "終盤に危険牌を切る価値はある？",
+      "lead": "自分の残りツモ回数と必要な有効牌の回数を比べます。",
+      "walkthrough": "二三索と七九筒が未完成。残りツモ1回なら八筒を引いても一方しか埋まりません。",
+      "pitfall": "山に8枚あっても自分が8回引けるわけではありません。",
+      "question": "4人で自分の番から残り8枚。鳴きや補充、途中終了がなければ何回引けますか？",
+      "answer": "1枚目と5枚目の2回です。2回とも有効牌が必要なら余裕がありません。",
+      "principles": [
+        "山が少ないほどツモ回数が減り、和了率も下がります。",
+        "同じ手でも、序盤なら押せて、終盤では押せないことがあります。"
+      ],
+      "notes": {
+        "mcr": "花や槓の補充があると回数が変わるので、補充分を引いたか確認します。",
+        "taiwan": "卓の取り決めで残す牌を除きます。花の補充やポンで巡目が変わります。"
+      }
+    },
+    "en": {
+      "title": "How many chances remain late in a hand?",
+      "lead": "Compare your own remaining draws with the number of improvements required.",
+      "walkthrough": "Both 2–3 bamboo and 7–9 dots are incomplete. With one draw left even an 8 dot fills just one block.",
+      "pitfall": "Eight tiles in the live wall do not give you eight turns.",
+      "question": "Four players draw in order starting with you. Eight draws remain with no calls, replacements or early finish. How many are yours?",
+      "answer": "Two, the first and fifth. A plan needing two successive improvements has little room for error.",
+      "principles": [
+        "The less wall is left, the fewer draws you get, and the lower your chance to win.",
+        "The same hand may be worth pushing early, but not in the last few turns."
+      ],
+      "notes": {
+        "mcr": "State whether the count already accounts for flower and kong replacements.",
+        "taiwan": "Exclude any reserved end of the wall under your table rules. Flowers and pungs alter the turn count."
+      }
+    },
+    "zh-tw": {
+      "title": "終盤還值得打危險牌嗎？",
+      "lead": "先估計自己還有幾次摸牌，再判斷需要幾次有效進張。",
+      "walkthrough": "二三條和七九筒都還需補牌。若只剩一次自己摸牌，即使摸到八筒，也只完成其中一組。",
+      "pitfall": "牌牆有八張，不等於自己有八次摸牌。",
+      "question": "四人按順序摸牌，輪到你時還剩八張可摸，無鳴牌、補牌或提前結束，你能摸幾次？",
+      "answer": "兩次，分別是第 1 張和第 5 張。若還要連續改進兩步，餘地很小。",
+      "principles": [
+        "牌牆剩得越少，你能摸牌的次數越少，胡牌機會越小。",
+        "同一手牌，開局時值得攻，到最後幾巡可能就不值得。"
+      ],
+      "notes": {
+        "mcr": "花牌需要補摸。計算剩餘次數時要說明是否已經扣除補花和槓後的補牌。",
+        "taiwan": "先按桌規扣掉保留牌，再數實際能摸的次數。補花或有人碰牌都會改變輪次。"
+      }
+    }
+  }
+}

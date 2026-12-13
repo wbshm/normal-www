@@ -1,0 +1,65 @@
+{
+  "id": "riichi.yaku",
+  "slug": "yaku",
+  "diagram": "555z 123m 456m 789p 22s",
+  "updated": "2026-12-13",
+  "related": [
+    "furiten",
+    "scoring",
+    "when"
+  ],
+  "copy": {
+    "zh": {
+      "title": "有宝牌就能和牌吗？",
+      "lead": "至少需要一个役。宝牌能在已有役的基础上加番，单独不能满足起和条件。",
+      "walkthrough": "白板刻子本身是役牌，碰出来也有效。若有两张宝牌且不计其他役，就从 1 番加到 3 番。",
+      "pitfall": "门清听牌不会自动变成立直，还需满足条件并宣告。",
+      "question": "把白板刻子换成碰出的北风刻子，南场西家，其余牌如图，通常荣和且无特殊役。还有役吗？",
+      "answer": "没有。北既非自风也非场风，手中还有幺九牌，已副露也不能立直。即使有宝牌也不能荣和。",
+      "principles": [
+        "日本立直最重要的铁则：无役不能胡！手牌必须至少有 1 个 役。",
+        "注意：宝牌（Dora）不算役！只有先有役，宝牌才能帮忙加番。"
+      ],
+      "notes": {}
+    },
+    "ja": {
+      "title": "ドラがあればアガれる？",
+      "lead": "最低一つ役が必要です。ドラは役があるときに飜数を増やします。",
+      "walkthrough": "白の刻子はポンしても役牌です。ほかの役がなければ白1飜にドラ2枚を足して3飜になります。",
+      "pitfall": "門前テンパイだけではリーチになりません。条件を満たして宣言します。",
+      "question": "南場の西家で白をポンした北に替えます。図の残りは同じで特殊な状況のないロンなら役はありますか？",
+      "answer": "ありません。北は自風でも場風でもなく、端牌があり、鳴いていてリーチもできません。ドラだけではロンできません。",
+      "principles": [
+        "リーチの鉄則は 1飜縛り。役がないと和了できません！",
+        "ドラは役になりません！別の役があるときにだけ打点を増やします。"
+      ],
+      "notes": {}
+    },
+    "en": {
+      "title": "Can dora alone let you win?",
+      "lead": "You need at least one yaku. Dora add han only after the hand qualifies.",
+      "walkthrough": "The white dragon triplet supplies one yaku even if called. With two dora and no other yaku that gives three han.",
+      "pitfall": "A closed ready hand is not automatically riichi. You must legally declare it.",
+      "question": "Replace the whites with an open North triplet. You sit West in the South round. Is there a yaku for an ordinary ron with no situational bonuses?",
+      "answer": "No. North is neither seat nor round wind. The terminals exclude all simples and the call prevents riichi. Dora cannot rescue this hand.",
+      "principles": [
+        "Rule #1 in Riichi: you need at least 1 yaku to win — no yaku, no win!",
+        "Dora is NOT a yaku — it only adds han once you already have a valid yaku."
+      ],
+      "notes": {}
+    },
+    "zh-tw": {
+      "title": "有寶牌就能和牌嗎？",
+      "lead": "至少需要一個役。寶牌能在已有役的基礎上加番，單獨不能滿足起和條件。",
+      "walkthrough": "白板刻子本身是役牌，碰出來也有效。若有兩張寶牌且不計其他役，就從 1 番加到 3 番。",
+      "pitfall": "門清聽牌不會自動變成立直，還需滿足條件並宣告。",
+      "question": "把白板刻子換成碰出的北風刻子，南場西家，其餘牌如圖，通常榮和且無特殊役。還有役嗎？",
+      "answer": "沒有。北既非自風也非場風，手中還有幺九牌，已副露也不能立直。即使有寶牌也不能榮和。",
+      "principles": [
+        "日本立直最重要的鐵則：無役不能胡！手牌必須至少有 1 個 役。",
+        "注意：寶牌（Dora）不算役！只有先有役，寶牌才能幫忙加番。"
+      ],
+      "notes": {}
+    }
+  }
+}

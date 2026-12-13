@@ -1,0 +1,81 @@
+{
+  "id": "push.ev",
+  "slug": "expected-value",
+  "diagram": "34p 5s 4z",
+  "updated": "2026-12-13",
+  "related": [
+    "factors",
+    "wall",
+    "push-review"
+  ],
+  "copy": {
+    "zh": {
+      "title": "如何算一次进攻的简化期望？",
+      "lead": "用概率乘以得分或损失，再把两项相减。以下概率仅为练习设定。",
+      "walkthrough": "打五条推进，假设 20% 得 4000 分，10% 失 6000 分，其他结果按零算。期望为 800 − 600 = 200 分。",
+      "pitfall": "实战的弃和也可能失分。这里只把打北防守设为零基准。",
+      "question": "若损失概率上升至 15%，其他不变，进攻还占优吗？",
+      "answer": "800 − 900 = −100 分，低于零基准。改变判断的是风险概率，三四筒的形状没变。",
+      "principles": [
+        "攻守可以算：继续打下去，平均能得多少分？",
+        "期望＝胡牌机会 × 得分 － 点炮机会 × 失分。",
+        "数字是估计的，但算一算能看清：哪一项最关键。"
+      ],
+      "notes": {
+        "mcr": "把例题数字换成当前局面实际能成立的番种得分。达不到八番的分支不能算和牌收入。",
+        "taiwan": "分开计算胡别人打出的牌与自摸各家的分值。不同桌规的底、台会改变假设收益。"
+      }
+    },
+    "ja": {
+      "title": "押したときの期待値をどう計算する？",
+      "lead": "得点と損失に各確率を掛けて差を取ります。数値は練習用の仮定です。",
+      "walkthrough": "五索を切り20%で4000点、10%で6000点の損失、他は0とすると800−600＝200点です。",
+      "pitfall": "実際には降りても失点します。ここでは北を切る守備を0とします。",
+      "question": "損失の確率だけが15%になると押しが有利ですか？",
+      "answer": "800−900＝−100点。守備の基準を下回ります。三四筒の形は同じでも危険度で結論が変わります。",
+      "principles": [
+        "押し引きは計算できます：押したら平均で何点得られる？",
+        "期待値＝和了率 × 得点 － 放銃率 × 失点。",
+        "数字は見積もりですが、計算するとどの要素が一番大事か見えてきます。"
+      ],
+      "notes": {
+        "mcr": "例の数値を実際の役の得点に置き換えます。8点に届かない形はアガリ収入に含めません。",
+        "taiwan": "ロンと自摸の各家の点を分けます。底と台の設定で利益が変わります。"
+      }
+    },
+    "en": {
+      "title": "How do you estimate the value of pushing?",
+      "lead": "Multiply each outcome by its assumed probability. These figures are for practice only.",
+      "walkthrough": "Cut 5 bamboo. A 20% chance of gaining 4,000 and a 10% chance of losing 6,000 with all else zero gives 800 − 600 = 200.",
+      "pitfall": "Folding can cost points too. Here cutting North to defend is set to zero for comparison.",
+      "question": "Does pushing still lead if only the loss probability rises to 15%?",
+      "answer": "800 − 900 = −100. It falls below the defensive baseline even though 3–4 dots has not changed.",
+      "principles": [
+        "You can calculate it: if you keep pushing, how many points do you gain on average?",
+        "Expected value = chance to win × points − chance to deal in × points lost.",
+        "The numbers are estimates, but doing the math shows which factor matters most."
+      ],
+      "notes": {
+        "mcr": "Use the actual scoring rules in place of the example values. Sub-eight-fan shapes cannot contribute a win.",
+        "taiwan": "Separate claimed wins from payments by each player on a self-draw. Use the agreed base and tai scale."
+      }
+    },
+    "zh-tw": {
+      "title": "如何算一次進攻的簡化期望？",
+      "lead": "用概率乘以得分或損失，再把兩項相減。以下概率僅為練習設定。",
+      "walkthrough": "打五條推進，假設 20% 得 4000 分，10% 失 6000 分，其他結果按零算。期望為 800 − 600 = 200 分。",
+      "pitfall": "實戰的棄和也可能失分。這裡只把打北防守設為零基準。",
+      "question": "若損失概率上升至 15%，其他不變，進攻還佔優嗎？",
+      "answer": "800 − 900 = −100 分，低於零基準。改變判斷的是風險概率，三四筒的形狀沒變。",
+      "principles": [
+        "攻守可以算：繼續打下去，平均能得多少分？",
+        "期望＝胡牌機會 × 得分 － 放槍機會 × 失分。",
+        "數字是估計的，但算一算能看清：哪一項最關鍵。"
+      ],
+      "notes": {
+        "mcr": "把例題數字換成當前局面實際能成立的番種得分。達不到八番的分支不能算和牌收入。",
+        "taiwan": "分開計算胡別人打出的牌與自摸各家的分值。不同桌規的底、台會改變假設收益。"
+      }
+    }
+  }
+}

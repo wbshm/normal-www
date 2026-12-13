@@ -16,7 +16,7 @@ const htmlFiles = files.filter((file) => file.endsWith('.html'));
 const sitemap = await readFile(new URL('sitemap.xml', root), 'utf8');
 const isMainSite = new URL(origin).hostname === 'wangrq.cn';
 const umamiSource = 'https://cloud.umami.is/script.js';
-const languageTags = { en: 'en', zh: 'zh-CN', de: 'de', ja: 'ja' };
+const languageTags = { en: 'en', zh: 'zh-CN', de: 'de', ja: 'ja', 'zh-tw': 'zh-TW' };
 const prefixFor = (locale) => locale === 'en' ? '' : `${locale}/`;
 const storeAppId = (url) => new URL(url).pathname.match(/\/id(\d+)\/?$/)?.[1];
 const appPageKinds = ['overview', 'privacy', 'support'];
@@ -24,11 +24,15 @@ const policyRoutes = [
   { prefix: '', locale: 'en' },
   { prefix: 'zh/', locale: 'zh-CN' },
   { prefix: 'ja/', locale: 'ja' },
+  { prefix: 'zh-tw/', locale: 'zh-TW' },
 ].map(({ prefix, locale }) => ({
   locale,
   file: `${prefix}apps/tilesense/privacy/index.html`,
   path: `${base}/${prefix}apps/tilesense/privacy/`,
 }));
+const primaryUrl = path => path.includes('/apps/tilesense/')
+  ? new URL(path.slice(base.length), 'https://wangrq.cn').href
+  : new URL(path, origin).href;
 let checkedLinks = 0;
 const decode = (value) => value.replace(/&amp;/g, '&').replace(/&#39;/g, "'").replace(/&quot;/g, '"');
 const attributes = (tag) => Object.fromEntries([...tag.matchAll(/([\w-]+)="([^"]*)"/g)].map((match) => [match[1], decode(match[2])]));
@@ -36,6 +40,7 @@ const attributes = (tag) => Object.fromEntries([...tag.matchAll(/([\w-]+)="([^"]
 function verifyScripts(html, label) {
   const scripts = [...html.matchAll(/<script\b([^>]*)>([\s\S]*?)<\/script>/gi)];
   const hasGallery = html.includes('data-screenshot-gallery');
+  const hasCourse = html.includes('data-directory=') && html.includes('<body data-tilesense');
   const hasPlanner = html.includes('data-bridge-planner');
   const expectsUmami = isMainSite && label !== '404.html';
   const executable = [];
@@ -45,7 +50,8 @@ function verifyScripts(html, label) {
     if (attrs.type === 'application/ld+json') {
       assert(!attrs.src, `${label}: JSON-LD script must not load an external src.`);
       const schema = JSON.parse(script[2]);
-      assert(hasPlanner || (html.includes('class="product-hero"') && schema['@type'] === 'SoftwareApplication'), `${label}: unexpected structured data.`);
+      assert(hasPlanner || (html.includes('data-course=') && ['LearningResource','Course','BreadcrumbList'].includes(schema['@type'])) ||
+        ((html.includes('class="product-hero"') || html.includes('class="ts-hero"')) && schema['@type'] === 'SoftwareApplication'), `${label}: unexpected structured data.`);
       continue;
     }
     if (attrs.src === umamiSource) {
@@ -61,10 +67,11 @@ function verifyScripts(html, label) {
     executable.push({ attrs, body: script[2] });
   }
   assert.equal(umamiCount, expectsUmami ? 1 : 0, `${label}: unexpected number of Umami scripts.`);
-  const expectedCount = (hasGallery ? 1 : 0) + (hasPlanner ? 1 : 0);
+  const expectedCount = (hasGallery ? 1 : 0) + (hasPlanner ? 1 : 0) + (hasCourse ? 1 : 0);
   assert.equal(executable.length, expectedCount, `${label}: unexpected number of client scripts.`);
   const allowedSources = new Set([
     ...(hasGallery ? [`${base}/scripts/screenshot-lightbox.js`] : []),
+    ...(hasCourse ? [`${base}/scripts/tilesense-learn.js`] : []),
     ...(hasPlanner ? [`${base}/scripts/brueckentage-planner.js`] : []),
   ]);
   for (const { attrs, body } of executable) {
@@ -79,7 +86,7 @@ function verifyAlternates(html, file, routes) {
   const expected = [...routes, { locale: 'x-default', path: routes.find((route) => route.locale === 'en').path }];
   assert.equal(alternates.length, expected.length, `${file}: incorrect number of language alternates.`);
   for (const target of expected) {
-    assert(alternates.some((link) => link.hreflang === target.locale && link.href === new URL(target.path, origin).href), `${file}: incorrect ${target.locale} alternate.`);
+    assert(alternates.some((link) => link.hreflang === target.locale && link.href === primaryUrl(target.path)), `${file}: incorrect ${target.locale} alternate.`);
   }
   const anchors = [...html.matchAll(/<a\b[^>]*>/g)].map((match) => attributes(match[0]));
   for (const target of routes.filter((route) => route.file !== file)) {
@@ -99,8 +106,8 @@ for (const file of htmlFiles) {
   assert(/name="description"\s+content="[^"]+"/.test(html), `${file}: description is required.`);
   const isBridgePage = html.includes('data-bridge-planner');
   if (file !== '404.html') {
-    assert(html.includes(`rel="canonical" href="${url.href}"`), `${file}: canonical URL mismatch.`);
-    assert(sitemap.includes(`<loc>${url.href}</loc>`), `${file}: missing from sitemap.`);
+    assert(html.includes(`rel="canonical" href="${primaryUrl(url.pathname)}"`), `${file}: canonical URL mismatch.`);
+    assert.equal(sitemap.includes(`<loc>${url.href}</loc>`), url.href === primaryUrl(url.pathname), `${file}: incorrect sitemap membership.`);
     const requiredLangs = isBridgePage ? ['de', 'en', 'x-default'] : ['en', 'zh-CN', 'x-default'];
     for (const lang of requiredLangs) {
       assert(html.includes(`hreflang="${lang}"`), `${file}: missing ${lang} alternate.`);
@@ -158,10 +165,86 @@ const bridgePairs = bridgeYears.flatMap((year) => [
     { locale: 'en', file: `apps/dayweave/bridge-days-${year}/${st.en}/index.html`, path: `${base}/apps/dayweave/bridge-days-${year}/${st.en}/` },
   ]),
 ]);
-const additionalPolicies = policyRoutes.filter((route) => route.locale !== 'en' && route.locale !== 'zh-CN');
+const { routes: curricula, lessons: lessonInfo } = JSON.parse(await readFile(new URL('../src/data/tilesense-courses.json', import.meta.url), 'utf8'));
+const localeKeys = ['en','zh','ja','zh-tw'];
+function verifyCourseMenu(html,count,file) {
+  const menu = html.match(/<aside class="ts-toc">([\s\S]*?)<\/aside>/)?.[1];
+  assert(menu && !html.includes('class="ts-entry"'),file+' must have one nested course menu');
+  assert.equal((menu.match(/class="ts-lesson-link"/g)??[]).length,count,file);
+  assert.equal((menu.match(/<details class="ts-unit"/g)??[]).length,7,file);
+  assert.equal((menu.match(/aria-current="page"/g)??[]).length,1,file);
+  assert.equal((html.match(/<article class="ts-body"/g)??[]).length,1,file);
+  assert(html.includes('class="ts-lesson-title"'),file);
+}
+let learningPageCount = 0;
+for (const [game, count, free] of [['riichi',34,9],['mcr',35,7],['taiwan',35,10]]) {
+  const ids = curricula[game];
+  assert.equal(new Set(ids).size, count, game);
+  assert.equal(ids.filter(id => lessonInfo[id].free).length, free, game);
+  assert.equal(new Set(ids.map(id => lessonInfo[id].unit)).size, 7, game);
+  const lessons = await Promise.all(ids.map(async id => JSON.parse(await readFile(new URL('../src/content/tilesense/'+id+'.json',import.meta.url),'utf8'))));
+  const slugs = new Set(lessons.map(l => l.slug));
+  assert.equal(slugs.size, count);
+  for (const lesson of [null,...lessons]) {
+    const routes = localeKeys.map(key => {
+      const dir = prefixFor(key)+'apps/tilesense/learn/'+game+'/'+(lesson ? lesson.slug+'/' : '');
+      return {key,locale:languageTags[key],path:base+'/'+dir,file:dir+'index.html'};
+    });
+    for (const {file,key,path} of routes) {
+      learningPageCount++;
+      const html = await readFile(new URL(file,root),'utf8');
+      verifyAlternates(html,file,routes);
+      const schemas = [...html.matchAll(/<script type="application\/ld\+json">(.+?)<\/script>/gs)].map(m => JSON.parse(m[1]));
+      assert(schemas.some(x=>x['@type']==='BreadcrumbList'), file);
+      const data = schemas.find(x=>x['@type']===(lesson?'LearningResource':'Course'));
+      assert.equal(data?.url,primaryUrl(path),file);
+      assert.equal(data?.isAccessibleForFree,true,file);
+      const card = new URL(data.image);
+      assert.equal(card.origin,'https://wangrq.cn');
+      await stat(new URL(card.pathname.slice(1),root));
+      assert.equal((html.match(/class="ts-unit"/g)??[]).length,7,file);
+      assert.equal((html.match(/data-game="/g)??[]).length,3,file);
+      verifyCourseMenu(html,count,file);
+      if (!lesson) {
+        assert.equal(data.hasPart.length,count,file);
+        assert(html.includes('data-mode="catalog"') && html.includes('data-lesson="'+ids[0]+'"'),file);
+        continue;
+      }
+      assert.equal((html.match(/data-choice="right"/g)??[]).length,1,file);
+      assert(html.includes('data-choice="wrong"'),file);
+      assert.equal(html.includes('data-discards='),lesson.slug==='partials',file);
+      const steps = attributes(html.match(/<div class="ts-board"[^>]*>/)?.[0] ?? '')['data-steps'];
+      if (lesson.slug!=='partials') {
+        assert(steps, file+' lacks a tile exercise');
+        const sequence = JSON.parse(steps);
+        assert(sequence.length>=2 && ['tile','group'].includes(sequence[0].type),file);
+        for (const [i,step] of sequence.entries()) {
+          assert(step.prompt && step.reason && step.answer.length,file);
+          if (step.options) assert(html.includes('data-pool="'+i+'"'),file);
+          if (step.diagram!==sequence[0].diagram) assert(html.includes('data-stage="'+i+'"'),file);
+        }
+      }
+      assert.equal(html.includes('class="ts-counter"'),lesson.slug==='ukeire',file);
+      assert.equal(data.name,lesson.copy[key].title,file);
+      const body = html.match(/<article\b[^>]*>([\s\S]*?)<\/article>/)?.[1];
+      assert(body && body.includes('class="ts-quiz"') && /<details>\s*<summary>/.test(body),file);
+      assert(body.includes('data-hand="') && body.includes('class="ts-tile"'),file);
+      assert(body.includes('class="ts-links"') && lesson.related.every(slug=>slugs.has(slug)),file);
+      assert.equal(html.includes('ct=tilesense_web_ja'),key==='ja',file);
+      const index = ids.indexOf(lesson.id);
+      assert.equal(html.includes('rel="prev"'),index>0,file);
+      assert.equal(html.includes('rel="next"'),index<count-1,file);
+    }
+  }
+}
+assert.equal(learningPageCount,428);
+for (const kind of ['privacy','support']) {
+  const html = await readFile(new URL('zh/apps/tilesense/'+kind+'/index.html',root),'utf8');
+  for(const id of ['zh','en','ja','zh-hant']) assert(html.includes('id="'+id+'"'),kind+' '+id);
+}
 const appPageCount = apps.reduce((count, app) => count + Object.keys(app.locales).length * appPageKinds.length, 0);
 const bridgePageCount = bridgePairs.length * 2;
-assert.equal(htmlFiles.length, 3 + appPageCount + additionalPolicies.length + bridgePageCount, 'Expected two homepages, three pages per app language, the extra policies, Dayweave bridge-day pages, and a 404 page.');
+assert.equal(htmlFiles.length, 3 + appPageCount + learningPageCount + bridgePageCount, 'Expected two homepages, three pages per app language, the TileSense courses, Dayweave bridge-day pages, and a 404 page.');
 for (const pair of bridgePairs) {
   for (const route of pair) {
     const html = await readFile(new URL(route.file, root), 'utf8');
@@ -191,6 +274,7 @@ for (const app of apps) {
         hreflang: plannerLocale,
       })), `${productFile}: incorrect web planner links.`);
     }
+    if (app.slug==='tilesense') verifyCourseMenu(product,34,productFile);
     if (app.status === 'available') {
       const url = translation.storefront?.url ?? app.appStoreUrl;
       const id = storeAppId(app.appStoreUrl);
@@ -286,12 +370,12 @@ for (const prefix of ['', 'zh/']) {
     for (const kind of ['privacy', 'support']) assert(footer.includes(`href="${href}${kind}/"`), `${app.slug}: footer ${kind} link missing.`);
   }
   const product = await readFile(new URL(`${prefix}apps/tilesense/index.html`, root), 'utf8');
-  assert(product.includes('class="product-hero"') && product.includes('class="product-story prose"'), 'TileSense must use the shared product introduction layout.');
+  assert(product.includes('class="ts-hero"') && product.includes('class="product-story prose"') && product.includes('learn/riichi/partials/'), 'TileSense learning entry points missing.');
   assert.equal((product.match(/<figure>/g) ?? []).length, apps.find((app) => app.slug === 'tilesense').screenshots.length, 'TileSense must show its actual screenshots.');
   assert(product.includes(`href="${base}/${prefix}apps/tilesense/support/"`), 'TileSense product page: support link missing.');
 }
 const japanesePolicy = await readFile(new URL('ja/apps/tilesense/privacy/index.html', root), 'utf8');
-assert(japanesePolicy.includes(`href="${base}/apps/tilesense/"`), 'Japanese policy must link back to the existing English product page.');
+assert(japanesePolicy.includes(`href="${base}/ja/apps/tilesense/"`), 'Japanese policy must link back to the Japanese product page.');
 
 if (process.env.SITE_ORIGIN) {
   const publicOrigin = new URL(process.env.SITE_ORIGIN);

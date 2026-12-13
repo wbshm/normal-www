@@ -1,0 +1,81 @@
+{
+  "id": "defense.order",
+  "slug": "order",
+  "diagram": "22m 7s 4z",
+  "updated": "2026-12-13",
+  "related": [
+    "safe",
+    "reading",
+    "defense-review"
+  ],
+  "copy": {
+    "zh": {
+      "title": "弃和时为什么要每巡重看？",
+      "lead": "先考虑本巡，再预留下一巡的退路。每摸一张，都要更新威胁和牌河。",
+      "walkthrough": "假设二万有最充分的依据，七条和北的信息较少。打掉一张二万后，还保留另一张同样的牌。",
+      "pitfall": "第二家开始进攻时，旧的安全顺序可能失效。",
+      "question": "第二家没打过二万，却和第一家都打过北。本巡先复核哪一张？",
+      "answer": "先看北，它有两家的舍牌记录。继续留二万，等新信息出现再判断。",
+      "principles": [
+        "弃胡：不再争取胡牌，每一巡只打安全牌。",
+        "每巡摸到牌后，重新看一遍：打这一巡最安全的那张。",
+        "能连打的安全牌很宝贵：现物对子，或见得多的字牌对子。"
+      ],
+      "notes": {
+        "mcr": "两家都打过北只代表至少两张北已见。对手可能换听，需要结合未见的第四张判断。",
+        "taiwan": "两家过去打过北，也可能后来改成单钓北。比较时再看两家的副露和最近一巡动作。"
+      }
+    },
+    "ja": {
+      "title": "降りる順番を毎巡見直すのはなぜ？",
+      "lead": "今通しやすい牌と次巡の候補を考え、ツモごとに相手と河を更新します。",
+      "walkthrough": "二萬の根拠が強く、七索と北の情報が少ないとします。二萬を1枚切ってももう1枚残ります。",
+      "pitfall": "二人目が攻め始めると順番が変わります。",
+      "question": "二人目は二萬を切らず、二人とも北を切っています。まず調べるのは？",
+      "answer": "両方の河にある北です。二萬を残して新しい情報を待ちます。",
+      "principles": [
+        "オリ：和了を目指すのをやめ、毎巡安全牌だけを切ること。",
+        "毎巡ツモったら見直して、その巡で一番安全な牌を切ります。",
+        "続けて切れる安全牌は貴重：現物の対子や、場に見えている字牌の対子です。"
+      ],
+      "notes": {
+        "mcr": "二人が北を切ったことは2枚以上が見えた証拠です。待ち替えと残りの北を考えます。",
+        "taiwan": "以前に北を切った相手でも後で北単騎にできます。副露と直近の動きも見ます。"
+      }
+    },
+    "en": {
+      "title": "Why rebuild a fold every turn?",
+      "lead": "Plan this discard and one fallback. Recheck the threats after every draw.",
+      "walkthrough": "Suppose 2 characters has the strongest evidence and 7 bamboo and North have little. Cut one 2 and the second is still available.",
+      "pitfall": "A second threat can overturn your earlier order.",
+      "question": "The new threat has never cut 2 characters but both players have cut North. What should you check first?",
+      "answer": "Check North against both rivers. Keep the remaining 2 for a later reassessment.",
+      "principles": [
+        "Folding: you stop trying to win and only discard safe tiles each turn.",
+        "Each turn, after you draw, look again and discard that turn's safest tile.",
+        "Safe tiles you can discard in a row are valuable: genbutsu pairs, or honor pairs with copies already out."
+      ],
+      "notes": {
+        "mcr": "Two discarded Norths establish visibility, not immunity. Reassess the fourth copy and changes of wait.",
+        "taiwan": "An earlier North discard can precede a later single wait on North. Read the recent calls too."
+      }
+    },
+    "zh-tw": {
+      "title": "棄和時為什麼要每巡重看？",
+      "lead": "先考慮本巡，再預留下一巡的退路。每摸一張，都要更新威脅和牌河。",
+      "walkthrough": "假設二萬有最充分的依據，七條和北的信息較少。打掉一張二萬後，還保留另一張同樣的牌。",
+      "pitfall": "第二家開始進攻時，舊的安全順序可能失效。",
+      "question": "第二家沒打過二萬，卻和第一家都打過北。本巡先復核哪一張？",
+      "answer": "先看北，它有兩家的捨牌記錄。繼續留二萬，等新信息出現再判斷。",
+      "principles": [
+        "棄胡：不再爭取胡牌，每一巡只打安全牌。",
+        "每巡摸到牌後，重新看一遍：打這一巡最安全的那張。",
+        "能連打的安全牌很寶貴：現物對子，或見得多的字牌對子。"
+      ],
+      "notes": {
+        "mcr": "兩家都打過北只代表至少兩張北已見。對手可能換聽，需要結合未見的第四張判斷。",
+        "taiwan": "兩家過去打過北，也可能後來改成單釣北。比較時再看兩家的副露和最近一巡動作。"
+      }
+    }
+  }
+}

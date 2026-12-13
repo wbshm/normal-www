@@ -1,0 +1,61 @@
+{
+  "id": "mcr.knitted",
+  "slug": "knitted",
+  "diagram": "147m 258p 369s 555z 11z",
+  "updated": "2026-12-13",
+  "related": [
+    "patterns",
+    "minimum",
+    "combination"
+  ],
+  "copy": {
+    "zh": {
+      "title": "组合龙的 147、258、369 要怎么配？",
+      "lead": "三组数字分配给三种不同花色，每门占一组，九张合起来形成组合龙。",
+      "walkthrough": "图中万子是一四七，筒子二五八，条子三六九。剩下白板刻子和东风对子补齐普通部分。",
+      "pitfall": "全不靠要求全是单张，不能直接把这手的白板刻子和东风对子照搬进去。",
+      "question": "如果把筒子的二五八和条子的三六九整体交换花色呢？",
+      "answer": "仍然成立。变成万一四七、条二五八、筒三六九，三组数字仍各占一门。",
+      "principles": [
+        "组合龙（12 番）：三色 147/258/369 算 3 面子，补 1 组加将。"
+      ],
+      "notes": {}
+    },
+    "ja": {
+      "title": "組合龍の147・258・369はどう配る？",
+      "lead": "三つの数列を別々の色に割り当て、計9枚を組み合わせます。",
+      "walkthrough": "萬子147、筒子258、索子369。残る白の刻子と東の雀頭で一般部分が完成します。",
+      "pitfall": "全不靠は全て単独の牌です。この白の刻子と東の対子はそのまま使えません。",
+      "question": "筒子と索子の数列を丸ごと交換したら？",
+      "answer": "萬子147、索子258、筒子369でも成立します。三つの数列が別々の色だからです。",
+      "principles": [
+        "組合龍（12番）：3色の147+258+369計9枚を3面子扱い、残り1面子1雀頭を作ります。"
+      ],
+      "notes": {}
+    },
+    "en": {
+      "title": "How do 147, 258 and 369 make a Knitted Straight?",
+      "lead": "Assign each number family to a different suit. Together the three groups occupy nine tiles.",
+      "walkthrough": "Read 147 characters, 258 dots and 369 bamboo. A white dragon triplet and an East pair finish the remaining five slots.",
+      "pitfall": "Lesser Honors and Knitted Tiles uses distinct singles. The triplet and pair here do not transfer to it.",
+      "question": "Can you swap the entire dot and bamboo families?",
+      "answer": "Yes. Characters 147, bamboo 258 and dots 369 still use a different suit for each family.",
+      "principles": [
+        "Knitted Straight (12 fan): 147+258+369 across 3 suits acts as 3 melds."
+      ],
+      "notes": {}
+    },
+    "zh-tw": {
+      "title": "組合龍的 147、258、369 要怎麼配？",
+      "lead": "三組數字分配給三種不同花色，每門佔一組，九張合起來形成組合龍。",
+      "walkthrough": "圖中萬子是一四七，筒子二五八，條子三六九。剩下白板刻子和東風對子補齊普通部分。",
+      "pitfall": "全不靠要求全是單張，不能直接把這手的白板刻子和東風對子照搬進去。",
+      "question": "如果把筒子的二五八和條子的三六九整體交換花色呢？",
+      "answer": "仍然成立。變成萬一四七、條二五八、筒三六九，三組數字仍各佔一門。",
+      "principles": [
+        "組合龍（12 番）：三色 147/258/369 算 3 面子，補 1 組加將。"
+      ],
+      "notes": {}
+    }
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "id": "taiwan.ligu",
+  "slug": "ligu",
+  "diagram": "11m 33m 55p 77p 22s 88s 44z 666z",
+  "updated": "2026-12-13",
+  "related": [
+    "tai",
+    "pairs",
+    "melds"
+  ],
+  "copy": {
+    "zh": {
+      "title": "嚦咕嚦咕为什么要八种不同的牌？",
+      "lead": "按本课桌规，需要七个不同对子和一个不同牌种的暗刻。",
+      "walkthrough": "图中万、筒、条各两对，加北风一对共七对。最后三张发是暗刻，合计十七张。",
+      "pitfall": "桌规必须先允许这个特殊型，不能把已经碰出的发当暗刻。",
+      "question": "如果发是别人打出时碰成的，这手还符合吗？",
+      "answer": "不符合。数量相同但明暗条件改变。必须另查普通五面子加一对能否成立。",
+      "principles": [
+        "嚦咕嚦咕由 7 个对子 + 1 组刻子 组成，共 17 张且 8 种牌全不同。",
+        "嚦咕嚦咕常作为房间开关；可在设置中随时开启或关闭。"
+      ],
+      "notes": {}
+    },
+    "ja": {
+      "title": "嚦咕嚦咕に8種類の牌が必要な理由は？",
+      "lead": "ここでは異なる7対子に、別の種類の暗刻を加えます。",
+      "walkthrough": "三色で各2対子、北の対子で七つ。發の暗刻を足して17枚です。",
+      "pitfall": "卓で採用しているかを確認します。ポンした發は暗刻になりません。",
+      "question": "發がポンでできた場合も成立しますか？",
+      "answer": "成立しません。枚数は同じでも暗刻の条件を満たさないため、一般形の5面子と雀頭を別に確認します。",
+      "principles": [
+        "形は 7対子＋1刻子（17枚）で、8種類すべて異なる牌 が必要です。",
+        "リグ・リグの有無は設定からいつでも切り替えられます。"
+      ],
+      "notes": {}
+    },
+    "en": {
+      "title": "Why does Ligu Ligu need eight different types?",
+      "lead": "This optional rule requires seven distinct pairs and a concealed triplet of another type.",
+      "walkthrough": "Each suit supplies two pairs. North adds the seventh. A concealed triplet of green dragons brings the count to 17.",
+      "pitfall": "Agree to allow this special hand first. A called pung is exposed.",
+      "question": "If Green was called from a discard, does this example qualify?",
+      "answer": "No. The tile count still fits but the concealed-triplet requirement fails. Check the ordinary five-set shape separately.",
+      "principles": [
+        "Ligu Ligu is 7 pairs + 1 triplet (17 tiles, all 8 kinds distinct).",
+        "Ligu Ligu is an optional house rule you can toggle in Settings."
+      ],
+      "notes": {}
+    },
+    "zh-tw": {
+      "title": "嚦咕嚦咕為什麼要八種不同的牌？",
+      "lead": "按本課桌規，需要七個不同對子和一個不同牌種的暗刻。",
+      "walkthrough": "圖中萬、筒、條各兩對，加北風一對共七對。最後三張發是暗刻，合計十七張。",
+      "pitfall": "桌規必須先允許這個特殊型，不能把已經碰出的發當暗刻。",
+      "question": "如果發是別人打出時碰成的，這手還符合嗎？",
+      "answer": "不符合。數量相同但明暗條件改變。必須另查普通五面子加一對能否成立。",
+      "principles": [
+        "嚦咕嚦咕由 7 個對子 + 1 組刻子 組成，共 17 張且 8 種牌全不同。",
+        "嚦咕嚦咕常作為房間開關；可在設定中隨時開啟或關閉。"
+      ],
+      "notes": {}
+    }
+  }
+}

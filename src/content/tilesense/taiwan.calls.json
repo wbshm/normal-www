@@ -1,0 +1,61 @@
+{
+  "id": "taiwan.calls",
+  "slug": "taiwan-calls",
+  "diagram": "123m 789m 456p 34s 22p 77z 4z",
+  "updated": "2026-12-13",
+  "related": [
+    "when",
+    "after",
+    "tai"
+  ],
+  "copy": {
+    "zh": {
+      "title": "台湾麻将什么时候值得碰？",
+      "lead": "按本课允许零台胡的桌规，先看能否加速进听，再权衡门清。",
+      "walkthrough": "碰红中，打北。手中已有三组顺子，红中是第四组，二筒作眼，三四条等二五条。",
+      "pitfall": "允许零台胡不代表每桌都一样。开局先确认起胡限制和门清台。",
+      "question": "若为了门清放过红中，之后自己摸到红中怎么办？",
+      "answer": "暗刻同样能补成第四组。打北后仍听二五条，若此前没有吃碰明杠，还保留门清。",
+      "principles": [
+        "口诀：能提速进听且不伤大牌就果断吃碰；已听牌时珍惜门清台。"
+      ],
+      "notes": {}
+    },
+    "ja": {
+      "title": "台湾麻雀でいつポンする？",
+      "lead": "0台でもアガれる設定で、テンパイへの速さと門清の価値を比べます。",
+      "walkthrough": "中をポンして北を切ります。順子三つと中で四組、二筒が雀頭。三四索の二・五索待ちです。",
+      "pitfall": "0台でアガれるか、門清が何台かは卓で確認します。",
+      "question": "門清を残して中を見送り、後で中を自分で引いたら？",
+      "answer": "中の暗刻が四組目になります。北を切れば同じ二・五索待ちで、ほかに鳴いていなければ門清も残ります。",
+      "principles": [
+        "速さ優先で鳴きつつ、すでにテンパイや高打点なら門前を大切に。"
+      ],
+      "notes": {}
+    },
+    "en": {
+      "title": "When is a Taiwanese pung worth taking?",
+      "lead": "Assume a zero-tai win is allowed. Weigh immediate readiness against the closed-hand bonus.",
+      "walkthrough": "Pung Red and cut North. Three runs and Red give four sets. The 2 dots form the pair. Your 3–4 bamboo waits on 2 or 5.",
+      "pitfall": "Ask first about local minimums and the closed bonus. Tables differ.",
+      "question": "Pass Red to stay closed, then draw Red yourself. What changes?",
+      "answer": "The concealed triplet is still the fourth set. Cut North for the same wait on 2 or 5 bamboo. If you made no open calls you also stay closed.",
+      "principles": [
+        "Balance speed and tai: call to reach tenpai faster, protect Menqing when ready."
+      ],
+      "notes": {}
+    },
+    "zh-tw": {
+      "title": "台灣麻將什麼時候值得碰？",
+      "lead": "按本課允許零台胡的桌規，先看能否加速進聽，再權衡門清。",
+      "walkthrough": "碰紅中，打北。手中已有三組順子，紅中是第四組，二筒作眼，三四條等二五條。",
+      "pitfall": "允許零台胡不代表每桌都一樣。開局先確認起胡限制和門清台。",
+      "question": "若為了門清放過紅中，之後自己摸到紅中怎麼辦？",
+      "answer": "暗刻同樣能補成第四組。打北後仍聽二五條，若此前沒有吃碰明槓，還保留門清。",
+      "principles": [
+        "口訣：能提速進聽且不傷大牌就果斷吃碰；已聽牌時珍惜門清台。"
+      ],
+      "notes": {}
+    }
+  }
+}

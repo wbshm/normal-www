@@ -1,0 +1,92 @@
+{
+  "id": "basics.tiles",
+  "slug": "tiles",
+  "diagram": "123m 456p 789s 1234z 567z",
+  "updated": "2026-12-13",
+  "related": [
+    "flow",
+    "calls"
+  ],
+  "copy": {
+    "zh": {
+      "title": "如何认出万、筒、条和字牌？",
+      "lead": "先认花色，再看数字。风牌和三元牌没有数字，按图案和文字辨认。",
+      "walkthrough": "从左读出一二三万、四五六筒、七八九条，后面是东南西北和白发中。这是一张认牌图。三门数牌共 27 种，加 7 种字牌，共 34 种。",
+      "pitfall": "数字相邻但花色不同，不能连成顺子。空白牌面在日麻里通常表示白板。",
+      "question": "三万、四筒、五条能组成顺子吗？怎样换两张就能组成？",
+      "answer": "不能。保留三万，把另两张换成四万、五万，就是同一花色的三四五万。",
+      "principles": [
+        "麻将牌分 4 类：万子、筒子、条子和字牌。",
+        "万、筒、条各有 1 到 9，叫数牌。",
+        "万子写中文数字，筒子数圆点，条子数竹子。",
+        "注意：1 条画的是一只鸟，大家叫它「幺鸡」。",
+        "字牌有 7 种：东、南、西、北叫风牌，中、发、白叫三元牌。"
+      ],
+      "notes": {
+        "riichi": "标准四人日麻有 136 张。赤五替换普通五，不能多算一张。",
+        "mcr": "国标另有 8 张花牌。补花时先将花牌放到手牌外。",
+        "taiwan": "台麻另有花牌。补花后的花不占十六张手牌的位置。"
+      }
+    },
+    "ja": {
+      "title": "麻雀牌の種類と読み方は？",
+      "lead": "まず種類、次に数字を見ます。風牌と三元牌には数字がないので字や絵で覚えます。",
+      "walkthrough": "左から一二三萬、四五六筒、七八九索。続いて東南西北と白發中です。数牌は3色で27種類、字牌7種類を加えると34種類です。",
+      "pitfall": "数字が続いていても色が違えば順子になりません。日本の白は無地です。",
+      "question": "三萬・四筒・五索で順子になりますか？2枚替えるなら？",
+      "answer": "なりません。三萬を残し、四萬・五萬に替えれば同じ色の順子です。",
+      "principles": [
+        "牌は4種類：萬子、筒子、索子、字牌。",
+        "萬子・筒子・索子はそれぞれ1〜9があり、数牌 といいます。",
+        "萬子は漢数字、筒子は丸の数、索子は竹の数で見ます。",
+        "注意：1索 は竹ではなく鳥の絵です。",
+        "字牌 は7種類：東・南・西・北が風牌、中・發・白が三元牌。"
+      ],
+      "notes": {
+        "riichi": "四人麻雀は136枚。赤五は普通の五と入れ替えるので総数は同じです。",
+        "mcr": "中国公式では別に花牌8枚があります。花は卓上に出して補充します。",
+        "taiwan": "台湾の花牌は補充後の手牌16枚に含めません。"
+      }
+    },
+    "en": {
+      "title": "How do you read mahjong tiles?",
+      "lead": "Identify the suit before the number. Winds and dragons are honors, identified by a symbol or a character.",
+      "walkthrough": "Read across this key. It shows 1–3 characters, 4–6 dots, 7–9 bamboo, the four winds and three dragons. That makes 27 suited types plus seven honors.",
+      "pitfall": "Consecutive numbers in different suits cannot form a run. The blank Japanese tile is the white dragon.",
+      "question": "Can 3 characters, 4 dots and 5 bamboo form a run? Replace two tiles to fix it.",
+      "answer": "No. Keep 3 characters and use 4 and 5 characters. Now all three belong to the same suit.",
+      "principles": [
+        "There are 4 kinds of tiles: Characters, Dots, Bamboo and Honors.",
+        "Characters, Dots and Bamboo each go from 1 to 9. They're the number tiles.",
+        "Characters show a Chinese numeral. For Dots, count the circles. For Bamboo, count the sticks.",
+        "Note: 1 Bamboo shows a bird instead of a stick.",
+        "There are 7 Honors: East, South, West, North (winds) and Red, Green, White (dragons)."
+      ],
+      "notes": {
+        "riichi": "Four-player riichi has 136 tiles. A red five replaces a regular five.",
+        "mcr": "MCR adds eight flowers. Expose a flower and draw a replacement.",
+        "taiwan": "In Taiwan, set aside flowers before counting the 16 playable tiles."
+      }
+    },
+    "zh-tw": {
+      "title": "如何認出萬、筒、條和字牌？",
+      "lead": "先認花色，再看數字。風牌和三元牌沒有數字，按圖案和文字辨認。",
+      "walkthrough": "從左讀出一二三萬、四五六筒、七八九條，後面是東南西北和白發中。這是一張認牌圖。三門數牌共 27 種，加 7 種字牌，共 34 種。",
+      "pitfall": "數字相鄰但花色不同，不能連成順子。空白牌面在日麻裡通常表示白板。",
+      "question": "三萬、四筒、五條能組成順子嗎？怎樣換兩張就能組成？",
+      "answer": "不能。保留三萬，把另兩張換成四萬、五萬，就是同一花色的三四五萬。",
+      "principles": [
+        "麻將牌分 4 類：萬子、筒子、條子和字牌。",
+        "萬、筒、條各有 1 到 9，叫數牌。",
+        "萬子寫中文數字，筒子數圓點，條子數竹子。",
+        "注意：1 條畫的是一隻鳥，大家叫它「幺雞」。",
+        "字牌有 7 種：東、南、西、北叫風牌，中、發、白叫三元牌。"
+      ],
+      "notes": {
+        "riichi": "標準四人日麻有 136 張。赤五替換普通五，不能多算一張。",
+        "mcr": "國標另有 8 張花牌。補花時先將花牌放到手牌外。",
+        "taiwan": "台麻另有花牌。補花後的花不佔十六張手牌的位置。"
+      }
+    }
+  }
+}

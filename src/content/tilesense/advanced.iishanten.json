@@ -1,0 +1,82 @@
+{
+  "id": "advanced.iishanten",
+  "slug": "iishanten",
+  "diagram": "123m 789m 34p 68s 55z 1z",
+  "updated": "2026-12-13",
+  "related": [
+    "shanten",
+    "waits",
+    "shape"
+  ],
+  "copy": {
+    "zh": {
+      "title": "一向听时，先补哪一搭更舒服？",
+      "lead": "比较每种进张之后留下的听口，找出通往宽听的路径。",
+      "walkthrough": "固定白板作将。进二或五筒打东，留下六八条的坎七条。进七条打东，留下三四筒两面。",
+      "pitfall": "眼前容易完成的一搭，补好以后不会再贡献听口。",
+      "question": "若均未见，哪种进张能留下最多的和型完成张？",
+      "answer": "七条。它补掉窄搭，留下二、五筒共 8 张。先补筒子只剩 4 张七条。",
+      "principles": [
+        "一向听：再进 1 张有用的牌，就听牌了。",
+        "同样是一向听，样子不同，进张能差一倍以上。",
+        "第 1 种：2 个搭子 + 1 个雀头。"
+      ],
+      "notes": {
+        "mcr": "最后只听七条时可能计坎张。换成二五筒两面后就没有这一番。",
+        "taiwan": "红中暗刻算作第三组，白板留作眼。再补齐第四、五组。"
+      }
+    },
+    "ja": {
+      "title": "1シャンテンでどこが埋まるとうれしい？",
+      "lead": "有効牌ごとに次の待ちを調べ、広い待ちに進める道を探します。",
+      "walkthrough": "白を雀頭にします。二・五筒を引いて東を切るとカン七索。七索を引いて東を切ると三四筒の両面です。",
+      "pitfall": "先に埋まったターツはもう待ちに使えません。",
+      "question": "他に見えていなければ、何を引くと一番広い待ちになりますか？",
+      "answer": "七索です。狭い部分が埋まり二・五筒の8枚待ち。先に筒子が埋まると七索4枚です。",
+      "principles": [
+        "イーシャンテン：有効牌をあと1枚引けばテンパイ。",
+        "同じイーシャンテンでも、形によって有効牌が倍以上違います。",
+        "1つ目：ターツ2つ＋雀頭。"
+      ],
+      "notes": {
+        "mcr": "七索だけなら嵌張が候補。二・五筒ではこの1点が付きません。",
+        "taiwan": "中の暗刻で三組。白を雀頭にしてあと二組を作ります。"
+      }
+    },
+    "en": {
+      "title": "Which one-shanten draw leaves the best wait?",
+      "lead": "Compare the final waits after each improving draw.",
+      "walkthrough": "Keep the whites as eyes. Draw 2 or 5 dots and discard East to wait on 7 bamboo. Draw 7 bamboo and discard East to keep the open-ended dots.",
+      "pitfall": "A block that fills easily stops contributing once it is complete.",
+      "question": "With no other tiles visible, which draw leaves the largest pool of completions?",
+      "answer": "7 bamboo fixes the gap, leaving eight copies of 2 and 5 dots. Filling the dots first leaves only four 7 bamboo.",
+      "principles": [
+        "1-shanten: one more useful tile and you're tenpai.",
+        "Different 1-shanten shapes can differ by more than double in effective tiles.",
+        "Type 1: two partials + a pair."
+      ],
+      "notes": {
+        "mcr": "A sole 7 bamboo wait may qualify for Closed Wait. A two-ended dot wait loses that fan.",
+        "taiwan": "The red triplet fills slot three. Keep the white pair as eyes while building the last two sets."
+      }
+    },
+    "zh-tw": {
+      "title": "一向聽時，先補哪一搭更舒服？",
+      "lead": "比較每種進張之後留下的聽牌張，找出通往寬聽的路徑。",
+      "walkthrough": "固定白板作將。進二或五筒打東，留下六八條的坎七條。進七條打東，留下三四筒兩面。",
+      "pitfall": "眼前容易完成的一搭，補好以後不會再貢獻聽牌張。",
+      "question": "若均未見，哪種進張能留下最多的和型完成張？",
+      "answer": "七條。它補掉窄搭，留下二、五筒共 8 張。先補筒子只剩 4 張七條。",
+      "principles": [
+        "一向聽：再進 1 張有用的牌，就聽牌了。",
+        "同樣是一向聽，樣子不同，進張能差一倍以上。",
+        "第 1 種：2 個搭子 + 1 個雀頭。"
+      ],
+      "notes": {
+        "mcr": "最後只聽七條時可能計坎張。換成二五筒兩面後就沒有這一番。",
+        "taiwan": "紅中暗刻算作第三組，白板留作眼。再補齊第四、五組。"
+      }
+    }
+  },
+  "taiwanDiagram": "123m 789m 777z 34p 68s 55z 1z"
+}

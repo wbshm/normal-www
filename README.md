@@ -1,6 +1,6 @@
 # 啵啵的猫粮计划
 
-独立 App 工作室的中英双语官网。首页展示打卡鸭（CheckInDuck）、牌感（TileSense）、枫誓（MapleOath）和 Dayweave。打卡鸭是当前精选工具，枫誓显示为即将上线。Anglepop 已归档，原有介绍、隐私政策和支持网址仍可直接访问。牌感另有日文隐私政策，Dayweave 另有德语产品页面和英德双语的德国假期规划器。Astro 生成静态 HTML，导航和产品信息无需客户端 JavaScript。
+独立 App 工作室的中英双语官网。首页展示打卡鸭（CheckInDuck）、牌感（TileSense）、枫誓（MapleOath）和 Dayweave。打卡鸭是当前精选工具，枫誓显示为即将上线。Anglepop 已归档，原有介绍、隐私政策和支持网址仍可直接访问。牌感提供三种玩法的图文课程，支持简中、繁中、日文和英文，Dayweave 另有德语产品页面和英德双语的德国假期规划器。Astro 生成静态 HTML，导航和产品信息无需客户端 JavaScript。
 
 ## 本地开发
 
@@ -20,7 +20,7 @@ npm run verify
 npm run preview
 ```
 
-`verify` 检查站内链接与资源、部署前缀、语言 alternate、canonical、政策日期、联系方式、sitemap 和假期规划页。首页验证覆盖工具清单、精选卡、发布状态、商店链接及页脚的支持与隐私入口。产品页另外检查本地化截图和大图链接。客户端交互脚本限于截图浏览和假期规划器。
+`verify` 检查站内链接与资源、部署前缀、语言 alternate、canonical、政策日期、联系方式、sitemap 和假期规划页。首页验证覆盖工具清单、精选卡、发布状态、商店链接及页脚的支持与隐私入口。产品页另外检查本地化截图和大图链接。客户端交互包括截图浏览、牌感课程菜单与练习、假期规划器。
 
 `wangrq.cn` 的生产构建通过共用布局接入 Umami Cloud 页面浏览统计。统计以主站域名为限，页面地址排除查询参数和锚点。
 
@@ -54,6 +54,7 @@ Dayweave 德语版提供[介绍](https://wangrq.cn/de/apps/dayweave/)、[隐私�
 | 简体中文 | https://wangrq.cn/zh/apps/tilesense/privacy/ |
 | English | https://wangrq.cn/apps/tilesense/privacy/ |
 | 日本語 | https://wangrq.cn/ja/apps/tilesense/privacy/ |
+| 繁體中文 | https://wangrq.cn/zh-tw/apps/tilesense/privacy/ |
 
 主站部署到 **https://wangrq.cn/**。本机已经安装 `post-commit` hook，`main` 分支每次提交成功后自动构建已提交版本并通过 SSH 发布。部署失败不会撤销提交，修复后执行 `npm run deploy` 重试。SSH、服务器初始化、证书续期与回滚说明见 [部署文档](docs/DEPLOYMENT.md)。
 
@@ -66,7 +67,7 @@ ASTRO_SITE=https://wangrq.cn ASTRO_BASE=/ npm run build
 ASTRO_SITE=https://wangrq.cn ASTRO_BASE=/ SITE_ORIGIN=https://wangrq.cn npm run verify
 ```
 
-`astro.config.mjs` 默认构建 GitHub Pages 的 `/normal-www/` 前缀；服务器发布设置 `ASTRO_SITE=https://wangrq.cn ASTRO_BASE=/`。组件使用 `src/lib/urls.ts` 生成站内路径，canonical、sitemap 和 robots 随目标同步切换。Markdown 中同一 App 内跳转用相对地址，例如支持页的 `../privacy/`。
+`astro.config.mjs` 默认构建 GitHub Pages 的 `/normal-www/` 前缀；服务器发布设置 `ASTRO_SITE=https://wangrq.cn ASTRO_BASE=/`。组件使用 `src/lib/urls.ts` 生成站内路径，canonical、sitemap 和 robots 随目标同步切换。牌感的 GitHub 镜像指向主站同语规范网址，仅主站 sitemap 收录牌感。Markdown 中同一 App 内跳转用相对地址，例如支持页的 `../privacy/`。
 
 ## 新增一款 App
 
@@ -85,19 +86,11 @@ ASTRO_SITE=https://wangrq.cn ASTRO_BASE=/ SITE_ORIGIN=https://wangrq.cn npm run 
 3. frontmatter 填 `app`、`locale`、`kind`、`title`、`description`。各语言的隐私政策另填相同的 `updated: "YYYY-MM-DD"` 生效日期。
 4. 执行 `npm run check && npm run build && npm run verify`，确认文案、真实数据处理情况和图片，再提交。
 
-页面与 sitemap 自动生成，无需改模板。所有产品介绍页统一使用「精简产品信息 → 单行横向截图 → 详细介绍 → 支持入口」顺序。截图支持触摸滑动、横向滚动和键盘方向键，使用 CSS 滚动吸附对齐。点击图片会在当前页的原生 `dialog` 弹窗中放大，支持前后切图、方向键、Esc、关闭按钮和遮罩关闭，并恢复焦点；脚本不可用时保留原始大图链接。弹窗逻辑位于 `public/scripts/screenshot-lightbox.js`，由共享的 `ScreenshotGallery.astro` 组件加载，无第三方依赖。`screenshots` 可为空，此时省略截图区、首页使用图标。每款 App 的截图语言说明由配置提供。
+页面与 sitemap 自动生成，无需改模板。牌感的课程入口见下节。其他产品介绍页统一使用「精简产品信息 → 单行横向截图 → 详细介绍 → 支持入口」顺序。截图支持触摸滑动、横向滚动和键盘方向键，使用 CSS 滚动吸附对齐。点击图片会在当前页的原生 `dialog` 弹窗中放大，支持前后切图、方向键、Esc、关闭按钮和遮罩关闭，并恢复焦点；脚本不可用时保留原始大图链接。弹窗逻辑位于 `public/scripts/screenshot-lightbox.js`，由共享的 `ScreenshotGallery.astro` 组件加载，无第三方依赖。`screenshots` 可为空，此时省略截图区、首页使用图标。每款 App 的截图语言说明由配置提供。
 
-## 牌感与额外政策语言
+## 牌感课程与四语产品页
 
-牌感与另外两个 App 使用相同的首页卡片、介绍页和用户支持模板。产品资料、图标及截图来自本机 `/Users/wangrq/Documents/Project/Ma`，最低 iOS 17 依据 Xcode 工程确认。牌感已在 App Store 上线，状态为 `available`，中英文首页和介绍页均提供下载按钮，地址使用 Apple 官方接口返回的[美区商品页](https://apps.apple.com/us/app/tilesense-mahjong-trainer/id6830058870)。
-
-2026-11-14 通过 Apple Lookup API 核实美国、日本商店均可查询，App ID 为 `6830058870`，Bundle ID 为 `com.wang.TileSense`，开发者为「瑞庆 王」，当前版本为 1.1。中国区当日未查询到该 App；当前网络访问通用链接及美区网页会跳转中国区商店首页，不据此声称中国区可下载。介绍页和支持页同步说明六种界面语言（简体中文、英文、日文、韩文、印尼文、马来文）与默认关闭的每日练习提醒，提醒行为已核对本地 App 实现。
-
-`src/data/policies.ts` 的 `policyApps` 登记政策翻译，可为完整产品补充额外语言，也可接入只有政策的 App。与产品重复的中英文政策只生成一次；首页仅为尚未接入完整产品的 App 单独显示政策卡片。
-
-牌感政策正文位于 `src/content/apps/tilesense/{en,zh,ja}/privacy.md`，原有三个 URL 保持不变，政策页面可互相切换语言。日文政策的产品介绍与支持导航指向英文页面，不生成日文首页、介绍页或支持页。修改正文时同步核对三种语言、公开署名、邮箱和 `updated` 日期，并运行类型检查、构建和静态验证。
-
-牌感政策依据开发者提供的数据处理事实撰写：无需账号、学习进度及设置仅在本地保存、不收集或上传个人信息、无第三方统计/广告/崩溃收集 SDK、不追踪或共享 App 数据，支付仅由 Apple 处理的一次性应用内购买。开发者公开署名和联系方式沿用本网站的 **啵啵的猫粮计划** 与 **wrq142857@gmail.com**；三语生效日期均为 **2026-11-03**。政策 Markdown 已从原草稿目录移入站点内容目录，后续以该目录为准。
+[牌感维护与验收说明](docs/TILESENSE.md) 介绍三条课程路线、版本来源、素材、检查和上线观察。英文沿用无前缀地址，简中、日文、繁中分别使用 `/zh/`、`/ja/`、`/zh-tw/`。这些新增语言只注册在牌感，工作室首页仍为中英两种语言。
 
 ## 上线、改名与停止下载
 
@@ -128,7 +121,7 @@ App Store Connect 填英文政策与支持 URL；Marketing URL 可填英文介�
 
 归档产品 Anglepop 的图标来自该 App 的 `AppIcon.png`，截图来自实际运行的首页、游戏中和选关界面。正文使用系统字体。中文首页的两处宋体标题使用自托管的 Noto Serif SC 字集，覆盖这两行文字，字体文件为 3,808 字节。[字体许可](public/licenses/noto-serif-sc.txt)
 
-牌感图标来自 `Ma/TileSense/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png`；五张截图来自 `Ma/docs/appstore/screenshots/raw/zh-Hans/`，按比例压缩为 WebP，展示课程路径、答题图解、入门讲解、手牌分析和练习。中英文介绍依据 `Ma/docs/appstore/metadata.json`，支持内容依据 `Ma/docs/appstore/site/support.html`，免费范围与购买方式同时核对 `TileSense/Store/Access.swift` 和 `PaywallView.swift`。未修改 Ma 工程或已有隐私政策正文。
+牌感图标、四语 App 截图和牌面来源见 [牌感素材说明](docs/TILESENSE.md)。网页教程与 App 内的动态练习分别维护。
 
 打卡鸭的介绍、权限边界、隐私政策和支持内容来自 [CheckInDuck-WWW](https://github.com/wbshm/CheckInDuck-WWW)，迁入版本为 `0b89b0ae808b589e06b322c8832ea4f3ec448a3d`。使用源仓库 `appstore.png` 图标和六张 `screen/img_*.png` 实际截图，截图压缩为 WebP，保留英文界面。隐私政策沿用原生效日期 `2026-03-29`，新增对应中文版本。iOS 16 最低版本依据本机 CheckInDuck App 工程的部署设置确认。
 

@@ -1,0 +1,69 @@
+{
+  "id": "rules.pairs",
+  "slug": "special-hands",
+  "diagram": "19m 19p 19s 1234567z",
+  "updated": "2026-12-13",
+  "related": [
+    "minimum",
+    "patterns",
+    "shanten"
+  ],
+  "copy": {
+    "zh": {
+      "title": "国标七对与十三幺怎么区分？",
+      "lead": "七对看对子，十三幺先核对十三种不同的幺九字牌，再补其中一对。",
+      "walkthrough": "图中三门各有一九，四风三元齐全。再摸任意一种图中牌就能组成十三幺。七对则要求十四张能拆成七对。",
+      "pitfall": "十三幺可以有重复牌作将，但不能用它替代缺失的牌种。",
+      "question": "若把北换成第二张东，此时还差什么？",
+      "answer": "缺北。东已经成对，再来东不能补回缺少的北。现在只等北。",
+      "principles": [
+        "一般型是四组面子加一对雀头，所有规则都认。",
+        "4 张一样的牌算不算两对？川麻、国标算，立直麻将不算。",
+        "国士：1、9 和字牌共 13 种，各一张，再多一张成对。"
+      ],
+      "notes": {}
+    },
+    "ja": {
+      "title": "中国公式の七対と十三么の見分け方",
+      "lead": "七対は対子を数え、十三么は13種類の么九牌とそのうちの1対子を確認します。",
+      "walkthrough": "図は三色の一九と風牌・三元牌が全部あります。どの1種類を重ねても十三么です。七対は14枚を7対子に分けます。",
+      "pitfall": "対子があっても足りない種類は補えません。",
+      "question": "北を東に1枚替えると何が必要？",
+      "answer": "北です。東はもう対子で、さらに東を引いても北の代わりになりません。",
+      "principles": [
+        "4面子1雀頭の一般形は、どのルールでも和了れます。",
+        "同じ牌4枚は2対子になる？四川と国標ではなる、リーチ麻雀ではならない。",
+        "国士無双：1・9と字牌の13種を1枚ずつ、さらに1枚で対子。"
+      ],
+      "notes": {}
+    },
+    "en": {
+      "title": "Seven Pairs or Thirteen Orphans under MCR?",
+      "lead": "Count pairs for Seven Pairs. For Orphans check all thirteen terminals and honors, then duplicate one.",
+      "walkthrough": "The figure has the 1 and 9 of each suit plus all winds and dragons. Any tile shown can supply the pair. Seven Pairs instead partitions fourteen tiles into pairs.",
+      "pitfall": "An extra copy can make the eyes but cannot stand in for a missing type.",
+      "question": "Replace North with a second East. What is missing?",
+      "answer": "North. You already hold the East pair, so another East cannot complete the missing type. Only North works.",
+      "principles": [
+        "The regular hand, four sets plus a pair, wins under every rule set.",
+        "Do four of a kind count as two pairs? In Sichuan and Guobiao yes, in Riichi no.",
+        "Thirteen orphans: one each of the 13 kinds of 1s, 9s and honors, plus one more to pair."
+      ],
+      "notes": {}
+    },
+    "zh-tw": {
+      "title": "國標七對與十三幺怎麼區分？",
+      "lead": "七對看對子，十三幺先核對十三種不同的幺九字牌，再補其中一對。",
+      "walkthrough": "圖中三門各有一九，四風三元齊全。再摸任意一種圖中牌就能組成十三幺。七對則要求十四張能拆成七對。",
+      "pitfall": "十三幺可以有重複牌作將，但不能用它替代缺失的牌種。",
+      "question": "若把北換成第二張東，此時還差什麼？",
+      "answer": "缺北。東已經成對，再來東不能補回缺少的北。現在只等北。",
+      "principles": [
+        "一般型是四組面子加一對雀頭，所有規則都認。",
+        "4 張一樣的牌算不算兩對？川麻、國標算，立直麻將不算。",
+        "國士：1、9 和字牌共 13 種，各一張，再多一張成對。"
+      ],
+      "notes": {}
+    }
+  }
+}

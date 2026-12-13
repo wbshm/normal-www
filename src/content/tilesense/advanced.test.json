@@ -1,0 +1,74 @@
+{
+  "id": "advanced.test",
+  "slug": "advanced-review",
+  "diagram": "234m 678m 34p 89s 77z 1z",
+  "updated": "2026-12-13",
+  "related": [
+    "iishanten",
+    "shape",
+    "waits"
+  ],
+  "copy": {
+    "zh": {
+      "title": "进阶测验，先补边张还是两面？",
+      "lead": "把两种摸牌后的手牌分别写出来，比较听口。",
+      "walkthrough": "红中作将。摸二筒打东后只等七条。摸七条打东则等二筒或五筒。两条路线都能听牌。",
+      "pitfall": "不要把进张枚数和进张后剩余的枚数加在一起。",
+      "question": "桌面已见三张二筒、两张五筒，七条未见。摸七条和摸五筒哪种结果更宽？",
+      "answer": "摸七条后只剩 1 + 2 = 3 张。摸五筒后等四张七条，反而多一张。",
+      "principles": [
+        "先固定对子与完整面子，再比较两组搭子的剩余张数。"
+      ],
+      "notes": {
+        "mcr": "若只听七条，再检查边张一番能否兼计。四张牌不保证八番。",
+        "taiwan": "发刻与两组万子已完成。选择第四组先补哪一搭，再等第五组。"
+      }
+    },
+    "ja": {
+      "title": "応用テスト、辺張と両面のどちらを先に埋める？",
+      "lead": "二つのツモの後に残る待ちをそれぞれ比べます。",
+      "walkthrough": "中を雀頭にし、二筒を引いて東を切れば七索待ち。七索を引いて東を切れば二・五筒待ち。どちらもテンパイです。",
+      "pitfall": "テンパイへの受け入れと最終待ちの枚数を足さないようにします。",
+      "question": "二筒3枚、五筒2枚が見え、七索は見えていません。七索と五筒、どちらを引くと広い？",
+      "answer": "七索を引くと残り1＋2＝3枚。五筒なら七索4枚待ちで1枚多くなります。",
+      "principles": [
+        "雀頭と面子を固定してから、残るターツの枚数を比べます。"
+      ],
+      "notes": {
+        "mcr": "七索だけなら辺張の1点を確認。4枚あっても8点とは限りません。",
+        "taiwan": "發の刻子と萬子2組で3面子。どちらを四組目にするか比べます。"
+      }
+    },
+    "en": {
+      "title": "Advanced check: which block should fill first?",
+      "lead": "Play out both draws and compare what remains.",
+      "walkthrough": "Keep the red pair. Draw 2 dots and cut East to wait on 7 bamboo. Draw 7 bamboo and cut East to wait on 2 or 5 dots. Both reach tenpai.",
+      "pitfall": "Do not add the draws into tenpai to the winning draws after it.",
+      "question": "Three 2 dots and two 5 dots are exposed. No 7 bamboo is visible. Which leaves more, drawing 7 bamboo or 5 dots?",
+      "answer": "The 7 bamboo leaves one 2 plus two 5s, or three. The 5 dot leaves four 7 bamboo, one more.",
+      "principles": [
+        "Lock in the pair and finished sets. Compare the remaining copies for the two partial runs."
+      ],
+      "notes": {
+        "mcr": "Check Edge Wait on 7 bamboo. Four unseen copies cannot guarantee eight fan.",
+        "taiwan": "Green and the character runs give three sets. Compare which block becomes the fourth before waiting for the fifth."
+      }
+    },
+    "zh-tw": {
+      "title": "進階測驗，先補邊張還是兩面？",
+      "lead": "把兩種摸牌後的手牌分別寫出來，比較聽牌張。",
+      "walkthrough": "紅中作將。摸二筒打東後只等七條。摸七條打東則等二筒或五筒。兩條路線都能聽牌。",
+      "pitfall": "不要把進張枚數和進張後剩餘的枚數加在一起。",
+      "question": "桌面已見三張二筒、兩張五筒，七條未見。摸七條和摸五筒哪種結果更寬？",
+      "answer": "摸七條後只剩 1 + 2 = 3 張。摸五筒後等四張七條，反而多一張。",
+      "principles": [
+        "先固定對子與完整面子，再比較兩組搭子的剩餘張數。"
+      ],
+      "notes": {
+        "mcr": "若只聽七條，再檢查邊張一番能否兼計。四張牌不保證八番。",
+        "taiwan": "發刻與兩組萬子已完成。選擇第四組先補哪一搭，再等第五組。"
+      }
+    }
+  },
+  "taiwanDiagram": "234m 678m 666z 34p 89s 77z 1z"
+}

@@ -1,0 +1,77 @@
+{
+  "id": "defense.rank",
+  "slug": "rank",
+  "diagram": "1m 5p 3z",
+  "updated": "2026-12-13",
+  "related": [
+    "safe",
+    "suji",
+    "reading"
+  ],
+  "copy": {
+    "zh": {
+      "title": "危险度怎么排序？",
+      "lead": "按对手可能使用的牌形逐一排查，先看直接证据，再比较可用的听法。",
+      "walkthrough": "五筒能补三四、四六、六七筒。一万只能补二三万的顺子。西风不能补顺子。",
+      "pitfall": "可用形状的数量不等于真实概率，做清一色或特殊型会改变风险。",
+      "question": "三张西已在桌面，最后一张在手。普通型还能单骑西吗？",
+      "answer": "对手没有西可作单骑底牌，也不能持有西对子。若规则有十三幺等特殊型，仍要另查。",
+      "principles": [
+        "弃胡时要知道：手里哪张最安全，哪张最危险。",
+        "数一数「还有几种听法能点到它」，越少越安全。"
+      ],
+      "notes": {
+        "mcr": "还要检查十三幺与全不靠。对手缺最后一种风牌时，第四张西也可能完成特殊型。",
+        "taiwan": "牌感台麻不采用十三幺。若启用嚦咕嚦咕，七对加暗刻也不能用一张孤立的西。"
+      }
+    },
+    "ja": {
+      "title": "危険度をどう並べる？",
+      "lead": "直接の情報から調べ、相手が使える待ちの種類を比べます。",
+      "walkthrough": "五筒は三四・四六・六七筒を完成させます。一萬でできる順子は一二三萬だけ。西で順子はできません。",
+      "pitfall": "形の数は実際の確率とは違います。染め手や特殊形で変わります。",
+      "question": "西が場に3枚、最後の1枚が自分の手。一般形で西単騎はありますか？",
+      "answer": "相手は西を1枚も持てないので単騎も対子もありません。国士無双などは別に確認します。",
+      "principles": [
+        "オリるときは、手牌のどれが一番安全で、どれが一番危険かを知る必要があります。",
+        "「何通りの待ちに当たるか」を数えます。少ないほど安全。"
+      ],
+      "notes": {
+        "mcr": "十三么と全不靠も確認します。最後の風牌が足りない形なら西で完成することがあります。",
+        "taiwan": "牌感の台湾では国士はありません。嚦咕嚦咕でも西1枚だけは使えません。"
+      }
+    },
+    "en": {
+      "title": "How do you rank discard danger?",
+      "lead": "Start with direct evidence, then compare the shapes each tile could finish.",
+      "walkthrough": "5 dots fits 3–4, 4–6 and 6–7 dots. A 1 character completes only one run, 1–2–3. West cannot complete a run.",
+      "pitfall": "The number of shapes is not a probability. Flushes and special hands change the comparison.",
+      "question": "Three Wests are exposed and you hold the last one. Can someone wait on West for a standard pair?",
+      "answer": "No opponent can hold a West as the seed of a pair or triplet. Check special hands such as Thirteen Orphans separately.",
+      "principles": [
+        "When folding, know which of your tiles is safest and which is most dangerous.",
+        "Count how many waits could still win on it. Fewer is safer."
+      ],
+      "notes": {
+        "mcr": "Check Orphans and Knitted Honors. A missing wind could still finish a special hand.",
+        "taiwan": "TileSense Taiwan excludes Orphans. Even optional Ligu cannot use a lone West without another copy."
+      }
+    },
+    "zh-tw": {
+      "title": "危險度怎麼排序？",
+      "lead": "按對手可能使用的牌形逐一排查，先看直接證據，再比較可用的聽法。",
+      "walkthrough": "五筒能補三四、四六、六七筒。一萬只能補二三萬的順子。西風不能補順子。",
+      "pitfall": "可用形狀的數量不等於真實概率，做清一色或特殊型會改變風險。",
+      "question": "三張西已在桌面，最後一張在手。普通型還能單騎西嗎？",
+      "answer": "對手沒有西可作單騎底牌，也不能持有西對子。若規則有十三幺等特殊型，仍要另查。",
+      "principles": [
+        "棄胡時要知道：手裡哪張最安全，哪張最危險。",
+        "數一數「還有幾種聽法能點到它」，越少越安全。"
+      ],
+      "notes": {
+        "mcr": "還要檢查十三幺與全不靠。對手缺最後一種風牌時，第四張西也可能完成特殊型。",
+        "taiwan": "牌感台麻不採用十三幺。若啟用嚦咕嚦咕，七對加暗刻也不能用一張孤立的西。"
+      }
+    }
+  }
+}

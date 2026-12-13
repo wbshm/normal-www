@@ -1,0 +1,82 @@
+{
+  "id": "calls.when",
+  "slug": "when",
+  "diagram": "123m 456p 34s 55z 77z 4z",
+  "updated": "2026-12-13",
+  "related": [
+    "calls",
+    "after",
+    "call-review"
+  ],
+  "copy": {
+    "zh": {
+      "title": "别人打红中，该不该碰？",
+      "lead": "先模拟碰牌和随后舍牌，再检查离听牌的距离与计分条件。",
+      "walkthrough": "碰红中，打北。白板仍是将，三四条两面听二五条。若碰掉的是唯一一对，就得重新找将。",
+      "pitfall": "碰牌把三张牌固定了，不能再拆这组去调整。",
+      "question": "若不碰，自己摸到二条后打北，还听什么？",
+      "answer": "二三四条已经成组。余下白板和红中两对，听白或中，各最多两张，另扣已见红中。",
+      "principles": [
+        "鸣牌：拿别人打出的牌，凑成面子亮出来。吃、碰、杠都是鸣牌。",
+        "鸣牌就像免费摸到这张牌。但手牌会变少，亮出的牌也不能再改。"
+      ],
+      "notes": {
+        "riichi": "碰中已有役牌一番，保留了和牌资格，但也失去门清立直的机会。",
+        "mcr": "箭刻本身只有两番。结合整手检查是否满足八番，不能看到听牌就认定能和。",
+        "taiwan": "先把八万刻子计入固定面子，再看碰中能否提速，记得扣去门清台。"
+      }
+    },
+    "ja": {
+      "title": "中が出たらポンする？",
+      "lead": "ポンと直後の打牌を一緒に考え、テンパイまでの距離と得点条件を確認します。",
+      "walkthrough": "中をポンして北を切ると白が雀頭、三四索の二・五索待ち。唯一の対子をポンすると雀頭を作り直します。",
+      "pitfall": "ポンした3枚は後から組み替えられません。",
+      "question": "鳴かずに二索を引いて北を切ると何待ち？",
+      "answer": "二三四索が完成し白と中のシャンポンです。最大各2枚から既に切られた中を引きます。",
+      "principles": [
+        "鳴き：他の人の捨て牌を取って面子を作り、さらすこと。チー・ポン・カンはすべて鳴きです。",
+        "鳴きはその牌をただで引くようなもの。ただし手牌は減り、さらした牌は変えられません。"
+      ],
+      "notes": {
+        "riichi": "中のポンで役牌1飜は確保できますが門前リーチはできません。",
+        "mcr": "箭刻だけでは2点です。手全体で8点に達するか調べます。",
+        "taiwan": "八萬の刻子を含めて数え、中のポンによる速度と門清の台を比べます。"
+      }
+    },
+    "en": {
+      "title": "Should you call a discarded red dragon?",
+      "lead": "Simulate both the call and discard, then check readiness and scoring conditions.",
+      "walkthrough": "Call the red triplet and cut North. The whites remain the pair. The 3–4 bamboo now waits on 2 or 5. Calling your only pair would remove the eyes.",
+      "pitfall": "Three exposed tiles become fixed. You lose the option to rearrange them.",
+      "question": "If you pass, draw 2 bamboo and discard North, what is your wait?",
+      "answer": "The 2–3–4 is complete. Either white or red completes a triplet. Start with two of each and subtract the red already discarded.",
+      "principles": [
+        "Calling: taking someone's discard to complete a meld and showing it. Chow, pung and kong are all calls.",
+        "A call is like drawing that tile for free. But your hand gets smaller, and the shown tiles can't change."
+      ],
+      "notes": {
+        "riichi": "The red triplet supplies a yaku but opening closes the riichi option.",
+        "mcr": "A dragon pung alone is worth two fan. Check the complete hand before claiming a win.",
+        "taiwan": "Include the 8-character triplet among your sets. Weigh speed against losing the closed-hand bonus."
+      }
+    },
+    "zh-tw": {
+      "title": "別人打紅中，該不該碰？",
+      "lead": "先模擬碰牌和隨後捨牌，再檢查離聽牌的距離與計分條件。",
+      "walkthrough": "碰紅中，打北。白板仍是將，三四條兩面聽二五條。若碰掉的是唯一一對，就得重新找將。",
+      "pitfall": "碰牌把三張牌固定了，不能再拆這組去調整。",
+      "question": "若不碰，自己摸到二條後打北，還聽什麼？",
+      "answer": "二三四條已經成組。余下白板和紅中兩對，聽白或中，各最多兩張，另扣已見紅中。",
+      "principles": [
+        "鳴牌：拿別人打出的牌，湊成面子亮出來。吃、碰、槓都是鳴牌。",
+        "鳴牌就像免費摸到這張牌。但手牌會變少，亮出的牌也不能再改。"
+      ],
+      "notes": {
+        "riichi": "碰中已有役牌一番，保留了和牌資格，但也失去門清立直的機會。",
+        "mcr": "箭刻本身只有兩番。結合整手檢查是否滿足八番，不能看到聽牌就認定能和。",
+        "taiwan": "先把八萬刻子計入固定面子，再看碰中能否提速，記得扣去門清台。"
+      }
+    }
+  },
+  "taiwanDiagram": "123m 456p 888m 34s 55z 77z 4z"
+}

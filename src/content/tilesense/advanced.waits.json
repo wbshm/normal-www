@@ -1,0 +1,85 @@
+{
+  "id": "advanced.waits",
+  "slug": "waits",
+  "diagram": "34m 46p 89s 55z 66z",
+  "updated": "2026-12-13",
+  "related": [
+    "shape",
+    "complex",
+    "iishanten"
+  ],
+  "copy": {
+    "zh": {
+      "title": "两面、坎张、边张和双碰怎么区分？",
+      "lead": "先固定其他组，逐个列出能让局部形状完成的牌。",
+      "walkthrough": "三四万等二五万。四六筒只等五筒。八九条只等七条。最后两对若都保留，可以等白或发变成刻子。",
+      "pitfall": "双碰虽有两种听牌，每种自己已经拿着两张。",
+      "question": "若已有两张发在牌河，白发双碰还剩多少张？",
+      "answer": "发已用完。两张白在手，没有其他白可见时还剩两张白。",
+      "principles": [
+        "两面：等 2 种牌，最多 8 张。",
+        "坎张、边张：只等 1 种，最多 4 张。",
+        "双碰：2 个对子，摸到哪个都能变刻子。"
+      ],
+      "notes": {
+        "riichi": "单骑时四组已齐，最后等一张配对。平和则需要两面听。",
+        "mcr": "边张、坎张、单钓将都要确认只听一种牌，不能从多面听中只选一边计。",
+        "taiwan": "五组做完后只等眼叫单钓，两个对子等刻子常叫对倒。"
+      }
+    },
+    "ja": {
+      "title": "両面・嵌張・辺張・シャンポンの違いは？",
+      "lead": "他の面子を固定し、それぞれ何が入れば完成するか書き出します。",
+      "walkthrough": "三四萬は二・五萬。四六筒は五筒。八九索は七索。白と發の対子を残せばどちらかを刻子にできます。",
+      "pitfall": "シャンポンは2種類でも、各2枚を自分で使っています。",
+      "question": "河に發が2枚あれば白と發のシャンポンは残り何枚？",
+      "answer": "發はもうありません。白は手に2枚で、他に見えなければあと2枚です。",
+      "principles": [
+        "両面：2種類待ち、最大8枚。",
+        "嵌張・辺張：1種類だけ、最大4枚。",
+        "シャンポン：対子2つ、どちらかが刻子になれば和了。"
+      ],
+      "notes": {
+        "riichi": "単騎は4面子が完成し雀頭を待つ形です。平和は両面が必要です。",
+        "mcr": "辺張・嵌張・単釣将は待ちが1種類か調べます。片側だけを選べません。",
+        "taiwan": "5面子後の雀頭待ちは単釣、二つの対子待ちは対倒とも呼びます。"
+      }
+    },
+    "en": {
+      "title": "How do common waits differ?",
+      "lead": "Hold the rest fixed and list every completion for each pattern separately.",
+      "walkthrough": "3–4 characters takes 2 or 5. The 4–6 dots need 5. The 8–9 bamboo need 7. With the two dragon pairs either dragon makes a triplet.",
+      "pitfall": "A double-pair wait has two types, but you hold two copies of each.",
+      "question": "If two greens are in the river, how many copies remain for the double-pair wait?",
+      "answer": "No greens remain. With two whites in hand and none exposed, two whites remain.",
+      "principles": [
+        "Two-sided wait: 2 kinds, up to 8 tiles.",
+        "Closed and edge waits: only 1 kind, up to 4 tiles.",
+        "Double-pair wait: two pairs, and either one can become a pung."
+      ],
+      "notes": {
+        "riichi": "A pair wait has four finished sets. Pinfu needs a two-sided final run.",
+        "mcr": "Edge, Closed and Single Wait require checking the whole wait. Do not claim a one-type wait bonus on a multi-way wait.",
+        "taiwan": "With five finished sets, a wait for the eyes is called dan diao. Two pairs waiting for a triplet form dui dao."
+      }
+    },
+    "zh-tw": {
+      "title": "兩面、坎張、邊張和雙碰怎麼區分？",
+      "lead": "先固定其他組，逐個列出能讓局部形狀完成的牌。",
+      "walkthrough": "三四萬等二五萬。四六筒只等五筒。八九條只等七條。最後兩對若都保留，可以等白或發變成刻子。",
+      "pitfall": "雙碰雖有兩種聽牌，每種自己已經拿著兩張。",
+      "question": "若已有兩張發在牌河，白發雙碰還剩多少張？",
+      "answer": "發已用完。兩張白在手，沒有其他白可見時還剩兩張白。",
+      "principles": [
+        "兩面：等 2 種牌，最多 8 張。",
+        "坎張、邊張：只等 1 種，最多 4 張。",
+        "雙碰：2 個對子，摸到哪個都能變刻子。"
+      ],
+      "notes": {
+        "riichi": "單騎時四組已齊，最後等一張配對。平和則需要兩面聽。",
+        "mcr": "邊張、坎張、單釣將都要確認只聽一種牌，不能從多面聽中只選一邊計。",
+        "taiwan": "五組做完後只等眼叫單釣，兩個對子等刻子常叫對倒。"
+      }
+    }
+  }
+}

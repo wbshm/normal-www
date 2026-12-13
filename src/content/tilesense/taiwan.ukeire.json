@@ -1,0 +1,69 @@
+{
+  "id": "taiwan.ukeire",
+  "slug": "ukeire",
+  "diagram": "123m 789m 666z 456p 23s 55z",
+  "updated": "2026-12-13",
+  "related": [
+    "shanten",
+    "partials",
+    "waits"
+  ],
+  "copy": {
+    "zh": {
+      "title": "十六张的有效牌怎么扣？",
+      "lead": "先找让向听下降的牌，再从每种四张中扣除手牌与桌面可见的牌。",
+      "walkthrough": "四组面子加一对眼已经固定，二三条等一、四条。若外面出现三张一条，两张四条，还剩一张一条和两张四条。",
+      "pitfall": "花牌补进后单独处理，不能当成一条或四条的替代品。",
+      "question": "再露出最后一张一条，听牌形状和剩余张数各如何？",
+      "answer": "结构仍是两面，实际只剩两张四条可用。不要因为少一种活张就把向听数加一。",
+      "principles": [
+        "摸到后能让向听数变小的牌，叫进张。",
+        "16 张牌有 5 组面子 + 1 对眼，同样先拆出各组搭子。",
+        "同一种牌，一副麻将里一共有 4 张。"
+      ],
+      "notes": {}
+    },
+    "ja": {
+      "title": "16枚の有効牌はどう引き算する？",
+      "lead": "シャンテン数を下げる種類を探し、各4枚から手牌と場の分を除きます。",
+      "walkthrough": "4面子と雀頭を固定。二三索は一・四索待ちで、一索3枚と四索2枚が見えれば残りは一索1枚、四索2枚です。",
+      "pitfall": "花牌は補充し、待ちの代わりには使えません。",
+      "question": "最後の一索が見えたら待ちと枚数は？",
+      "answer": "形は両面のまま、実際には四索2枚だけです。シャンテン数は増えません。",
+      "principles": [
+        "引くとシャンテン数が減る牌を有効牌（受け入れ）といいます。",
+        "台湾16枚（5面子＋1雀頭）も、同じようにブロックに分けて数えます。",
+        "同じ牌は1セットに 4枚 ずつあります。"
+      ],
+      "notes": {}
+    },
+    "en": {
+      "title": "How do you count effective tiles with 16 tiles?",
+      "lead": "Find improving types. Subtract held and exposed copies from four of each.",
+      "walkthrough": "Four sets and the eyes are fixed. The 2–3 bamboo waits on 1 and 4. With three 1s and two 4s exposed, one 1 and two 4s remain.",
+      "pitfall": "A flower is replaced. It cannot stand in for a 1 or 4.",
+      "question": "The last 1 bamboo appears. How does that change the wait?",
+      "answer": "The shape stays two-sided. Only two 4 bamboo remain available. Structural shanten has not increased.",
+      "principles": [
+        "Tiles that lower your shanten when drawn are effective tiles.",
+        "With 5 melds + 1 eye in 16-tile Taiwan, break the hand into blocks the same way.",
+        "Each tile comes in 4 copies in a set."
+      ],
+      "notes": {}
+    },
+    "zh-tw": {
+      "title": "十六張的有效牌怎麼扣？",
+      "lead": "先找讓向聽下降的牌，再從每種四張中扣除手牌與桌面可見的牌。",
+      "walkthrough": "四組面子加一對眼已經固定，二三條等一、四條。若外面出現三張一條，兩張四條，還剩一張一條和兩張四條。",
+      "pitfall": "花牌補進後單獨處理，不能當成一條或四條的替代品。",
+      "question": "再露出最後一張一條，聽牌形狀和剩餘張數各如何？",
+      "answer": "結構仍是兩面，實際只剩兩張四條可用。不要因為少一種活張就把向聽數加一。",
+      "principles": [
+        "摸到後能讓向聽數變小的牌，叫進張。",
+        "16 張牌有 5 組面子 + 1 對眼，同樣先拆出各組搭子。",
+        "同一種牌，一副麻將裡一共有 4 張。"
+      ],
+      "notes": {}
+    }
+  }
+}

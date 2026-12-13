@@ -7,6 +7,7 @@ import { copy } from '../lib/i18n';
 import { pagePath, pageUrl, withBase } from '../lib/urls';
 import Layout from '../layouts/Layout.astro';
 import Home from '../components/Home.astro';
+import TileSenseHome from '../components/tilesense/Home.astro';
 import Product from '../components/Product.astro';
 import Document from '../components/Document.astro';
 
@@ -76,13 +77,15 @@ const structuredData = app && entry?.data.kind === 'overview' && app.status !== 
   name: appName,
   description,
   operatingSystem: app.requirement,
-  image: new URL(withBase(app.icon), site.url).href,
-  url: new URL(pageUrl(locale, app.slug), site.url).href,
+  image: app.slug === 'tilesense' ? new URL(app.icon, 'https://wangrq.cn').href : new URL(withBase(app.icon), site.url).href,
+  url: app.slug === 'tilesense' ? new URL(pagePath(locale, app.slug), 'https://wangrq.cn').href : new URL(pageUrl(locale, app.slug), site.url).href,
   ...(app.status === 'available' && { downloadUrl: storeUrlFor(app, productLocale) }),
 }] : [];
 ---
 <Layout {locale} {title} {description} slug={app?.slug ?? policyApp?.slug} kind={entry?.data.kind} image={app?.icon} {availableLocales} {appBrand} {structuredData}>
   {!entry && <Home locale={homeLocale} />}
-  {app && entry?.data.kind === 'overview' && Content && <Product app={app} locale={productLocale}><Content /></Product>}
+  {app && entry?.data.kind === 'overview' && Content && (app.slug === 'tilesense' && locale !== 'de'
+    ? <TileSenseHome {app} {locale}><Content /></TileSenseHome>
+    : <Product app={app} locale={productLocale}><Content /></Product>)}
   {entry && entry.data.kind !== 'overview' && Content && <Document app={app} appName={policyName} locale={locale} kind={entry.data.kind} title={entry.data.title} description={entry.data.description} headings={rendered?.headings ?? []} updated={entry.data.updated}><Content /></Document>}
 </Layout>

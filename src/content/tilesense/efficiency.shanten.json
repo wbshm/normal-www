@@ -1,0 +1,85 @@
+{
+  "id": "efficiency.shanten",
+  "slug": "shanten",
+  "diagram": "123m 789m 45p 23s 55z",
+  "updated": "2026-12-13",
+  "related": [
+    "ukeire",
+    "partials",
+    "iishanten"
+  ],
+  "copy": {
+    "zh": {
+      "title": "麻将向听数怎么算？",
+      "lead": "听牌记作 0 向听。还需要一次有效摸打才能听牌，就是一向听。",
+      "walkthrough": "图中省去一张孤立北风。两组万子已经完成，白板是将。四五筒和二三条各差一张。摸六筒后打北，就听一、四条。",
+      "pitfall": "数缺口时，最后一次完成和型不计入到听牌的距离。",
+      "question": "若改摸四条，打掉图外的北风后听什么？",
+      "answer": "二三四条完成，剩四五筒等三筒或六筒。打北后为 0 向听。",
+      "principles": [
+        "面子是 3 张一组：连着的叫顺子，一样的叫刻子。",
+        "再来看雀头：2 张一样的牌，也叫对子。一手胡牌只要 1 对。",
+        "只差 1 张就能胡，叫听牌。",
+        "向听数：离听牌还差几张。数字越小，离胡越近。"
+      ],
+      "notes": {
+        "mcr": "此处按普通型计算。七对、十三幺和组合龙要分开检查；听牌也未必已够八番。",
+        "riichi": "六种对子加另一种单牌可听七对子，不能只数顺子。"
+      }
+    },
+    "ja": {
+      "title": "シャンテン数の数え方",
+      "lead": "テンパイは0シャンテン。あと1回の有効なツモと打牌でテンパイなら1シャンテンです。",
+      "walkthrough": "萬子の順子が二つ、白が雀頭。四五筒と二三索はそれぞれあと1枚です。六筒を引き、余分な牌を切れば索子の両面が残ります。",
+      "pitfall": "最後のアガリ牌を引く1回はテンパイまでの距離に数えません。",
+      "question": "図に孤立した北を加えて13枚とします。四索を引いて北を切ると何待ち？",
+      "answer": "二三四索ができて残る四五筒は三・六筒待ち。北を切った後は0シャンテンです。",
+      "principles": [
+        "面子 は3枚1組：連続した3枚が 順子、同じ3枚が 刻子。",
+        "次は 雀頭：同じ牌2枚で、対子 ともいいます。和了には1組だけ必要です。",
+        "あと 1枚 で和了れる状態を テンパイ（聴牌） といいます。",
+        "シャンテン数（向聴数）：テンパイまであと何枚か。小さいほど和了に近い。"
+      ],
+      "notes": {
+        "mcr": "ここでは一般形を計算。七対、十三么、組合龍は別に調べ、8点の条件も確認します。",
+        "riichi": "6対子と別の単独牌なら七対子のテンパイです。順子以外も数えます。"
+      }
+    },
+    "en": {
+      "title": "How do you calculate shanten?",
+      "lead": "Tenpai is zero shanten. If one improving draw and discard can put you in tenpai, you are one shanten away.",
+      "walkthrough": "The character runs are complete and the whites are your pair. Both 4–5 dots and 2–3 bamboo need one tile. Draw 6 dots and discard an extra tile to leave the bamboo wait.",
+      "pitfall": "Do not count the eventual winning draw when measuring distance to tenpai.",
+      "question": "Add a lone North to make 13 tiles. Draw 4 bamboo and discard North. What remains?",
+      "answer": "You have 2–3–4 bamboo. The 4–5 dots now wait on 3 or 6 dots. After discarding North you are at zero shanten.",
+      "principles": [
+        "A meld is a set of 3: three in a row is a run, three the same is a pung.",
+        "Next, the pair: two of the same tile. A winning hand needs exactly 1.",
+        "When you're just 1 tile from winning, you're tenpai.",
+        "Shanten: how many tiles you are from tenpai. The smaller, the closer to winning."
+      ],
+      "notes": {
+        "mcr": "Compare special shapes separately, including Seven Pairs, Thirteen Orphans and Knitted Straight. Reaching zero does not certify 8 fan.",
+        "riichi": "Six distinct pairs and a seventh single type are ready for Seven Pairs. Look beyond runs."
+      }
+    },
+    "zh-tw": {
+      "title": "麻將向聽數怎麼算？",
+      "lead": "聽牌記作 0 向聽。還需要一次有效摸打才能聽牌，就是一向聽。",
+      "walkthrough": "圖中省去一張孤立北風。兩組萬子已經完成，白板是將。四五筒和二三條各差一張。摸六筒後打北，就聽一、四條。",
+      "pitfall": "數缺口時，最後一次完成和型不計入到聽牌的距離。",
+      "question": "若改摸四條，打掉圖外的北風後聽什麼？",
+      "answer": "二三四條完成，剩四五筒等三筒或六筒。打北後為 0 向聽。",
+      "principles": [
+        "面子是 3 張一組：連著的叫順子，一樣的叫刻子。",
+        "再來看雀頭：2 張一樣的牌，也叫對子。一手胡牌只要 1 對。",
+        "只差 1 張就能胡，叫聽牌。",
+        "向聽數：離聽牌還差幾張。數字越小，離胡越近。"
+      ],
+      "notes": {
+        "mcr": "此處按普通型計算。七對、十三幺和組合龍要分開檢查；聽牌也未必已夠八番。",
+        "riichi": "六種對子加另一種單牌可聽七對子，不能只數順子。"
+      }
+    }
+  }
+}

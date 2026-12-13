@@ -1,0 +1,81 @@
+{
+  "id": "advanced.pairs",
+  "slug": "pairs",
+  "diagram": "22m 66p 88s 34p",
+  "updated": "2026-12-13",
+  "related": [
+    "blocks",
+    "iishanten",
+    "waits"
+  ],
+  "copy": {
+    "zh": {
+      "title": "对子太多，先拆哪一对？",
+      "lead": "先留一对当将，再看其余对子能否改成顺子。",
+      "walkthrough": "二万与八条都远离其他牌，六筒却紧挨三四筒。拆一张六筒后，摸五筒可以重排筒子部分。",
+      "pitfall": "不要只数对子。若三四筒也依赖五筒，这张进张只能分配一次。",
+      "question": "只看刻子机会，两个六筒还剩几张可以碰成刻子？",
+      "answer": "最多两张。若桌面已见一张六筒，则只剩一张。比较三四筒最多八张的两面，这一对发展更窄。",
+      "principles": [
+        "手里的对子不是越多越好。",
+        "对子等第 3 张，只剩 2 张能摸；两面搭子能等 8 张。",
+        "拆哪一对？看它旁边有没有能连起来的牌。"
+      ],
+      "notes": {
+        "mcr": "摸到第四张同牌时，国标七对可把未开杠的四张算作两对。",
+        "taiwan": "若启用嚦咕嚦咕，先看能否保留七对和另一种暗刻。"
+      }
+    },
+    "ja": {
+      "title": "対子が多いとき、どれをほぐす？",
+      "lead": "まず雀頭を確保し、残りの対子が順子に移れるかを見ます。",
+      "walkthrough": "二萬と八索は孤立。六筒には三四筒が近く、六筒を1枚外しても五筒で形を組み替えられます。",
+      "pitfall": "三四筒も五筒を使うので、同じ牌を二つの組に使えません。",
+      "question": "六筒の対子を刻子にできる牌は最大何枚？",
+      "answer": "2枚。場に1枚出ていれば残り1枚です。最大8枚ある三四筒の両面より狭い形です。",
+      "principles": [
+        "対子 は多ければいいわけではありません。",
+        "対子の3枚目は残り2枚だけ。両面ターツなら8枚待てます。",
+        "どの対子を崩す？近くにつながる牌があるかを見ます。"
+      ],
+      "notes": {
+        "mcr": "中国公式では未宣言の4枚を七対の2組にできます。",
+        "taiwan": "嚦咕嚦咕を使う場合は7対子と別の暗刻も検討します。"
+      }
+    },
+    "en": {
+      "title": "Which pair should you break?",
+      "lead": "Reserve a pair for the eyes. Look for another pair whose remaining tile connects to a run.",
+      "walkthrough": "The 2 characters and 8 bamboo stand alone. A 6 dot sits near 3–4 dots. Drop one 6 and a 5 can reshape the dots.",
+      "pitfall": "The 3–4 also wants a 5. One copy cannot serve in two runs at once.",
+      "question": "How many tiles can turn the 6-dot pair into a triplet?",
+      "answer": "Two at most. One visible 6 leaves one. Compare this with up to eight completions for 3–4 dots.",
+      "principles": [
+        "More pairs is not always better.",
+        "A pair waiting for a third has only 2 copies left. A two-sided partial waits on 8.",
+        "Which pair? Look for one with tiles nearby it can connect to."
+      ],
+      "notes": {
+        "mcr": "Four identical undeclared tiles may count as two pairs in MCR.",
+        "taiwan": "If Ligu is enabled, check for seven pairs and a separate concealed triplet."
+      }
+    },
+    "zh-tw": {
+      "title": "對子太多，先拆哪一對？",
+      "lead": "先留一對當將，再看其餘對子能否改成順子。",
+      "walkthrough": "二萬與八條都遠離其他牌，六筒卻緊挨三四筒。拆一張六筒後，摸五筒可以重排筒子部分。",
+      "pitfall": "不要只數對子。若三四筒也依賴五筒，這張進張只能分配一次。",
+      "question": "只看刻子機會，兩個六筒還剩幾張可以碰成刻子？",
+      "answer": "最多兩張。若桌面已見一張六筒，則只剩一張。比較三四筒最多八張的兩面，這一對發展更窄。",
+      "principles": [
+        "手裡的對子不是越多越好。",
+        "對子等第 3 張，只剩 2 張能摸；兩面搭子能等 8 張。",
+        "拆哪一對？看它旁邊有沒有能連起來的牌。"
+      ],
+      "notes": {
+        "mcr": "摸到第四張同牌時，國標七對可把未開槓的四張算作兩對。",
+        "taiwan": "若啟用嚦咕嚦咕，先看能否保留七對和另一種暗刻。"
+      }
+    }
+  }
+}

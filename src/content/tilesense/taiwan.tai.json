@@ -1,0 +1,65 @@
+{
+  "id": "taiwan.tai",
+  "slug": "tai",
+  "diagram": "123m 456p 789s 345m 777z 22p",
+  "updated": "2026-12-13",
+  "related": [
+    "firstwin",
+    "taiwan-calls",
+    "melds"
+  ],
+  "copy": {
+    "zh": {
+      "title": "底和台怎么换算？",
+      "lead": "先按约定确定台数，再算底分加上台数乘每台分值。",
+      "walkthrough": "看图中的红中刻子。假设本例桌规只计这一项 1 台，无庄家加成，底 30、每台 10，则本次分值为 30 + 10 = 40。",
+      "pitfall": "底分只加一次。门清、自摸、庄家及花牌信息不能只靠排列好的牌面推定。",
+      "question": "若另一局已核对为 4 台，底与每台分值相同，分值是多少？",
+      "answer": "30 + 4 × 10 = 70。若是自摸，还需要按桌规分别算各家分值。",
+      "principles": [
+        "台湾计分用 底 + 台：总分 = 底分 +（总台数 × 每台分值）。",
+        "门清（1）+ 自摸（1）+ 不求人（+1）= 3 台！"
+      ],
+      "notes": {}
+    },
+    "ja": {
+      "title": "台湾麻雀の底と台の計算方法は？",
+      "lead": "卓で決めた台数を確認し、底に台数と1台の値の積を加えます。",
+      "walkthrough": "中の刻子に注目。中の1台のみを数える練習で親の加算なし、底30・1台10なら30＋10＝40です。",
+      "pitfall": "底は1回だけです。門清・自摸・親・花牌の情報は並べた手だけでは決まりません。",
+      "question": "別の例で合計4台なら同じ設定でいくつ？",
+      "answer": "30＋4×10＝70。自摸なら各家について取り決めに沿い計算します。",
+      "principles": [
+        "計算は 底（ベース）＋台：総得点 ＝ 底 ＋（合計台数 × 1台の点）。",
+        "基本コンボ：門前(1)＋ツモ(1)＋不求人(+1) ＝ 合計 3台！"
+      ],
+      "notes": {}
+    },
+    "en": {
+      "title": "How do base points and tai work?",
+      "lead": "Confirm the award list first. Add the base once to the number of tai times the per-tai value.",
+      "walkthrough": "Focus on the red dragon triplet. Suppose it is the only award here at one tai with no dealer adjustment. A base of 30 and 10 per tai gives 40.",
+      "pitfall": "Do not multiply the base. A sorted hand cannot tell you the dealer, flowers, calls or source of the winning tile.",
+      "question": "In another hand, four tai are confirmed. What is the result on the same scale?",
+      "answer": "30 + 4 × 10 = 70. For a self-draw, check each player’s amount under the agreed rules.",
+      "principles": [
+        "Taiwan uses Base + Tai: total = Base + (Total Tai × per-tai points).",
+        "Core bonus: Concealed (1) + Self-draw (1) + Buqiuren (+1) = 3 tai!"
+      ],
+      "notes": {}
+    },
+    "zh-tw": {
+      "title": "底和台怎麼換算？",
+      "lead": "先按約定確定台數，再算底分加上台數乘每台分值。",
+      "walkthrough": "看圖中的紅中刻子。假設本例桌規只計這一項 1 台，無莊家加成，底 30、每台 10，則本次分值為 30 + 10 = 40。",
+      "pitfall": "底分只加一次。門清、自摸、莊家及花牌信息不能只靠排列好的牌面推定。",
+      "question": "若另一局已核對為 4 台，底與每台分值相同，分值是多少？",
+      "answer": "30 + 4 × 10 = 70。若是自摸，還需要按桌規分別算各家分值。",
+      "principles": [
+        "台灣計分用 底 + 台：總分 = 底分 +（總台數 × 每台分值）。",
+        "門清（1）+ 自摸（1）+ 不求人（+1）= 3 台！"
+      ],
+      "notes": {}
+    }
+  }
+}

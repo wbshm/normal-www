@@ -1,0 +1,78 @@
+{
+  "id": "calls.test",
+  "slug": "call-review",
+  "diagram": "234m 567p 34s 55z 66z 4z",
+  "updated": "2026-12-13",
+  "related": [
+    "when",
+    "after",
+    "calls"
+  ],
+  "copy": {
+    "zh": {
+      "title": "鸣牌测验，吃二条和碰发有什么差别？",
+      "lead": "把上家打二条和另一家打发当作两个独立场景，比较打北后的听口。",
+      "walkthrough": "吃二条后留下白发双碰；碰发后白作将，留下三四条两面。两者都进听。",
+      "pitfall": "只能选一条分支，不能同时拿到两张来牌。",
+      "question": "没有其他已见牌时，两种听口各有多少张？",
+      "answer": "白发各两张，共四张。碰发后听二、五条，各四张，共八张。最后还要检查能否合法和牌。",
+      "principles": [
+        "每次模拟只固定一组新面子，然后选出要打的牌，最后数听口。"
+      ],
+      "notes": {
+        "riichi": "碰发能先确定役牌。吃二条的分支则要检查最后是否以白或发的刻子取得役。",
+        "mcr": "碰发和吃二条都要重算公开后的番种。听口更宽不能代替八番起和。",
+        "taiwan": "一万刻子在两条路线中都是第三组。鸣牌固定第四组，听口决定最后的第五组。"
+      }
+    },
+    "ja": {
+      "title": "鳴きテスト、二索チーと發ポンの違いは？",
+      "lead": "上家の二索と別の相手の發を別々の場面とし、北を切った後の待ちを比べます。",
+      "walkthrough": "二索をチーすると白と發のシャンポン。發をポンすると白が雀頭で三四索の両面。どちらもテンパイです。",
+      "pitfall": "二つは別の場面で、両方の牌をもらえるわけではありません。",
+      "question": "他に見えていないとき、それぞれ何枚待ちですか？",
+      "answer": "白と發は各2枚で計4枚。發ポン後は二・五索が各4枚で計8枚。最後にアガリ条件を確認します。",
+      "principles": [
+        "新たに固定する面子を一つだけ選び、打牌を決めた後で待ちを数えます。"
+      ],
+      "notes": {
+        "riichi": "發のポンなら役を先に確保できます。二索チーなら最後に白か發の刻子ができるか見ます。",
+        "mcr": "發ポンと二索チーでそれぞれ副露後の点数を再計算します。広さだけで8点にはなりません。",
+        "taiwan": "一萬の刻子が三組目。鳴いて四組目、待ちが五組目を決めます。"
+      }
+    },
+    "en": {
+      "title": "Call check: chow a 2 or pung Green?",
+      "lead": "Compare two independent offers, a 2 bamboo from the left or a green dragon from across. Discard North after either call.",
+      "walkthrough": "The chow leaves a double-pair wait for the dragons. The pung leaves the whites as eyes and 3–4 bamboo as the wait. Both reach ready.",
+      "pitfall": "Each line receives one offered tile only.",
+      "question": "With nothing else visible, how many copies does each line accept?",
+      "answer": "Two whites and two greens give four. After the pung, four 2s and four 5s give eight. Check scoring eligibility before claiming a win.",
+      "principles": [
+        "Fix only one new set per simulation. Choose a discard before counting the resulting waits."
+      ],
+      "notes": {
+        "riichi": "The green pung secures a yaku. In the chow line, check which dragon triplet supplies it at the end.",
+        "mcr": "Recount fan after opening each way. A wider wait alone cannot meet the eight-fan minimum.",
+        "taiwan": "The 1-character triplet is set three. The call fixes the fourth and the wait determines the fifth."
+      }
+    },
+    "zh-tw": {
+      "title": "鳴牌測驗，吃二條和碰發有什麼差別？",
+      "lead": "把上家打二條和另一家打發當作兩個獨立場景，比較打北後的聽牌張。",
+      "walkthrough": "吃二條後留下白發雙碰；碰發後白作將，留下三四條兩面。兩者都進聽。",
+      "pitfall": "只能選一條分支，不能同時拿到兩張來牌。",
+      "question": "沒有其他已見牌時，兩種聽牌張各有多少張？",
+      "answer": "白發各兩張，共四張。碰發後聽二、五條，各四張，共八張。最後還要檢查能否合法和牌。",
+      "principles": [
+        "每次模擬只固定一組新面子，然後選出要打的牌，最後數聽牌張。"
+      ],
+      "notes": {
+        "riichi": "碰發能先確定役牌。吃二條的分支則要檢查最後是否以白或發的刻子取得役。",
+        "mcr": "碰發和吃二條都要重算公開後的番種。聽牌張更寬不能代替八番起和。",
+        "taiwan": "一萬刻子在兩條路線中都是第三組。鳴牌固定第四組，聽牌張決定最後的第五組。"
+      }
+    }
+  },
+  "taiwanDiagram": "234m 567p 111m 34s 55z 66z 4z"
+}
