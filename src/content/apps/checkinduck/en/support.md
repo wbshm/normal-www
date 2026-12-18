@@ -14,9 +14,9 @@ For a technical issue, include your iPhone model, iOS version, app version, what
 
 ## How do automatic check-ins work?
 
-Create a task, select the app that should count toward it, and set your daily deadline, repeat rule, and usage threshold. Automatic check-ins need Apple Screen Time / Family Controls authorization.
+Select an app, reminder time and repeat days. Choose whether to log an app open or a daily usage goal. Automatic logging requires Apple Screen Time permission.
 
-When the selected app reaches the configured daily usage threshold, the task can be marked as completed. This reflects usage time, not completion of a lesson, book, or other activity inside that app. You can also check in manually from the task dashboard when needed.
+When you meet the rule, CheckInDuck saves a local record and cancels remaining reminders for that occurrence. It cannot check you in inside another app. You can also check in manually from Today.
 
 If a check-in is missing, check the authorization, the app selected for that task, and the task rules. Contact us if you need help with the result.
 
@@ -28,13 +28,13 @@ Check the permission you need and the task’s reminder settings. If setup is un
 
 ## Where can I see my progress?
 
-The task dashboard shows today’s task states and supports filtering and manual check-ins. The calendar shows completed, pending, and missed days, along with daily details and notes. Home Screen widgets show today’s habit status.
+See unfinished tasks in Today, pick a date in History for details and notes, or check Statistics for weekly progress and streaks. Clock-in and clock-out are tracked separately.
 
 For a calendar or widget issue, tell us which task and date are affected, and include the status shown in the app and widget.
 
 ## What does Premium unlock?
 
-Premium unlocks unlimited tasks, full history beyond the free window, and custom reminder lead times. The app includes purchase and restore flows through Apple’s App Store services. The in-app purchase screen shows the available options, price, and terms.
+The free version includes one task, seven days of history and customizable early reminders. A one-time Premium purchase unlocks unlimited tasks, full history, task filters and three Home Screen widgets for tasks, streaks and daily quotes. You can purchase or restore Premium through Apple in the app.
 
 If a purchase or restoration does not unlock the expected features, contact us with the app version and any error message. Do not send payment-card details or your Apple Account password.
 

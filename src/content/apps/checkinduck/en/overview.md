@@ -2,26 +2,27 @@
 app: checkinduck
 locale: en
 kind: overview
-title: CheckInDuck — Automatic check-ins for app usage
-description: Set daily app usage goals with automatic check-ins, deadline reminders, calendar notes and Home Screen widgets.
+title: CheckInDuck — Automatic check-ins and reminders
+description: Log app opens or time spent, set separate work reminders, and review your calendar, weekly progress and streaks.
 ---
 
-## Automatic check-ins
+## Read for 30 minutes and skip the evening reminder
 
-Choose an app and set a daily usage target in minutes, a deadline and a repeat rule. The task checks off automatically when you reach the target. Manual check-ins are also available.
+Pick a reading app, set a daily goal of 30 minutes and choose a 9 PM reminder. Reach your goal early and CheckInDuck logs it and cancels that evening’s reminder. If you’re still short at 9 PM, you’ll get a notification.
 
-Automatic check-ins require Apple Screen Time / Family Controls authorization. They measure usage time, not what you read, learn or complete inside another app.
+You can also log an app open or check in manually from Today. Automatic logging requires Apple Screen Time permission. CheckInDuck can’t verify what you read or check you in inside another app.
 
-## Records and reminders
+## Set separate reminders for work
 
-- **Today's tasks:** filter by completion status.
-- **Deadline reminders:** get a notification before a task is due.
-- **Calendar and notes:** review completed, pending and missed days, and add notes.
-- **Home Screen widgets:** see today's check-in status.
+Give clock-in and clock-out their own time windows and reminders within a single task. Choose your workdays or follow China’s official work calendar, including optional weekend workdays.
 
-## Premium
+## Look back through your journal
 
-Premium unlocks unlimited tasks, full history beyond the free window and custom reminder lead times. Apple handles purchases and restores. Options, prices and terms are shown on the in-app purchase screen.
+See what’s left in Today. Pick a date in History to review tasks and notes, or open Statistics to see weekly progress and your automatic logging streak.
+
+## Free and Premium
+
+The free version includes one task, seven days of history and customizable early reminders. A one-time Premium purchase unlocks unlimited tasks, full history, task filters and three Home Screen widgets for tasks, streaks and daily quotes.
 
 ## Permissions
 

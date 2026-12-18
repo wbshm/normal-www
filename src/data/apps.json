@@ -38,39 +38,78 @@
     "featured": true,
     "screenshots": [
       {
-        "src": "/images/checkinduck/dashboard.webp",
+        "src": {
+          "zh": "/images/checkinduck/zh-plan.webp",
+          "en": "/images/checkinduck/en-plan.webp"
+        },
+        "en": "Today’s checklist",
+        "zh": "今日任务",
         "showcase": true,
         "previewWidth": 480,
-        "en": "Today's tasks",
-        "zh": "今日任务"
+        "width": 960,
+        "height": 2086
       },
       {
-        "src": "/images/checkinduck/calendar.webp",
+        "src": {
+          "zh": "/images/checkinduck/zh-met.webp",
+          "en": "/images/checkinduck/en-met.webp"
+        },
+        "en": "Automatic reading log",
+        "zh": "阅读达标自动记录",
         "showcase": true,
-        "excerpt": { "src": "/images/checkinduck/calendar-entry.webp", "width": 710, "height": 456 },
         "previewWidth": 480,
+        "width": 960,
+        "height": 2086
+      },
+      {
+        "src": {
+          "zh": "/images/checkinduck/zh-short.webp",
+          "en": "/images/checkinduck/en-short.webp"
+        },
+        "en": "Reminder for unfinished reading",
+        "zh": "阅读未达标提醒",
+        "width": 960,
+        "height": 2086
+      },
+      {
+        "src": {
+          "zh": "/images/checkinduck/zh-widgets.webp",
+          "en": "/images/checkinduck/en-widgets.webp"
+        },
+        "en": "Home Screen widgets",
+        "zh": "桌面小组件",
+        "width": 960,
+        "height": 2086
+      },
+      {
+        "src": {
+          "zh": "/images/checkinduck/zh-work.webp",
+          "en": "/images/checkinduck/en-work.webp"
+        },
+        "en": "Clock-in and clock-out reminders",
+        "zh": "上下班分开提醒",
+        "width": 960,
+        "height": 2086
+      },
+      {
+        "src": {
+          "zh": "/images/checkinduck/zh-calendar.webp",
+          "en": "/images/checkinduck/en-calendar.webp"
+        },
         "en": "Check-in calendar",
-        "zh": "打卡日历"
+        "zh": "打卡月历",
+        "width": 960,
+        "height": 2086
       },
       {
-        "src": "/images/checkinduck/create-task.webp",
-        "en": "Create a task",
-        "zh": "创建任务"
-      },
-      {
-        "src": "/images/checkinduck/widget.webp",
-        "en": "Home Screen widget",
-        "zh": "桌面小组件"
-      },
-      {
-        "src": "/images/checkinduck/onboarding.webp",
-        "en": "Setup",
-        "zh": "初始设置"
-      },
-      {
-        "src": "/images/checkinduck/premium.webp",
-        "en": "Premium",
-        "zh": "Premium"
+        "src": {
+          "zh": "/images/checkinduck/zh-stats.webp",
+          "en": "/images/checkinduck/en-stats.webp"
+        },
+        "en": "Weekly activity and streaks",
+        "zh": "每周统计与连续记录",
+        "width": 960,
+        "height": 2086
       }
     ],
     "platform": "iPhone",
@@ -80,30 +119,33 @@
       "en": {
         "name": "CheckInDuck",
         "categoryLabel": "Habit tracking",
-        "tagline": "Check in automatically",
-        "cardPitch": "Choose an app and a daily time goal. CheckInDuck logs your check-in when you reach it.",
-        "description": "Set a daily usage goal for an app. CheckInDuck checks it off when you reach it, with deadline reminders and a calendar of your records.",
+        "tagline": "Get reminders only when needed",
+        "cardPitch": "Read for 30 minutes and CheckInDuck logs it. If you’re still short at reminder time, you’ll get a nudge.",
+        "description": "Log a check-in when you open an app or reach a time goal. Set separate reminders for clocking in and out, then review your days on the calendar.",
         "highlights": [
-          "Automatic check-ins",
-          "Calendar & notes",
-          "Home Screen widgets"
+          "Automatic app activity logs",
+          "Clock-in and clock-out reminders",
+          "Calendar and streaks"
         ]
       },
       "zh": {
         "name": "打卡鸭",
         "categoryLabel": "习惯养成",
-        "storefront": { "url": "https://apps.apple.com/cn/app/id6760517368" },
-        "tagline": "按 App 使用时长自动打卡",
-        "cardPitch": "选好常用的 App，设下时长目标。达标自动打卡，记录随时翻看。",
-        "description": "设定每天的 App 使用目标，时长达标后自动打卡。支持截止提醒、日历记录和桌面小组件。",
+        "storefront": {
+          "url": "https://apps.apple.com/cn/app/id6760517368"
+        },
+        "tagline": "达标自动记，没完成再提醒",
+        "cardPitch": "睡前读满 30 分钟，打卡鸭自动记下。到点还没读够，再提醒你。",
+        "description": "打开指定 App 或用满设定时长，打卡鸭就会自动记录。上下班可分开设置提醒，翻开月历还能查看每天的完成情况。",
         "highlights": [
-          "使用达标，自动打卡",
-          "日历记录与备注",
-          "桌面小组件"
-        ],
-        "screenshotNote": "截图展示英文界面。"
+          "打开 App 或用满时长自动记录",
+          "上下班分开提醒",
+          "月历与连续记录"
+        ]
       }
-    }
+    },
+    "screenshotStyle": "poster",
+    "previewLayout": "prints"
   },
   {
     "slug": "tilesense",
