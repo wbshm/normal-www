@@ -1,8 +1,8 @@
 {
   "id": "riichi.furiten",
   "slug": "furiten",
-  "diagram": "123m 456m 789p 45s 66z",
-  "updated": "2026-12-13",
+  "diagram": "123m 456m 789p 45s 22p",
+  "updated": "2026-12-22",
   "related": [
     "yaku",
     "waits",
@@ -12,7 +12,7 @@
     "zh": {
       "title": "振听了，为什么另一张也不能荣和？",
       "lead": "只要自己的舍牌中有当前能完成牌形的一张，整副手牌就不能荣和。符合役等条件时仍可以自摸。",
-      "walkthrough": "这里已经有三组顺子和一对发。四五条可以接三条或六条。即使只打过三条，别人打六条时也不能喊荣。",
+      "walkthrough": "这是一手门清牌，三组顺子加一对二筒。没振听时，三条和六条都能以平和荣和。要是自己先打过三条，就进入振听，连别人打六条也不能荣和。",
       "pitfall": "只检查别人刚打的那张会漏掉另一边。还要区分舍牌振听和放过和牌产生的同巡振听，立直后见逃的限制会持续到本局结束。",
       "question": "假设你打过三条，后来亲自摸到六条，门清且没有其他限制，能自摸吗？",
       "answer": "可以。六条与四五条组成顺子，门清自摸本身就是役。振听限制的是荣和。若改听，需用全部新听口重新核对自己的牌河。",
@@ -25,7 +25,7 @@
     "ja": {
       "title": "フリテンとは？もう片方でもロンできない理由",
       "lead": "今の待ちに自分で切った牌が一つでもあれば、どの待ちでもロンできません。役などの条件を満たせばツモはできます。",
-      "walkthrough": "順子が三つ、發の対子が一つ。四五索に三索か六索が入れば完成です。三索を自分で切っていれば、相手の六索もロンできません。",
+      "walkthrough": "門前で、順子が三つと二筒の対子が一つあります。フリテンでなければ、三索でも六索でも平和でロンできます。自分で三索を切っているとフリテンになり、六索が出てもロンできません。",
       "pitfall": "出た牌だけでなく待ち全体を河と照合します。見逃しによる同巡フリテンとは区別しましょう。リーチ後に見逃すと局の終わりまでロンできません。",
       "question": "三索を切った後、門前で六索を自分で引きました。ツモでアガれますか？",
       "answer": "はい。四五六索の順子ができ、門前清自摸和の役があります。フリテンが禁じるのはロンです。待ちが変われば新しい待ち全部を自分の河と照らし合わせます。",
@@ -38,7 +38,7 @@
     "en": {
       "title": "What is furiten? Why both ends are blocked",
       "lead": "If any tile that completes your current shape is in your own discards, you cannot win by ron on any wait. A legal self-draw is still possible.",
-      "walkthrough": "Set aside three runs and a pair of green dragons. The 4–5 bamboo shape accepts 3 or 6. Discarding a 3 earlier also rules out claiming someone else’s 6.",
+      "walkthrough": "Your hand is closed, with three runs and a pair of 2 dots. Without furiten, either 3 or 6 bamboo can win by ron with pinfu. If you discarded 3 bamboo earlier, furiten blocks ron on both tiles, even when someone else discards 6 bamboo.",
       "pitfall": "Check the entire wait against your river. Passing a winning tile can also cause temporary furiten. Passing after declaring riichi blocks ron for the rest of the hand.",
       "question": "You discarded a 3 bamboo earlier. Your hand is closed and you draw a 6 bamboo. Can you win?",
       "answer": "Yes. The 6 completes the run. A closed self-draw provides a yaku and furiten prevents ron only. If the wait changes, check every new completion against your discards again.",
@@ -51,7 +51,7 @@
     "zh-tw": {
       "title": "振聽了，為什麼另一張也不能榮和？",
       "lead": "只要自己的捨牌中有當前能完成牌形的一張，整副手牌就不能榮和。符合役等條件時仍可以自摸。",
-      "walkthrough": "這裡已經有三組順子和一對發。四五條可以接三條或六條。即使只打過三條，別人打六條時也不能喊榮。",
+      "walkthrough": "這是一手門清牌，三組順子加一對二筒。沒振聽時，三條和六條都能以平和榮和。要是自己先打過三條，就進入振聽，連別人打六條也不能榮和。",
       "pitfall": "只檢查別人剛打的那張會漏掉另一邊。還要區分捨牌振聽和放過和牌產生的同巡振聽，立直後見逃的限制會持續到本局結束。",
       "question": "假設你打過三條，後來親自摸到六條，門清且沒有其他限制，能自摸嗎？",
       "answer": "可以。六條與四五條組成順子，門清自摸本身就是役。振聽限制的是榮和。若改聽，需用全部新聽牌張重新核對自己的牌河。",

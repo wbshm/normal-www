@@ -305,20 +305,20 @@
       ],
       "copy": {
         "zh": {
-          "prompt": "自己的牌河有三条。还能荣和几种？",
-          "reason": "整手振听，连六条也不能荣和。门清自摸仍有机会。"
+          "prompt": "假设你打过三条，别人打出三条或六条。这两种牌里，你能荣和几种？",
+          "reason": "没振听时两种都能以平和荣和。这里你打过三条，所以两种都不能荣和；自己摸到六条仍可自摸。"
         },
         "ja": {
-          "prompt": "自分の河に三索。ロンできるのは何種類？",
-          "reason": "フリテンで六索もロン不可。門前ツモなら可能です。"
+          "prompt": "自分の河に三索があります。三索と六索のうち、ロンできるのは何種類？",
+          "reason": "フリテンでなければ、どちらも平和でロンできます。ここでは自分で三索を切っているので、どちらもロンできません。自分で六索を引けばツモできます。"
         },
         "en": {
-          "prompt": "You discarded 3 bamboo. How many of those types can you claim for ron?",
-          "reason": "Furiten blocks ron on both. A closed self-draw is still possible."
+          "prompt": "You discarded 3 bamboo earlier. Of the two waits, 3 and 6 bamboo, how many can you claim for ron?",
+          "reason": "Without furiten, you could call ron on either tile with pinfu. Because you discarded 3 bamboo, neither tile is available for ron. Drawing 6 bamboo yourself is still a legal win."
         },
         "zh-tw": {
-          "prompt": "自己的牌河有三條。還能榮和幾種？",
-          "reason": "整手振聽，連六條也不能榮和。門清自摸仍有機會。"
+          "prompt": "假設你打過三條，別人打出三條或六條。這兩種牌裡，你能榮和幾種？",
+          "reason": "沒振聽時兩種都能以平和榮和。這裡你打過三條，所以兩種都不能榮和；自己摸到六條仍可自摸。"
         }
       }
     }
